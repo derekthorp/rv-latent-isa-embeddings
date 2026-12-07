@@ -1,0 +1,7 @@
+# recorded 2026-11-02T18:54:57Z on Linux
+gcc: riscv64-unknown-elf-gcc (g6afcc4f6d) 16.1.0 at /home/user/repo/toolchain/rv32imc/bin-compat/riscv64-unknown-elf-gcc
+rv32imc multilib dir: . (project toolchain, riscv-gnu-toolchain 33eb59addcd65b8fd71f69fb42ccd2ea31bcbaf1, --with-multilib-generator=rv32imc-ilp32--;rv32im-ilp32--)
+spike: Spike RISC-V ISA Simulator 1.1.1-dev at /home/user/repo/toolchain/spike/bin/spike (riscv-isa-sim 5ef276637ac0f634753b0973d069c8405d685eb6)
+pk32: riscv-pk 9c61d29846d8521d9487a57739330f9682d5b542 rv32imac_zicsr_zifencei/ilp32
+target flags: -march=rv32imc -mabi=ilp32
+zephyr: Zephyr SDK 1.0.1 gcc 14.3.0, board qemu_riscv32, own libc (unaffected by the toolchain change)

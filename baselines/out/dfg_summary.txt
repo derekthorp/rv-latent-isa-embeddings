@@ -1,0 +1,4 @@
+fusable adjacent weight	0.112031
+fusable non-adjacent weight	0.109814
+non-adjacent share of fusable	0.4950
+all adjacent k=2 windows	0.794850

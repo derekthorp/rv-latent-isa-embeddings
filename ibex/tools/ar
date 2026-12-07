@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Wrapper for macOS /usr/bin/ar, which does not understand GNU-style @response-file arguments.
+# Verilator 4.210's verilated.mk archives objects with `ar -rcs lib.a @lib.a.verilator_deplist.tmp`;
+# build-sim.sh points Verilator's make at this script (MAKEFLAGS="AR=...") so the build works on
+# macOS without modifying Verilator or Ibex. Each @file is replaced by the paths it lists.
+args=()
+for a in "$@"; do
+  if [[ "$a" == @* && -f "${a#@}" ]]; then
+    while IFS= read -r line || [ -n "$line" ]; do
+      for w in $line; do args+=("$w"); done
+    done < "${a#@}"
+  else
+    args+=("$a")
+  fi
+done
+exec /usr/bin/ar "${args[@]}"

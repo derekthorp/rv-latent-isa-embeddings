@@ -1,0 +1,2737 @@
+opt	prog	candidate	core	pct_cycles	executions
+O2	aha-mont64	A1 shift-add k1-3 (built)	ibex2	2.48383	151040
+O2	aha-mont64	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	aha-mont64	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	aha-mont64	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	aha-mont64	wide shift-add k4-31	ibex2	0.00000	0
+O2	aha-mont64	zext.h slli16;srli16	ibex2	0.00000	0
+O2	aha-mont64	sext.h slli16;srai16	ibex2	0.00000	0
+O2	aha-mont64	sext.b slli24;srai24	ibex2	0.00000	0
+O2	aha-mont64	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	aha-mont64	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	aha-mont64	auipc;addi (pc-relative address)	ibex2	0.00000	0
+O2	aha-mont64	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	aha-mont64	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	aha-mont64	post-increment load l*;addi base	ibex2	0.00000	0
+O2	aha-mont64	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	aha-mont64	mv;mv	ibex2	0.73739	44840
+O2	aha-mont64	A1 shift-add k1-3 (built)	ibex3	2.49061	151040
+O2	aha-mont64	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	aha-mont64	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	aha-mont64	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	aha-mont64	wide shift-add k4-31	ibex3	0.00000	0
+O2	aha-mont64	zext.h slli16;srli16	ibex3	0.00000	0
+O2	aha-mont64	sext.h slli16;srai16	ibex3	0.00000	0
+O2	aha-mont64	sext.b slli24;srai24	ibex3	0.00000	0
+O2	aha-mont64	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	aha-mont64	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	aha-mont64	auipc;addi (pc-relative address)	ibex3	0.00000	0
+O2	aha-mont64	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	aha-mont64	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	aha-mont64	post-increment load l*;addi base	ibex3	0.00000	0
+O2	aha-mont64	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	aha-mont64	mv;mv	ibex3	0.73940	44840
+O2	aha-mont64	A1 shift-add k1-3 (built)	rocket	2.91772	151040
+O2	aha-mont64	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	aha-mont64	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	aha-mont64	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	aha-mont64	wide shift-add k4-31	rocket	0.00000	0
+O2	aha-mont64	zext.h slli16;srli16	rocket	0.00000	0
+O2	aha-mont64	sext.h slli16;srai16	rocket	0.00000	0
+O2	aha-mont64	sext.b slli24;srai24	rocket	0.00000	0
+O2	aha-mont64	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	aha-mont64	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	aha-mont64	auipc;addi (pc-relative address)	rocket	0.00000	0
+O2	aha-mont64	post-increment load l*;addi base	rocket	0.00000	0
+O2	aha-mont64	store with post-increment s*;addi base	rocket	0.00000	0
+O2	aha-mont64	A1 shift-add k1-3 (built)	p470	2.74151	151040
+O2	aha-mont64	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	aha-mont64	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	aha-mont64	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	aha-mont64	wide shift-add k4-31	p470	0.00000	0
+O2	aha-mont64	zext.h slli16;srli16	p470	0.00000	0
+O2	aha-mont64	sext.h slli16;srai16	p470	0.00000	0
+O2	aha-mont64	sext.b slli24;srai24	p470	0.00000	0
+O2	aha-mont64	andn/orn xori-1;and/or	p470	0.00000	0
+O2	aha-mont64	lui;addi (32-bit constant)	p470	0.00000	0
+O2	aha-mont64	auipc;addi (pc-relative address)	p470	0.00000	0
+O2	aha-mont64	A1 shift-add k1-3 (built)	nanhu	2.68411	151040
+O2	aha-mont64	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	aha-mont64	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	aha-mont64	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	aha-mont64	wide shift-add k4-31	nanhu	0.00000	0
+O2	aha-mont64	zext.h slli16;srli16	nanhu	0.00000	0
+O2	aha-mont64	sext.h slli16;srai16	nanhu	0.00000	0
+O2	aha-mont64	sext.b slli24;srai24	nanhu	0.00000	0
+O2	aha-mont64	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	aha-mont64	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	aha-mont64	auipc;addi (pc-relative address)	nanhu	0.00000	0
+O2	crc32	A1 shift-add k1-3 (built)	ibex2	3.22425	174080
+O2	crc32	A2 add;lw/lbu 0 (built)	ibex2	3.22425	174080
+O2	crc32	scaled indexed load slli;add;lw/lbu 0	ibex2	6.44850	174080
+O2	crc32	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	crc32	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	crc32	wide shift-add k4-31	ibex2	0.00000	0
+O2	crc32	zext.h slli16;srli16	ibex2	0.00000	0
+O2	crc32	sext.h slli16;srai16	ibex2	0.00000	0
+O2	crc32	sext.b slli24;srai24	ibex2	0.00000	0
+O2	crc32	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	crc32	lui;addi (32-bit constant)	ibex2	6.44850	348160
+O2	crc32	auipc;addi (pc-relative address)	ibex2	0.00002	1
+O2	crc32	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	crc32	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	crc32	post-increment load l*;addi base	ibex2	0.00000	0
+O2	crc32	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	crc32	mv;mv	ibex2	0.00000	0
+O2	crc32	A1 shift-add k1-3 (built)	ibex3	3.56965	174080
+O2	crc32	A2 add;lw/lbu 0 (built)	ibex3	3.56965	174080
+O2	crc32	scaled indexed load slli;add;lw/lbu 0	ibex3	7.13931	174080
+O2	crc32	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	crc32	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	crc32	wide shift-add k4-31	ibex3	0.00000	0
+O2	crc32	zext.h slli16;srli16	ibex3	0.00000	0
+O2	crc32	sext.h slli16;srai16	ibex3	0.00000	0
+O2	crc32	sext.b slli24;srai24	ibex3	0.00000	0
+O2	crc32	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	crc32	lui;addi (32-bit constant)	ibex3	7.13931	348160
+O2	crc32	auipc;addi (pc-relative address)	ibex3	0.00002	1
+O2	crc32	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	crc32	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	crc32	post-increment load l*;addi base	ibex3	0.00000	0
+O2	crc32	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	crc32	mv;mv	ibex3	0.00000	0
+O2	crc32	A1 shift-add k1-3 (built)	rocket	0.81868	174080
+O2	crc32	A2 add;lw/lbu 0 (built)	rocket	0.81868	174080
+O2	crc32	scaled indexed load slli;add;lw/lbu 0	rocket	1.63736	174080
+O2	crc32	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	crc32	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	crc32	wide shift-add k4-31	rocket	0.00000	0
+O2	crc32	zext.h slli16;srli16	rocket	0.00000	0
+O2	crc32	sext.h slli16;srai16	rocket	0.00000	0
+O2	crc32	sext.b slli24;srai24	rocket	0.00000	0
+O2	crc32	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	crc32	lui;addi (32-bit constant)	rocket	1.63736	348160
+O2	crc32	auipc;addi (pc-relative address)	rocket	0.00000	1
+O2	crc32	post-increment load l*;addi base	rocket	0.00000	0
+O2	crc32	store with post-increment s*;addi base	rocket	0.00000	0
+O2	crc32	A1 shift-add k1-3 (built)	p470	6.57554	174080
+O2	crc32	A2 add;lw/lbu 0 (built)	p470	6.57554	174080
+O2	crc32	scaled indexed load slli;add;lw/lbu 0	p470	13.15107	174080
+O2	crc32	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	crc32	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	crc32	wide shift-add k4-31	p470	0.00000	0
+O2	crc32	zext.h slli16;srli16	p470	0.00000	0
+O2	crc32	sext.h slli16;srai16	p470	0.00000	0
+O2	crc32	sext.b slli24;srai24	p470	0.00000	0
+O2	crc32	andn/orn xori-1;and/or	p470	0.00000	0
+O2	crc32	lui;addi (32-bit constant)	p470	4.20834	348160
+O2	crc32	auipc;addi (pc-relative address)	p470	0.00000	1
+O2	crc32	A1 shift-add k1-3 (built)	nanhu	7.34982	174080
+O2	crc32	A2 add;lw/lbu 0 (built)	nanhu	7.34982	174080
+O2	crc32	scaled indexed load slli;add;lw/lbu 0	nanhu	14.69964	174080
+O2	crc32	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	crc32	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	crc32	wide shift-add k4-31	nanhu	0.00000	0
+O2	crc32	zext.h slli16;srli16	nanhu	0.00000	0
+O2	crc32	sext.h slli16;srai16	nanhu	0.00000	0
+O2	crc32	sext.b slli24;srai24	nanhu	0.00000	0
+O2	crc32	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	crc32	lui;addi (32-bit constant)	nanhu	0.80848	348160
+O2	crc32	auipc;addi (pc-relative address)	nanhu	0.00000	1
+O2	depthconv	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	depthconv	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	depthconv	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	depthconv	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	depthconv	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	depthconv	wide shift-add k4-31	ibex2	0.00000	0
+O2	depthconv	zext.h slli16;srli16	ibex2	0.00000	0
+O2	depthconv	sext.h slli16;srai16	ibex2	0.00000	0
+O2	depthconv	sext.b slli24;srai24	ibex2	0.00000	0
+O2	depthconv	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	depthconv	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	depthconv	auipc;addi (pc-relative address)	ibex2	0.02858	1639
+O2	depthconv	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	depthconv	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	depthconv	post-increment load l*;addi base	ibex2	0.00000	0
+O2	depthconv	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	depthconv	mv;mv	ibex2	0.00000	0
+O2	depthconv	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	depthconv	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	depthconv	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	depthconv	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	depthconv	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	depthconv	wide shift-add k4-31	ibex3	0.00000	0
+O2	depthconv	zext.h slli16;srli16	ibex3	0.00000	0
+O2	depthconv	sext.h slli16;srai16	ibex3	0.00000	0
+O2	depthconv	sext.b slli24;srai24	ibex3	0.00000	0
+O2	depthconv	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	depthconv	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	depthconv	auipc;addi (pc-relative address)	ibex3	0.03254	1639
+O2	depthconv	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	depthconv	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	depthconv	post-increment load l*;addi base	ibex3	0.00000	0
+O2	depthconv	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	depthconv	mv;mv	ibex3	0.00000	0
+O2	depthconv	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	depthconv	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	depthconv	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	depthconv	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	depthconv	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	depthconv	wide shift-add k4-31	rocket	0.00000	0
+O2	depthconv	zext.h slli16;srli16	rocket	0.00000	0
+O2	depthconv	sext.h slli16;srai16	rocket	0.00000	0
+O2	depthconv	sext.b slli24;srai24	rocket	0.00000	0
+O2	depthconv	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	depthconv	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	depthconv	auipc;addi (pc-relative address)	rocket	0.03547	1639
+O2	depthconv	post-increment load l*;addi base	rocket	0.00000	0
+O2	depthconv	store with post-increment s*;addi base	rocket	0.00000	0
+O2	depthconv	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	depthconv	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	depthconv	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	depthconv	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	depthconv	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	depthconv	wide shift-add k4-31	p470	0.00000	0
+O2	depthconv	zext.h slli16;srli16	p470	0.00000	0
+O2	depthconv	sext.h slli16;srai16	p470	0.00000	0
+O2	depthconv	sext.b slli24;srai24	p470	0.00000	0
+O2	depthconv	andn/orn xori-1;and/or	p470	0.00000	0
+O2	depthconv	lui;addi (32-bit constant)	p470	0.00000	0
+O2	depthconv	auipc;addi (pc-relative address)	p470	0.04162	1639
+O2	depthconv	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	depthconv	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	depthconv	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	depthconv	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	depthconv	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	depthconv	wide shift-add k4-31	nanhu	0.00000	0
+O2	depthconv	zext.h slli16;srli16	nanhu	0.00000	0
+O2	depthconv	sext.h slli16;srai16	nanhu	0.00000	0
+O2	depthconv	sext.b slli24;srai24	nanhu	0.00000	0
+O2	depthconv	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	depthconv	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	depthconv	auipc;addi (pc-relative address)	nanhu	0.04388	1639
+O2	edn	A1 shift-add k1-3 (built)	ibex2	0.19930	12150
+O2	edn	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	edn	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	edn	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	edn	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	edn	wide shift-add k4-31	ibex2	0.00000	0
+O2	edn	zext.h slli16;srli16	ibex2	0.02126	1296
+O2	edn	sext.h slli16;srai16	ibex2	0.08503	5184
+O2	edn	sext.b slli24;srai24	ibex2	0.00000	0
+O2	edn	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	edn	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	edn	auipc;addi (pc-relative address)	ibex2	0.03589	2188
+O2	edn	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	edn	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	edn	post-increment load l*;addi base	ibex2	0.19930	12150
+O2	edn	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	edn	mv;mv	ibex2	0.02128	1297
+O2	edn	A1 shift-add k1-3 (built)	ibex3	0.23499	12150
+O2	edn	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	edn	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	edn	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	edn	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	edn	wide shift-add k4-31	ibex3	0.00000	0
+O2	edn	zext.h slli16;srli16	ibex3	0.02507	1296
+O2	edn	sext.h slli16;srai16	ibex3	0.10026	5184
+O2	edn	sext.b slli24;srai24	ibex3	0.00000	0
+O2	edn	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	edn	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	edn	auipc;addi (pc-relative address)	ibex3	0.04232	2188
+O2	edn	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	edn	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	edn	post-increment load l*;addi base	ibex3	0.23499	12150
+O2	edn	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	edn	mv;mv	ibex3	0.02508	1297
+O2	edn	A1 shift-add k1-3 (built)	rocket	0.25720	12150
+O2	edn	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	edn	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	edn	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	edn	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	edn	wide shift-add k4-31	rocket	0.00000	0
+O2	edn	zext.h slli16;srli16	rocket	0.02743	1296
+O2	edn	sext.h slli16;srai16	rocket	0.10974	5184
+O2	edn	sext.b slli24;srai24	rocket	0.00000	0
+O2	edn	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	edn	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	edn	auipc;addi (pc-relative address)	rocket	0.04632	2188
+O2	edn	post-increment load l*;addi base	rocket	0.25720	12150
+O2	edn	store with post-increment s*;addi base	rocket	0.00000	0
+O2	edn	A1 shift-add k1-3 (built)	p470	0.37321	12150
+O2	edn	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	edn	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	edn	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	edn	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	edn	wide shift-add k4-31	p470	0.00000	0
+O2	edn	zext.h slli16;srli16	p470	0.03981	1296
+O2	edn	sext.h slli16;srai16	p470	0.15806	5184
+O2	edn	sext.b slli24;srai24	p470	0.00000	0
+O2	edn	andn/orn xori-1;and/or	p470	0.00000	0
+O2	edn	lui;addi (32-bit constant)	p470	0.00000	0
+O2	edn	auipc;addi (pc-relative address)	p470	0.06535	2188
+O2	edn	A1 shift-add k1-3 (built)	nanhu	0.61595	12150
+O2	edn	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	edn	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	edn	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	edn	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	edn	wide shift-add k4-31	nanhu	0.00000	0
+O2	edn	zext.h slli16;srli16	nanhu	0.00219	1296
+O2	edn	sext.h slli16;srai16	nanhu	0.44239	5184
+O2	edn	sext.b slli24;srai24	nanhu	0.00000	0
+O2	edn	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	edn	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	edn	auipc;addi (pc-relative address)	nanhu	0.06187	2188
+O2	huffbench	A1 shift-add k1-3 (built)	ibex2	1.32640	45650
+O2	huffbench	A2 add;lw/lbu 0 (built)	ibex2	0.18154	6248
+O2	huffbench	scaled indexed load slli;add;lw/lbu 0	ibex2	0.22948	3949
+O2	huffbench	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	huffbench	indexed load with offset add;l* off!=0	ibex2	1.75404	60368
+O2	huffbench	wide shift-add k4-31	ibex2	0.00000	0
+O2	huffbench	zext.h slli16;srli16	ibex2	0.00000	0
+O2	huffbench	sext.h slli16;srai16	ibex2	0.00000	0
+O2	huffbench	sext.b slli24;srai24	ibex2	0.00000	0
+O2	huffbench	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	huffbench	lui;addi (32-bit constant)	ibex2	0.00192	66
+O2	huffbench	auipc;addi (pc-relative address)	ibex2	0.00067	23
+O2	huffbench	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	huffbench	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	huffbench	post-increment load l*;addi base	ibex2	2.70681	93159
+O2	huffbench	store with post-increment s*;addi base	ibex2	0.08182	2816
+O2	huffbench	mv;mv	ibex2	0.11956	4115
+O2	huffbench	A1 shift-add k1-3 (built)	ibex3	1.53616	45650
+O2	huffbench	A2 add;lw/lbu 0 (built)	ibex3	0.21025	6248
+O2	huffbench	scaled indexed load slli;add;lw/lbu 0	ibex3	0.26577	3949
+O2	huffbench	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	huffbench	indexed load with offset add;l* off!=0	ibex3	2.03143	60368
+O2	huffbench	wide shift-add k4-31	ibex3	0.00000	0
+O2	huffbench	zext.h slli16;srli16	ibex3	0.00000	0
+O2	huffbench	sext.h slli16;srai16	ibex3	0.00000	0
+O2	huffbench	sext.b slli24;srai24	ibex3	0.00000	0
+O2	huffbench	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	huffbench	lui;addi (32-bit constant)	ibex3	0.00222	66
+O2	huffbench	auipc;addi (pc-relative address)	ibex3	0.00077	23
+O2	huffbench	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	huffbench	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	huffbench	post-increment load l*;addi base	ibex3	3.13487	93159
+O2	huffbench	store with post-increment s*;addi base	ibex3	0.09476	2816
+O2	huffbench	mv;mv	ibex3	0.13847	4115
+O2	huffbench	A1 shift-add k1-3 (built)	rocket	1.83100	45650
+O2	huffbench	A2 add;lw/lbu 0 (built)	rocket	0.25060	6248
+O2	huffbench	scaled indexed load slli;add;lw/lbu 0	rocket	0.31678	3949
+O2	huffbench	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	huffbench	indexed load with offset add;l* off!=0	rocket	2.42133	60368
+O2	huffbench	wide shift-add k4-31	rocket	0.00000	0
+O2	huffbench	zext.h slli16;srli16	rocket	0.00000	0
+O2	huffbench	sext.h slli16;srai16	rocket	0.00000	0
+O2	huffbench	sext.b slli24;srai24	rocket	0.00000	0
+O2	huffbench	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	huffbench	lui;addi (32-bit constant)	rocket	0.00265	66
+O2	huffbench	auipc;addi (pc-relative address)	rocket	0.00092	23
+O2	huffbench	post-increment load l*;addi base	rocket	3.51595	93159
+O2	huffbench	store with post-increment s*;addi base	rocket	0.11295	2816
+O2	huffbench	A1 shift-add k1-3 (built)	p470	1.67067	45650
+O2	huffbench	A2 add;lw/lbu 0 (built)	p470	0.27261	6248
+O2	huffbench	scaled indexed load slli;add;lw/lbu 0	p470	0.38820	3949
+O2	huffbench	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	huffbench	indexed load with offset add;l* off!=0	p470	2.00711	60368
+O2	huffbench	wide shift-add k4-31	p470	0.00000	0
+O2	huffbench	zext.h slli16;srli16	p470	0.00000	0
+O2	huffbench	sext.h slli16;srai16	p470	0.00000	0
+O2	huffbench	sext.b slli24;srai24	p470	0.00000	0
+O2	huffbench	andn/orn xori-1;and/or	p470	0.00000	0
+O2	huffbench	lui;addi (32-bit constant)	p470	0.00277	66
+O2	huffbench	auipc;addi (pc-relative address)	p470	0.00084	23
+O2	huffbench	A1 shift-add k1-3 (built)	nanhu	1.47839	45650
+O2	huffbench	A2 add;lw/lbu 0 (built)	nanhu	0.32772	6248
+O2	huffbench	scaled indexed load slli;add;lw/lbu 0	nanhu	0.25098	3949
+O2	huffbench	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	huffbench	indexed load with offset add;l* off!=0	nanhu	0.98281	60368
+O2	huffbench	wide shift-add k4-31	nanhu	0.00000	0
+O2	huffbench	zext.h slli16;srli16	nanhu	0.00000	0
+O2	huffbench	sext.h slli16;srai16	nanhu	0.00000	0
+O2	huffbench	sext.b slli24;srai24	nanhu	0.00000	0
+O2	huffbench	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	huffbench	lui;addi (32-bit constant)	nanhu	0.00171	66
+O2	huffbench	auipc;addi (pc-relative address)	nanhu	0.00058	23
+O2	matmult-int	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	matmult-int	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	matmult-int	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	matmult-int	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	matmult-int	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	matmult-int	wide shift-add k4-31	ibex2	0.00000	0
+O2	matmult-int	zext.h slli16;srli16	ibex2	0.00000	0
+O2	matmult-int	sext.h slli16;srai16	ibex2	0.00000	0
+O2	matmult-int	sext.b slli24;srai24	ibex2	0.00000	0
+O2	matmult-int	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	matmult-int	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	matmult-int	auipc;addi (pc-relative address)	ibex2	0.00149	79
+O2	matmult-int	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	matmult-int	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	matmult-int	post-increment load l*;addi base	ibex2	5.90325	312000
+O2	matmult-int	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	matmult-int	mv;mv	ibex2	0.00002	1
+O2	matmult-int	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	matmult-int	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	matmult-int	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	matmult-int	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	matmult-int	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	matmult-int	wide shift-add k4-31	ibex3	0.00000	0
+O2	matmult-int	zext.h slli16;srli16	ibex3	0.00000	0
+O2	matmult-int	sext.h slli16;srai16	ibex3	0.00000	0
+O2	matmult-int	sext.b slli24;srai24	ibex3	0.00000	0
+O2	matmult-int	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	matmult-int	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	matmult-int	auipc;addi (pc-relative address)	ibex3	0.00185	79
+O2	matmult-int	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	matmult-int	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	matmult-int	post-increment load l*;addi base	ibex3	7.30473	312000
+O2	matmult-int	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	matmult-int	mv;mv	ibex3	0.00002	1
+O2	matmult-int	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	matmult-int	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	matmult-int	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	matmult-int	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	matmult-int	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	matmult-int	wide shift-add k4-31	rocket	0.00000	0
+O2	matmult-int	zext.h slli16;srli16	rocket	0.00000	0
+O2	matmult-int	sext.h slli16;srai16	rocket	0.00000	0
+O2	matmult-int	sext.b slli24;srai24	rocket	0.00000	0
+O2	matmult-int	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	matmult-int	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	matmult-int	auipc;addi (pc-relative address)	rocket	0.00217	79
+O2	matmult-int	post-increment load l*;addi base	rocket	8.57302	312000
+O2	matmult-int	store with post-increment s*;addi base	rocket	0.00000	0
+O2	matmult-int	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	matmult-int	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	matmult-int	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	matmult-int	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	matmult-int	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	matmult-int	wide shift-add k4-31	p470	0.00000	0
+O2	matmult-int	zext.h slli16;srli16	p470	0.00000	0
+O2	matmult-int	sext.h slli16;srai16	p470	0.00000	0
+O2	matmult-int	sext.b slli24;srai24	p470	0.00000	0
+O2	matmult-int	andn/orn xori-1;and/or	p470	0.00000	0
+O2	matmult-int	lui;addi (32-bit constant)	p470	0.00000	0
+O2	matmult-int	auipc;addi (pc-relative address)	p470	0.00870	79
+O2	matmult-int	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	matmult-int	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	matmult-int	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	matmult-int	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	matmult-int	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	matmult-int	wide shift-add k4-31	nanhu	0.00000	0
+O2	matmult-int	zext.h slli16;srli16	nanhu	0.00000	0
+O2	matmult-int	sext.h slli16;srai16	nanhu	0.00000	0
+O2	matmult-int	sext.b slli24;srai24	nanhu	0.00000	0
+O2	matmult-int	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	matmult-int	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	matmult-int	auipc;addi (pc-relative address)	nanhu	0.00743	79
+O2	md5sum	A1 shift-add k1-3 (built)	ibex2	1.92319	67584
+O2	md5sum	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	md5sum	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	md5sum	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	md5sum	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	md5sum	wide shift-add k4-31	ibex2	0.00000	0
+O2	md5sum	zext.h slli16;srli16	ibex2	0.00000	0
+O2	md5sum	sext.h slli16;srai16	ibex2	0.00000	0
+O2	md5sum	sext.b slli24;srai24	ibex2	0.00000	0
+O2	md5sum	andn/orn xori-1;and/or	ibex2	0.48080	16896
+O2	md5sum	lui;addi (32-bit constant)	ibex2	0.00188	66
+O2	md5sum	auipc;addi (pc-relative address)	ibex2	0.00939	330
+O2	md5sum	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	md5sum	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	md5sum	post-increment load l*;addi base	ibex2	0.05259	1848
+O2	md5sum	store with post-increment s*;addi base	ibex2	0.05259	1848
+O2	md5sum	mv;mv	ibex2	1.95700	68772
+O2	md5sum	A1 shift-add k1-3 (built)	ibex3	2.13206	67584
+O2	md5sum	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	md5sum	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	md5sum	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	md5sum	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	md5sum	wide shift-add k4-31	ibex3	0.00000	0
+O2	md5sum	zext.h slli16;srli16	ibex3	0.00000	0
+O2	md5sum	sext.h slli16;srai16	ibex3	0.00000	0
+O2	md5sum	sext.b slli24;srai24	ibex3	0.00000	0
+O2	md5sum	andn/orn xori-1;and/or	ibex3	0.53302	16896
+O2	md5sum	lui;addi (32-bit constant)	ibex3	0.00208	66
+O2	md5sum	auipc;addi (pc-relative address)	ibex3	0.01041	330
+O2	md5sum	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	md5sum	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	md5sum	post-increment load l*;addi base	ibex3	0.05830	1848
+O2	md5sum	store with post-increment s*;addi base	ibex3	0.05830	1848
+O2	md5sum	mv;mv	ibex3	2.16954	68772
+O2	md5sum	A1 shift-add k1-3 (built)	rocket	2.49578	67584
+O2	md5sum	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	md5sum	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	md5sum	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	md5sum	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	md5sum	wide shift-add k4-31	rocket	0.00000	0
+O2	md5sum	zext.h slli16;srli16	rocket	0.00000	0
+O2	md5sum	sext.h slli16;srai16	rocket	0.00000	0
+O2	md5sum	sext.b slli24;srai24	rocket	0.00000	0
+O2	md5sum	andn/orn xori-1;and/or	rocket	0.62395	16896
+O2	md5sum	lui;addi (32-bit constant)	rocket	0.00244	66
+O2	md5sum	auipc;addi (pc-relative address)	rocket	0.01219	330
+O2	md5sum	post-increment load l*;addi base	rocket	0.06824	1848
+O2	md5sum	store with post-increment s*;addi base	rocket	0.06824	1848
+O2	md5sum	A1 shift-add k1-3 (built)	p470	5.47241	67584
+O2	md5sum	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	md5sum	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	md5sum	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	md5sum	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	md5sum	wide shift-add k4-31	p470	0.00000	0
+O2	md5sum	zext.h slli16;srli16	p470	0.00000	0
+O2	md5sum	sext.h slli16;srai16	p470	0.00000	0
+O2	md5sum	sext.b slli24;srai24	p470	0.00000	0
+O2	md5sum	andn/orn xori-1;and/or	p470	0.45147	16896
+O2	md5sum	lui;addi (32-bit constant)	p470	0.00903	66
+O2	md5sum	auipc;addi (pc-relative address)	p470	0.01267	330
+O2	md5sum	A1 shift-add k1-3 (built)	nanhu	6.02020	67584
+O2	md5sum	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	md5sum	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	md5sum	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	md5sum	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	md5sum	wide shift-add k4-31	nanhu	0.00000	0
+O2	md5sum	zext.h slli16;srli16	nanhu	0.00000	0
+O2	md5sum	sext.h slli16;srai16	nanhu	0.00000	0
+O2	md5sum	sext.b slli24;srai24	nanhu	0.00000	0
+O2	md5sum	andn/orn xori-1;and/or	nanhu	0.03010	16896
+O2	md5sum	lui;addi (32-bit constant)	nanhu	0.00406	66
+O2	md5sum	auipc;addi (pc-relative address)	nanhu	0.00705	330
+O2	nettle-aes	A1 shift-add k1-3 (built)	ibex2	0.08148	4332
+O2	nettle-aes	A2 add;lw/lbu 0 (built)	ibex2	0.11435	6080
+O2	nettle-aes	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	nettle-aes	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	nettle-aes	wide shift-add k4-31	ibex2	0.22299	11856
+O2	nettle-aes	zext.h slli16;srli16	ibex2	0.00000	0
+O2	nettle-aes	sext.h slli16;srai16	ibex2	0.00000	0
+O2	nettle-aes	sext.b slli24;srai24	ibex2	0.00000	0
+O2	nettle-aes	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	nettle-aes	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	nettle-aes	auipc;addi (pc-relative address)	ibex2	0.03002	1596
+O2	nettle-aes	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	nettle-aes	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	nettle-aes	post-increment load l*;addi base	ibex2	0.11435	6080
+O2	nettle-aes	store with post-increment s*;addi base	ibex2	0.08005	4256
+O2	nettle-aes	mv;mv	ibex2	0.00429	228
+O2	nettle-aes	A1 shift-add k1-3 (built)	ibex3	0.09667	4332
+O2	nettle-aes	A2 add;lw/lbu 0 (built)	ibex3	0.13568	6080
+O2	nettle-aes	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	nettle-aes	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	nettle-aes	wide shift-add k4-31	ibex3	0.26457	11856
+O2	nettle-aes	zext.h slli16;srli16	ibex3	0.00000	0
+O2	nettle-aes	sext.h slli16;srai16	ibex3	0.00000	0
+O2	nettle-aes	sext.b slli24;srai24	ibex3	0.00000	0
+O2	nettle-aes	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	nettle-aes	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	nettle-aes	auipc;addi (pc-relative address)	ibex3	0.03562	1596
+O2	nettle-aes	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	nettle-aes	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	nettle-aes	post-increment load l*;addi base	ibex3	0.13568	6080
+O2	nettle-aes	store with post-increment s*;addi base	ibex3	0.09498	4256
+O2	nettle-aes	mv;mv	ibex3	0.00509	228
+O2	nettle-aes	A1 shift-add k1-3 (built)	rocket	0.09840	4332
+O2	nettle-aes	A2 add;lw/lbu 0 (built)	rocket	0.19334	6080
+O2	nettle-aes	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	nettle-aes	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	nettle-aes	wide shift-add k4-31	rocket	0.26930	11856
+O2	nettle-aes	zext.h slli16;srli16	rocket	0.00000	0
+O2	nettle-aes	sext.h slli16;srai16	rocket	0.00000	0
+O2	nettle-aes	sext.b slli24;srai24	rocket	0.00000	0
+O2	nettle-aes	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	nettle-aes	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	nettle-aes	auipc;addi (pc-relative address)	rocket	0.03625	1596
+O2	nettle-aes	post-increment load l*;addi base	rocket	0.00000	6080
+O2	nettle-aes	store with post-increment s*;addi base	rocket	0.09667	4256
+O2	nettle-aes	A1 shift-add k1-3 (built)	p470	0.08916	4332
+O2	nettle-aes	A2 add;lw/lbu 0 (built)	p470	0.12625	6080
+O2	nettle-aes	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	nettle-aes	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	nettle-aes	wide shift-add k4-31	p470	0.08353	11856
+O2	nettle-aes	zext.h slli16;srli16	p470	0.00000	0
+O2	nettle-aes	sext.h slli16;srai16	p470	0.00000	0
+O2	nettle-aes	sext.b slli24;srai24	p470	0.00000	0
+O2	nettle-aes	andn/orn xori-1;and/or	p470	0.00000	0
+O2	nettle-aes	lui;addi (32-bit constant)	p470	0.00000	0
+O2	nettle-aes	auipc;addi (pc-relative address)	p470	0.02414	1596
+O2	nettle-aes	A1 shift-add k1-3 (built)	nanhu	0.02693	4332
+O2	nettle-aes	A2 add;lw/lbu 0 (built)	nanhu	0.08541	6080
+O2	nettle-aes	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	nettle-aes	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	nettle-aes	wide shift-add k4-31	nanhu	0.01657	11856
+O2	nettle-aes	zext.h slli16;srli16	nanhu	0.00000	0
+O2	nettle-aes	sext.h slli16;srai16	nanhu	0.00000	0
+O2	nettle-aes	sext.b slli24;srai24	nanhu	0.00000	0
+O2	nettle-aes	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	nettle-aes	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	nettle-aes	auipc;addi (pc-relative address)	nanhu	0.02550	1596
+O2	nettle-sha256	A1 shift-add k1-3 (built)	ibex2	0.01077	562
+O2	nettle-sha256	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	nettle-sha256	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	nettle-sha256	wide shift-add k4-31	ibex2	0.70027	36530
+O2	nettle-sha256	zext.h slli16;srli16	ibex2	0.00000	0
+O2	nettle-sha256	sext.h slli16;srai16	ibex2	0.00000	0
+O2	nettle-sha256	sext.b slli24;srai24	ibex2	0.00000	0
+O2	nettle-sha256	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	nettle-sha256	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	nettle-sha256	auipc;addi (pc-relative address)	ibex2	0.03234	1687
+O2	nettle-sha256	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	nettle-sha256	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	nettle-sha256	post-increment load l*;addi base	ibex2	0.21547	11240
+O2	nettle-sha256	store with post-increment s*;addi base	ibex2	0.56021	29224
+O2	nettle-sha256	mv;mv	ibex2	0.08619	4496
+O2	nettle-sha256	A1 shift-add k1-3 (built)	ibex3	0.01190	562
+O2	nettle-sha256	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	nettle-sha256	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	nettle-sha256	wide shift-add k4-31	ibex3	0.77380	36530
+O2	nettle-sha256	zext.h slli16;srli16	ibex3	0.00000	0
+O2	nettle-sha256	sext.h slli16;srai16	ibex3	0.00000	0
+O2	nettle-sha256	sext.b slli24;srai24	ibex3	0.00000	0
+O2	nettle-sha256	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	nettle-sha256	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	nettle-sha256	auipc;addi (pc-relative address)	ibex3	0.03573	1687
+O2	nettle-sha256	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	nettle-sha256	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	nettle-sha256	post-increment load l*;addi base	ibex3	0.23809	11240
+O2	nettle-sha256	store with post-increment s*;addi base	ibex3	0.61904	29224
+O2	nettle-sha256	mv;mv	ibex3	0.09524	4496
+O2	nettle-sha256	A1 shift-add k1-3 (built)	rocket	0.01128	562
+O2	nettle-sha256	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	nettle-sha256	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	nettle-sha256	wide shift-add k4-31	rocket	0.73348	36530
+O2	nettle-sha256	zext.h slli16;srli16	rocket	0.00000	0
+O2	nettle-sha256	sext.h slli16;srai16	rocket	0.00000	0
+O2	nettle-sha256	sext.b slli24;srai24	rocket	0.00000	0
+O2	nettle-sha256	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	nettle-sha256	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	nettle-sha256	auipc;addi (pc-relative address)	rocket	0.03387	1687
+O2	nettle-sha256	post-increment load l*;addi base	rocket	0.22568	11240
+O2	nettle-sha256	store with post-increment s*;addi base	rocket	0.58678	29224
+O2	nettle-sha256	A1 shift-add k1-3 (built)	p470	0.01187	562
+O2	nettle-sha256	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	nettle-sha256	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	nettle-sha256	wide shift-add k4-31	p470	0.76252	36530
+O2	nettle-sha256	zext.h slli16;srli16	p470	0.00000	0
+O2	nettle-sha256	sext.h slli16;srai16	p470	0.00000	0
+O2	nettle-sha256	sext.b slli24;srai24	p470	0.00000	0
+O2	nettle-sha256	andn/orn xori-1;and/or	p470	0.00000	0
+O2	nettle-sha256	lui;addi (32-bit constant)	p470	0.00000	0
+O2	nettle-sha256	auipc;addi (pc-relative address)	p470	0.08903	1687
+O2	nettle-sha256	A1 shift-add k1-3 (built)	nanhu	0.01273	562
+O2	nettle-sha256	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	nettle-sha256	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	nettle-sha256	wide shift-add k4-31	nanhu	0.82719	36530
+O2	nettle-sha256	zext.h slli16;srli16	nanhu	0.00000	0
+O2	nettle-sha256	sext.h slli16;srai16	nanhu	0.00000	0
+O2	nettle-sha256	sext.b slli24;srai24	nanhu	0.00000	0
+O2	nettle-sha256	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	nettle-sha256	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	nettle-sha256	auipc;addi (pc-relative address)	nanhu	0.04989	1687
+O2	nsichneu	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	nsichneu	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	nsichneu	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	nsichneu	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	nsichneu	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	nsichneu	wide shift-add k4-31	ibex2	0.00000	0
+O2	nsichneu	zext.h slli16;srli16	ibex2	0.00000	0
+O2	nsichneu	sext.h slli16;srai16	ibex2	0.00000	0
+O2	nsichneu	sext.b slli24;srai24	ibex2	0.00000	0
+O2	nsichneu	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	nsichneu	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	nsichneu	auipc;addi (pc-relative address)	ibex2	0.00005	2
+O2	nsichneu	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	nsichneu	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	nsichneu	post-increment load l*;addi base	ibex2	0.00000	0
+O2	nsichneu	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	nsichneu	mv;mv	ibex2	0.00000	0
+O2	nsichneu	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	nsichneu	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	nsichneu	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	nsichneu	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	nsichneu	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	nsichneu	wide shift-add k4-31	ibex3	0.00000	0
+O2	nsichneu	zext.h slli16;srli16	ibex3	0.00000	0
+O2	nsichneu	sext.h slli16;srai16	ibex3	0.00000	0
+O2	nsichneu	sext.b slli24;srai24	ibex3	0.00000	0
+O2	nsichneu	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	nsichneu	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	nsichneu	auipc;addi (pc-relative address)	ibex3	0.00005	2
+O2	nsichneu	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	nsichneu	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	nsichneu	post-increment load l*;addi base	ibex3	0.00000	0
+O2	nsichneu	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	nsichneu	mv;mv	ibex3	0.00000	0
+O2	nsichneu	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	nsichneu	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	nsichneu	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	nsichneu	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	nsichneu	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	nsichneu	wide shift-add k4-31	rocket	0.00000	0
+O2	nsichneu	zext.h slli16;srli16	rocket	0.00000	0
+O2	nsichneu	sext.h slli16;srai16	rocket	0.00000	0
+O2	nsichneu	sext.b slli24;srai24	rocket	0.00000	0
+O2	nsichneu	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	nsichneu	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	nsichneu	auipc;addi (pc-relative address)	rocket	0.00007	2
+O2	nsichneu	post-increment load l*;addi base	rocket	0.00000	0
+O2	nsichneu	store with post-increment s*;addi base	rocket	0.00000	0
+O2	nsichneu	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	nsichneu	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	nsichneu	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	nsichneu	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	nsichneu	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	nsichneu	wide shift-add k4-31	p470	0.00000	0
+O2	nsichneu	zext.h slli16;srli16	p470	0.00000	0
+O2	nsichneu	sext.h slli16;srai16	p470	0.00000	0
+O2	nsichneu	sext.b slli24;srai24	p470	0.00000	0
+O2	nsichneu	andn/orn xori-1;and/or	p470	0.00000	0
+O2	nsichneu	lui;addi (32-bit constant)	p470	0.00000	0
+O2	nsichneu	auipc;addi (pc-relative address)	p470	0.00004	2
+O2	nsichneu	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	nsichneu	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	nsichneu	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	nsichneu	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	nsichneu	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	nsichneu	wide shift-add k4-31	nanhu	0.00000	0
+O2	nsichneu	zext.h slli16;srli16	nanhu	0.00000	0
+O2	nsichneu	sext.h slli16;srai16	nanhu	0.00000	0
+O2	nsichneu	sext.b slli24;srai24	nanhu	0.00000	0
+O2	nsichneu	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	nsichneu	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	nsichneu	auipc;addi (pc-relative address)	nanhu	0.00005	2
+O2	picojpeg	A1 shift-add k1-3 (built)	ibex2	1.26076	55340
+O2	picojpeg	A2 add;lw/lbu 0 (built)	ibex2	0.03896	1710
+O2	picojpeg	scaled indexed load slli;add;lw/lbu 0	ibex2	0.03827	840
+O2	picojpeg	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.05058	2220
+O2	picojpeg	indexed load with offset add;l* off!=0	ibex2	0.06322	2775
+O2	picojpeg	wide shift-add k4-31	ibex2	0.00000	0
+O2	picojpeg	zext.h slli16;srli16	ibex2	2.12056	93080
+O2	picojpeg	sext.h slli16;srai16	ibex2	0.01276	560
+O2	picojpeg	sext.b slli24;srai24	ibex2	0.00000	0
+O2	picojpeg	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	picojpeg	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	picojpeg	auipc;addi (pc-relative address)	ibex2	0.13088	5745
+O2	picojpeg	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	picojpeg	load-op lw;add/xor/or/and/sub	ibex2	0.01914	840
+O2	picojpeg	post-increment load l*;addi base	ibex2	1.57003	68915
+O2	picojpeg	store with post-increment s*;addi base	ibex2	1.63644	71830
+O2	picojpeg	mv;mv	ibex2	0.84251	36981
+O2	picojpeg	A1 shift-add k1-3 (built)	ibex3	1.52755	55340
+O2	picojpeg	A2 add;lw/lbu 0 (built)	ibex3	0.04720	1710
+O2	picojpeg	scaled indexed load slli;add;lw/lbu 0	ibex3	0.04637	840
+O2	picojpeg	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.06128	2220
+O2	picojpeg	indexed load with offset add;l* off!=0	ibex3	0.07660	2775
+O2	picojpeg	wide shift-add k4-31	ibex3	0.00000	0
+O2	picojpeg	zext.h slli16;srli16	ibex3	2.56928	93080
+O2	picojpeg	sext.h slli16;srai16	ibex3	0.01546	560
+O2	picojpeg	sext.b slli24;srai24	ibex3	0.00000	0
+O2	picojpeg	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	picojpeg	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	picojpeg	auipc;addi (pc-relative address)	ibex3	0.15858	5745
+O2	picojpeg	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	picojpeg	load-op lw;add/xor/or/and/sub	ibex3	0.02319	840
+O2	picojpeg	post-increment load l*;addi base	ibex3	1.90226	68915
+O2	picojpeg	store with post-increment s*;addi base	ibex3	1.98272	71830
+O2	picojpeg	mv;mv	ibex3	1.02078	36981
+O2	picojpeg	A1 shift-add k1-3 (built)	rocket	1.05824	55340
+O2	picojpeg	A2 add;lw/lbu 0 (built)	rocket	0.03270	1710
+O2	picojpeg	scaled indexed load slli;add;lw/lbu 0	rocket	0.03213	840
+O2	picojpeg	indexed load, other widths add;lh/lhu/lb 0	rocket	0.04245	2220
+O2	picojpeg	indexed load with offset add;l* off!=0	rocket	0.05307	2775
+O2	picojpeg	wide shift-add k4-31	rocket	0.00000	0
+O2	picojpeg	zext.h slli16;srli16	rocket	1.77993	93080
+O2	picojpeg	sext.h slli16;srai16	rocket	0.01071	560
+O2	picojpeg	sext.b slli24;srai24	rocket	0.00000	0
+O2	picojpeg	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	picojpeg	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	picojpeg	auipc;addi (pc-relative address)	rocket	0.10986	5745
+O2	picojpeg	post-increment load l*;addi base	rocket	0.35778	68915
+O2	picojpeg	store with post-increment s*;addi base	rocket	1.37357	71830
+O2	picojpeg	A1 shift-add k1-3 (built)	p470	1.40824	55340
+O2	picojpeg	A2 add;lw/lbu 0 (built)	p470	0.06672	1710
+O2	picojpeg	scaled indexed load slli;add;lw/lbu 0	p470	0.12166	840
+O2	picojpeg	indexed load, other widths add;lh/lhu/lb 0	p470	0.06519	2220
+O2	picojpeg	indexed load with offset add;l* off!=0	p470	0.06867	2775
+O2	picojpeg	wide shift-add k4-31	p470	0.00000	0
+O2	picojpeg	zext.h slli16;srli16	p470	4.70908	93080
+O2	picojpeg	sext.h slli16;srai16	p470	0.01386	560
+O2	picojpeg	sext.b slli24;srai24	p470	0.00000	0
+O2	picojpeg	andn/orn xori-1;and/or	p470	0.00000	0
+O2	picojpeg	lui;addi (32-bit constant)	p470	0.00000	0
+O2	picojpeg	auipc;addi (pc-relative address)	p470	0.11427	5745
+O2	picojpeg	A1 shift-add k1-3 (built)	nanhu	0.13232	55340
+O2	picojpeg	A2 add;lw/lbu 0 (built)	nanhu	0.07917	1710
+O2	picojpeg	scaled indexed load slli;add;lw/lbu 0	nanhu	0.16254	840
+O2	picojpeg	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00216	2220
+O2	picojpeg	indexed load with offset add;l* off!=0	nanhu	0.00117	2775
+O2	picojpeg	wide shift-add k4-31	nanhu	0.00000	0
+O2	picojpeg	zext.h slli16;srli16	nanhu	6.13339	93080
+O2	picojpeg	sext.h slli16;srai16	nanhu	0.00054	560
+O2	picojpeg	sext.b slli24;srai24	nanhu	0.00000	0
+O2	picojpeg	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	picojpeg	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	picojpeg	auipc;addi (pc-relative address)	nanhu	0.10588	5745
+O2	qrduino	A1 shift-add k1-3 (built)	ibex2	0.03695	1480
+O2	qrduino	A2 add;lw/lbu 0 (built)	ibex2	2.29369	91875
+O2	qrduino	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00225	45
+O2	qrduino	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	qrduino	indexed load with offset add;l* off!=0	ibex2	0.04931	1975
+O2	qrduino	wide shift-add k4-31	ibex2	0.00000	0
+O2	qrduino	zext.h slli16;srli16	ibex2	0.00000	0
+O2	qrduino	sext.h slli16;srai16	ibex2	0.00000	0
+O2	qrduino	sext.b slli24;srai24	ibex2	0.04394	1760
+O2	qrduino	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	qrduino	lui;addi (32-bit constant)	ibex2	0.00025	10
+O2	qrduino	auipc;addi (pc-relative address)	ibex2	0.00190	76
+O2	qrduino	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	qrduino	load-op lw;add/xor/or/and/sub	ibex2	0.00474	190
+O2	qrduino	post-increment load l*;addi base	ibex2	0.03945	1580
+O2	qrduino	store with post-increment s*;addi base	ibex2	0.03870	1550
+O2	qrduino	mv;mv	ibex2	0.61492	24631
+O2	qrduino	A1 shift-add k1-3 (built)	ibex3	0.04175	1480
+O2	qrduino	A2 add;lw/lbu 0 (built)	ibex3	2.59175	91875
+O2	qrduino	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00254	45
+O2	qrduino	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	qrduino	indexed load with offset add;l* off!=0	ibex3	0.05571	1975
+O2	qrduino	wide shift-add k4-31	ibex3	0.00000	0
+O2	qrduino	zext.h slli16;srli16	ibex3	0.00000	0
+O2	qrduino	sext.h slli16;srai16	ibex3	0.00000	0
+O2	qrduino	sext.b slli24;srai24	ibex3	0.04965	1760
+O2	qrduino	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	qrduino	lui;addi (32-bit constant)	ibex3	0.00028	10
+O2	qrduino	auipc;addi (pc-relative address)	ibex3	0.00214	76
+O2	qrduino	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	qrduino	load-op lw;add/xor/or/and/sub	ibex3	0.00536	190
+O2	qrduino	post-increment load l*;addi base	ibex3	0.04457	1580
+O2	qrduino	store with post-increment s*;addi base	ibex3	0.04372	1550
+O2	qrduino	mv;mv	ibex3	0.69483	24631
+O2	qrduino	A1 shift-add k1-3 (built)	rocket	0.04224	1480
+O2	qrduino	A2 add;lw/lbu 0 (built)	rocket	3.28009	91875
+O2	qrduino	scaled indexed load slli;add;lw/lbu 0	rocket	0.00257	45
+O2	qrduino	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	qrduino	indexed load with offset add;l* off!=0	rocket	0.05637	1975
+O2	qrduino	wide shift-add k4-31	rocket	0.00000	0
+O2	qrduino	zext.h slli16;srli16	rocket	0.00000	0
+O2	qrduino	sext.h slli16;srai16	rocket	0.00000	0
+O2	qrduino	sext.b slli24;srai24	rocket	0.05024	1760
+O2	qrduino	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	qrduino	lui;addi (32-bit constant)	rocket	0.00029	10
+O2	qrduino	auipc;addi (pc-relative address)	rocket	0.00217	76
+O2	qrduino	post-increment load l*;addi base	rocket	0.04424	1580
+O2	qrduino	store with post-increment s*;addi base	rocket	0.04424	1550
+O2	qrduino	A1 shift-add k1-3 (built)	p470	0.03998	1480
+O2	qrduino	A2 add;lw/lbu 0 (built)	p470	2.06187	91875
+O2	qrduino	scaled indexed load slli;add;lw/lbu 0	p470	0.00252	45
+O2	qrduino	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	qrduino	indexed load with offset add;l* off!=0	p470	0.16478	1975
+O2	qrduino	wide shift-add k4-31	p470	0.00000	0
+O2	qrduino	zext.h slli16;srli16	p470	0.00000	0
+O2	qrduino	sext.h slli16;srai16	p470	0.00000	0
+O2	qrduino	sext.b slli24;srai24	p470	0.00147	1760
+O2	qrduino	andn/orn xori-1;and/or	p470	0.00000	0
+O2	qrduino	lui;addi (32-bit constant)	p470	0.00057	10
+O2	qrduino	auipc;addi (pc-relative address)	p470	0.00227	76
+O2	qrduino	A1 shift-add k1-3 (built)	nanhu	0.00487	1480
+O2	qrduino	A2 add;lw/lbu 0 (built)	nanhu	3.73141	91875
+O2	qrduino	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00118	45
+O2	qrduino	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	qrduino	indexed load with offset add;l* off!=0	nanhu	0.18443	1975
+O2	qrduino	wide shift-add k4-31	nanhu	0.00000	0
+O2	qrduino	zext.h slli16;srli16	nanhu	0.00000	0
+O2	qrduino	sext.h slli16;srai16	nanhu	0.00000	0
+O2	qrduino	sext.b slli24;srai24	nanhu	0.00185	1760
+O2	qrduino	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	qrduino	lui;addi (32-bit constant)	nanhu	0.00022	10
+O2	qrduino	auipc;addi (pc-relative address)	nanhu	0.00164	76
+O2	sglib-combined	A1 shift-add k1-3 (built)	ibex2	1.58548	67301
+O2	sglib-combined	A2 add;lw/lbu 0 (built)	ibex2	0.30673	13020
+O2	sglib-combined	scaled indexed load slli;add;lw/lbu 0	ibex2	0.61345	13020
+O2	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	sglib-combined	indexed load with offset add;l* off!=0	ibex2	0.07303	3100
+O2	sglib-combined	wide shift-add k4-31	ibex2	0.00000	0
+O2	sglib-combined	zext.h slli16;srli16	ibex2	0.00000	0
+O2	sglib-combined	sext.h slli16;srai16	ibex2	0.29139	12369
+O2	sglib-combined	sext.b slli24;srai24	ibex2	0.00000	0
+O2	sglib-combined	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	sglib-combined	lui;addi (32-bit constant)	ibex2	0.00219	93
+O2	sglib-combined	auipc;addi (pc-relative address)	ibex2	0.00441	187
+O2	sglib-combined	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	sglib-combined	load-op lw;add/xor/or/and/sub	ibex2	0.39728	16864
+O2	sglib-combined	post-increment load l*;addi base	ibex2	0.55284	23467
+O2	sglib-combined	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	sglib-combined	mv;mv	ibex2	0.00000	0
+O2	sglib-combined	A1 shift-add k1-3 (built)	ibex3	1.91771	67301
+O2	sglib-combined	A2 add;lw/lbu 0 (built)	ibex3	0.37100	13020
+O2	sglib-combined	scaled indexed load slli;add;lw/lbu 0	ibex3	0.74200	13020
+O2	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	sglib-combined	indexed load with offset add;l* off!=0	ibex3	0.08833	3100
+O2	sglib-combined	wide shift-add k4-31	ibex3	0.00000	0
+O2	sglib-combined	zext.h slli16;srli16	ibex3	0.00000	0
+O2	sglib-combined	sext.h slli16;srai16	ibex3	0.35245	12369
+O2	sglib-combined	sext.b slli24;srai24	ibex3	0.00000	0
+O2	sglib-combined	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	sglib-combined	lui;addi (32-bit constant)	ibex3	0.00265	93
+O2	sglib-combined	auipc;addi (pc-relative address)	ibex3	0.00533	187
+O2	sglib-combined	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	sglib-combined	load-op lw;add/xor/or/and/sub	ibex3	0.48053	16864
+O2	sglib-combined	post-increment load l*;addi base	ibex3	0.66868	23467
+O2	sglib-combined	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	sglib-combined	mv;mv	ibex3	0.00000	0
+O2	sglib-combined	A1 shift-add k1-3 (built)	rocket	1.10321	67301
+O2	sglib-combined	A2 add;lw/lbu 0 (built)	rocket	0.21343	13020
+O2	sglib-combined	scaled indexed load slli;add;lw/lbu 0	rocket	0.42685	13020
+O2	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	sglib-combined	indexed load with offset add;l* off!=0	rocket	0.05082	3100
+O2	sglib-combined	wide shift-add k4-31	rocket	0.00000	0
+O2	sglib-combined	zext.h slli16;srli16	rocket	0.00000	0
+O2	sglib-combined	sext.h slli16;srai16	rocket	0.20276	12369
+O2	sglib-combined	sext.b slli24;srai24	rocket	0.00000	0
+O2	sglib-combined	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	sglib-combined	lui;addi (32-bit constant)	rocket	0.00152	93
+O2	sglib-combined	auipc;addi (pc-relative address)	rocket	0.00307	187
+O2	sglib-combined	post-increment load l*;addi base	rocket	0.00000	23467
+O2	sglib-combined	store with post-increment s*;addi base	rocket	0.00000	0
+O2	sglib-combined	A1 shift-add k1-3 (built)	p470	1.67564	67301
+O2	sglib-combined	A2 add;lw/lbu 0 (built)	p470	0.28926	13020
+O2	sglib-combined	scaled indexed load slli;add;lw/lbu 0	p470	0.29777	13020
+O2	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	sglib-combined	indexed load with offset add;l* off!=0	p470	0.20256	3100
+O2	sglib-combined	wide shift-add k4-31	p470	0.00000	0
+O2	sglib-combined	zext.h slli16;srli16	p470	0.00000	0
+O2	sglib-combined	sext.h slli16;srai16	p470	0.20795	12369
+O2	sglib-combined	sext.b slli24;srai24	p470	0.00000	0
+O2	sglib-combined	andn/orn xori-1;and/or	p470	0.00000	0
+O2	sglib-combined	lui;addi (32-bit constant)	p470	0.00346	93
+O2	sglib-combined	auipc;addi (pc-relative address)	p470	0.00626	187
+O2	sglib-combined	A1 shift-add k1-3 (built)	nanhu	1.81078	67301
+O2	sglib-combined	A2 add;lw/lbu 0 (built)	nanhu	0.01014	13020
+O2	sglib-combined	scaled indexed load slli;add;lw/lbu 0	nanhu	0.02027	13020
+O2	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	sglib-combined	indexed load with offset add;l* off!=0	nanhu	0.24132	3100
+O2	sglib-combined	wide shift-add k4-31	nanhu	0.00000	0
+O2	sglib-combined	zext.h slli16;srli16	nanhu	0.00000	0
+O2	sglib-combined	sext.h slli16;srai16	nanhu	0.12508	12369
+O2	sglib-combined	sext.b slli24;srai24	nanhu	0.00000	0
+O2	sglib-combined	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	sglib-combined	lui;addi (32-bit constant)	nanhu	0.00171	93
+O2	sglib-combined	auipc;addi (pc-relative address)	nanhu	0.00379	187
+O2	slre	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	slre	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	slre	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	slre	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	slre	indexed load with offset add;l* off!=0	ibex2	0.07765	3132
+O2	slre	wide shift-add k4-31	ibex2	0.18695	7540
+O2	slre	zext.h slli16;srli16	ibex2	0.00000	0
+O2	slre	sext.h slli16;srai16	ibex2	0.00000	0
+O2	slre	sext.b slli24;srai24	ibex2	0.00000	0
+O2	slre	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	slre	lui;addi (32-bit constant)	ibex2	0.03739	1508
+O2	slre	auipc;addi (pc-relative address)	ibex2	0.01438	580
+O2	slre	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	slre	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	slre	post-increment load l*;addi base	ibex2	0.06327	2552
+O2	slre	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	slre	mv;mv	ibex2	2.07653	83752
+O2	slre	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	slre	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	slre	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	slre	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	slre	indexed load with offset add;l* off!=0	ibex3	0.09500	3132
+O2	slre	wide shift-add k4-31	ibex3	0.22871	7540
+O2	slre	zext.h slli16;srli16	ibex3	0.00000	0
+O2	slre	sext.h slli16;srai16	ibex3	0.00000	0
+O2	slre	sext.b slli24;srai24	ibex3	0.00000	0
+O2	slre	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	slre	lui;addi (32-bit constant)	ibex3	0.04574	1508
+O2	slre	auipc;addi (pc-relative address)	ibex3	0.01759	580
+O2	slre	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	slre	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	slre	post-increment load l*;addi base	ibex3	0.07741	2552
+O2	slre	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	slre	mv;mv	ibex3	2.54043	83752
+O2	slre	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	slre	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	slre	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	slre	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	slre	indexed load with offset add;l* off!=0	rocket	0.04724	3132
+O2	slre	wide shift-add k4-31	rocket	0.11373	7540
+O2	slre	zext.h slli16;srli16	rocket	0.00000	0
+O2	slre	sext.h slli16;srai16	rocket	0.00000	0
+O2	slre	sext.b slli24;srai24	rocket	0.00000	0
+O2	slre	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	slre	lui;addi (32-bit constant)	rocket	0.02275	1508
+O2	slre	auipc;addi (pc-relative address)	rocket	0.00875	580
+O2	slre	post-increment load l*;addi base	rocket	0.00000	2552
+O2	slre	store with post-increment s*;addi base	rocket	0.00000	0
+O2	slre	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	slre	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	slre	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	slre	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	slre	indexed load with offset add;l* off!=0	p470	0.06704	3132
+O2	slre	wide shift-add k4-31	p470	0.08622	7540
+O2	slre	zext.h slli16;srli16	p470	0.00000	0
+O2	slre	sext.h slli16;srai16	p470	0.00000	0
+O2	slre	sext.b slli24;srai24	p470	0.00000	0
+O2	slre	andn/orn xori-1;and/or	p470	0.00000	0
+O2	slre	lui;addi (32-bit constant)	p470	0.03439	1508
+O2	slre	auipc;addi (pc-relative address)	p470	0.04002	580
+O2	slre	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	slre	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	slre	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	slre	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	slre	indexed load with offset add;l* off!=0	nanhu	0.00324	3132
+O2	slre	wide shift-add k4-31	nanhu	0.00780	7540
+O2	slre	zext.h slli16;srli16	nanhu	0.00000	0
+O2	slre	sext.h slli16;srai16	nanhu	0.00000	0
+O2	slre	sext.b slli24;srai24	nanhu	0.00000	0
+O2	slre	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	slre	lui;addi (32-bit constant)	nanhu	0.04010	1508
+O2	slre	auipc;addi (pc-relative address)	nanhu	0.01128	580
+O2	statemate	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	statemate	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	statemate	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	statemate	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	statemate	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	statemate	wide shift-add k4-31	ibex2	0.00000	0
+O2	statemate	zext.h slli16;srli16	ibex2	0.00000	0
+O2	statemate	sext.h slli16;srai16	ibex2	0.00000	0
+O2	statemate	sext.b slli24;srai24	ibex2	0.00000	0
+O2	statemate	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	statemate	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	statemate	auipc;addi (pc-relative address)	ibex2	0.00000	0
+O2	statemate	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	statemate	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	statemate	post-increment load l*;addi base	ibex2	0.00000	0
+O2	statemate	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	statemate	mv;mv	ibex2	0.09488	3330
+O2	statemate	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	statemate	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	statemate	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	statemate	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	statemate	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	statemate	wide shift-add k4-31	ibex3	0.00000	0
+O2	statemate	zext.h slli16;srli16	ibex3	0.00000	0
+O2	statemate	sext.h slli16;srai16	ibex3	0.00000	0
+O2	statemate	sext.b slli24;srai24	ibex3	0.00000	0
+O2	statemate	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	statemate	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	statemate	auipc;addi (pc-relative address)	ibex3	0.00000	0
+O2	statemate	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	statemate	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	statemate	post-increment load l*;addi base	ibex3	0.00000	0
+O2	statemate	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	statemate	mv;mv	ibex3	0.15267	3330
+O2	statemate	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	statemate	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	statemate	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	statemate	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	statemate	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	statemate	wide shift-add k4-31	rocket	0.00000	0
+O2	statemate	zext.h slli16;srli16	rocket	0.00000	0
+O2	statemate	sext.h slli16;srai16	rocket	0.00000	0
+O2	statemate	sext.b slli24;srai24	rocket	0.00000	0
+O2	statemate	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	statemate	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	statemate	auipc;addi (pc-relative address)	rocket	0.00000	0
+O2	statemate	post-increment load l*;addi base	rocket	0.00000	0
+O2	statemate	store with post-increment s*;addi base	rocket	0.00000	0
+O2	statemate	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	statemate	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	statemate	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	statemate	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	statemate	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	statemate	wide shift-add k4-31	p470	0.00000	0
+O2	statemate	zext.h slli16;srli16	p470	0.00000	0
+O2	statemate	sext.h slli16;srai16	p470	0.00000	0
+O2	statemate	sext.b slli24;srai24	p470	0.00000	0
+O2	statemate	andn/orn xori-1;and/or	p470	0.00000	0
+O2	statemate	lui;addi (32-bit constant)	p470	0.00000	0
+O2	statemate	auipc;addi (pc-relative address)	p470	0.00000	0
+O2	statemate	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	statemate	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	statemate	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	statemate	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	statemate	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	statemate	wide shift-add k4-31	nanhu	0.00000	0
+O2	statemate	zext.h slli16;srli16	nanhu	0.00000	0
+O2	statemate	sext.h slli16;srai16	nanhu	0.00000	0
+O2	statemate	sext.b slli24;srai24	nanhu	0.00000	0
+O2	statemate	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	statemate	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	statemate	auipc;addi (pc-relative address)	nanhu	0.00000	0
+O2	tarfind	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	tarfind	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	tarfind	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	tarfind	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	tarfind	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	tarfind	wide shift-add k4-31	ibex2	0.00000	0
+O2	tarfind	zext.h slli16;srli16	ibex2	0.00000	0
+O2	tarfind	sext.h slli16;srai16	ibex2	0.00000	0
+O2	tarfind	sext.b slli24;srai24	ibex2	0.00000	0
+O2	tarfind	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	tarfind	lui;addi (32-bit constant)	ibex2	3.98207	70932
+O2	tarfind	auipc;addi (pc-relative address)	ibex2	0.00258	46
+O2	tarfind	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	tarfind	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	tarfind	post-increment load l*;addi base	ibex2	0.00000	0
+O2	tarfind	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	tarfind	mv;mv	ibex2	0.25824	4600
+O2	tarfind	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	tarfind	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	tarfind	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	tarfind	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	tarfind	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	tarfind	wide shift-add k4-31	ibex3	0.00000	0
+O2	tarfind	zext.h slli16;srli16	ibex3	0.00000	0
+O2	tarfind	sext.h slli16;srai16	ibex3	0.00000	0
+O2	tarfind	sext.b slli24;srai24	ibex3	0.00000	0
+O2	tarfind	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	tarfind	lui;addi (32-bit constant)	ibex3	4.57757	70932
+O2	tarfind	auipc;addi (pc-relative address)	ibex3	0.00297	46
+O2	tarfind	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	tarfind	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	tarfind	post-increment load l*;addi base	ibex3	0.00000	0
+O2	tarfind	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	tarfind	mv;mv	ibex3	0.29686	4600
+O2	tarfind	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	tarfind	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	tarfind	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	tarfind	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	tarfind	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	tarfind	wide shift-add k4-31	rocket	0.00000	0
+O2	tarfind	zext.h slli16;srli16	rocket	0.00000	0
+O2	tarfind	sext.h slli16;srai16	rocket	0.00000	0
+O2	tarfind	sext.b slli24;srai24	rocket	0.00000	0
+O2	tarfind	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	tarfind	lui;addi (32-bit constant)	rocket	1.38527	70932
+O2	tarfind	auipc;addi (pc-relative address)	rocket	0.00090	46
+O2	tarfind	post-increment load l*;addi base	rocket	0.00000	0
+O2	tarfind	store with post-increment s*;addi base	rocket	0.00000	0
+O2	tarfind	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	tarfind	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	tarfind	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	tarfind	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	tarfind	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	tarfind	wide shift-add k4-31	p470	0.00000	0
+O2	tarfind	zext.h slli16;srli16	p470	0.00000	0
+O2	tarfind	sext.h slli16;srai16	p470	0.00000	0
+O2	tarfind	sext.b slli24;srai24	p470	0.00000	0
+O2	tarfind	andn/orn xori-1;and/or	p470	0.00000	0
+O2	tarfind	lui;addi (32-bit constant)	p470	3.28562	70932
+O2	tarfind	auipc;addi (pc-relative address)	p470	0.01121	46
+O2	tarfind	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	tarfind	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	tarfind	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	tarfind	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	tarfind	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	tarfind	wide shift-add k4-31	nanhu	0.00000	0
+O2	tarfind	zext.h slli16;srli16	nanhu	0.00000	0
+O2	tarfind	sext.h slli16;srai16	nanhu	0.00000	0
+O2	tarfind	sext.b slli24;srai24	nanhu	0.00000	0
+O2	tarfind	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	tarfind	lui;addi (32-bit constant)	nanhu	0.61627	70932
+O2	tarfind	auipc;addi (pc-relative address)	nanhu	0.00497	46
+O2	ud	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	ud	A2 add;lw/lbu 0 (built)	ibex2	0.03318	1785
+O2	ud	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	ud	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	ud	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	ud	wide shift-add k4-31	ibex2	0.00000	0
+O2	ud	zext.h slli16;srli16	ibex2	0.00000	0
+O2	ud	sext.h slli16;srai16	ibex2	0.00000	0
+O2	ud	sext.b slli24;srai24	ibex2	0.00000	0
+O2	ud	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	ud	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	ud	auipc;addi (pc-relative address)	ibex2	0.00000	0
+O2	ud	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	ud	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	ud	post-increment load l*;addi base	ibex2	2.82014	151725
+O2	ud	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	ud	mv;mv	ibex2	0.53087	28561
+O2	ud	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	ud	A2 add;lw/lbu 0 (built)	ibex3	0.03734	1785
+O2	ud	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	ud	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	ud	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	ud	wide shift-add k4-31	ibex3	0.00000	0
+O2	ud	zext.h slli16;srli16	ibex3	0.00000	0
+O2	ud	sext.h slli16;srai16	ibex3	0.00000	0
+O2	ud	sext.b slli24;srai24	ibex3	0.00000	0
+O2	ud	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	ud	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	ud	auipc;addi (pc-relative address)	ibex3	0.00000	0
+O2	ud	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	ud	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	ud	post-increment load l*;addi base	ibex3	3.17399	151725
+O2	ud	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	ud	mv;mv	ibex3	0.59748	28561
+O2	ud	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	ud	A2 add;lw/lbu 0 (built)	rocket	0.04037	1785
+O2	ud	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	ud	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	ud	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	ud	wide shift-add k4-31	rocket	0.00000	0
+O2	ud	zext.h slli16;srli16	rocket	0.00000	0
+O2	ud	sext.h slli16;srai16	rocket	0.00000	0
+O2	ud	sext.b slli24;srai24	rocket	0.00000	0
+O2	ud	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	ud	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	ud	auipc;addi (pc-relative address)	rocket	0.00000	0
+O2	ud	post-increment load l*;addi base	rocket	3.43150	151725
+O2	ud	store with post-increment s*;addi base	rocket	0.00000	0
+O2	ud	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	ud	A2 add;lw/lbu 0 (built)	p470	0.00000	1785
+O2	ud	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	ud	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	ud	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	ud	wide shift-add k4-31	p470	0.00000	0
+O2	ud	zext.h slli16;srli16	p470	0.00000	0
+O2	ud	sext.h slli16;srai16	p470	0.00000	0
+O2	ud	sext.b slli24;srai24	p470	0.00000	0
+O2	ud	andn/orn xori-1;and/or	p470	0.00000	0
+O2	ud	lui;addi (32-bit constant)	p470	0.00000	0
+O2	ud	auipc;addi (pc-relative address)	p470	0.00000	0
+O2	ud	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	ud	A2 add;lw/lbu 0 (built)	nanhu	0.00000	1785
+O2	ud	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	ud	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	ud	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	ud	wide shift-add k4-31	nanhu	0.00000	0
+O2	ud	zext.h slli16;srli16	nanhu	0.00000	0
+O2	ud	sext.h slli16;srai16	nanhu	0.00000	0
+O2	ud	sext.b slli24;srai24	nanhu	0.00000	0
+O2	ud	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	ud	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	ud	auipc;addi (pc-relative address)	nanhu	0.00000	0
+O2	wikisort	A1 shift-add k1-3 (built)	ibex2	0.10857	2282
+O2	wikisort	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+O2	wikisort	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	wikisort	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	wikisort	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	wikisort	wide shift-add k4-31	ibex2	0.00000	0
+O2	wikisort	zext.h slli16;srli16	ibex2	0.00000	0
+O2	wikisort	sext.h slli16;srai16	ibex2	0.00000	0
+O2	wikisort	sext.b slli24;srai24	ibex2	0.00000	0
+O2	wikisort	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	wikisort	lui;addi (32-bit constant)	ibex2	0.46018	9672
+O2	wikisort	auipc;addi (pc-relative address)	ibex2	0.00776	163
+O2	wikisort	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	wikisort	load-op lw;add/xor/or/and/sub	ibex2	0.01285	270
+O2	wikisort	post-increment load l*;addi base	ibex2	0.77362	16260
+O2	wikisort	store with post-increment s*;addi base	ibex2	0.16938	3560
+O2	wikisort	mv;mv	ibex2	0.42664	8967
+O2	wikisort	A1 shift-add k1-3 (built)	ibex3	0.14187	2282
+O2	wikisort	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+O2	wikisort	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	wikisort	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	wikisort	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	wikisort	wide shift-add k4-31	ibex3	0.00000	0
+O2	wikisort	zext.h slli16;srli16	ibex3	0.00000	0
+O2	wikisort	sext.h slli16;srai16	ibex3	0.00000	0
+O2	wikisort	sext.b slli24;srai24	ibex3	0.00000	0
+O2	wikisort	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	wikisort	lui;addi (32-bit constant)	ibex3	0.60130	9672
+O2	wikisort	auipc;addi (pc-relative address)	ibex3	0.01013	163
+O2	wikisort	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	wikisort	load-op lw;add/xor/or/and/sub	ibex3	0.01679	270
+O2	wikisort	post-increment load l*;addi base	ibex3	1.01087	16260
+O2	wikisort	store with post-increment s*;addi base	ibex3	0.22132	3560
+O2	wikisort	mv;mv	ibex3	0.55747	8967
+O2	wikisort	A1 shift-add k1-3 (built)	rocket	0.03272	2282
+O2	wikisort	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+O2	wikisort	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	wikisort	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	wikisort	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	wikisort	wide shift-add k4-31	rocket	0.00000	0
+O2	wikisort	zext.h slli16;srli16	rocket	0.00000	0
+O2	wikisort	sext.h slli16;srai16	rocket	0.00000	0
+O2	wikisort	sext.b slli24;srai24	rocket	0.00000	0
+O2	wikisort	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	wikisort	lui;addi (32-bit constant)	rocket	0.13867	9672
+O2	wikisort	auipc;addi (pc-relative address)	rocket	0.00234	163
+O2	wikisort	post-increment load l*;addi base	rocket	0.05104	16260
+O2	wikisort	store with post-increment s*;addi base	rocket	0.05104	3560
+O2	wikisort	A1 shift-add k1-3 (built)	p470	0.19416	2282
+O2	wikisort	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+O2	wikisort	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	wikisort	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	wikisort	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	wikisort	wide shift-add k4-31	p470	0.00000	0
+O2	wikisort	zext.h slli16;srli16	p470	0.00000	0
+O2	wikisort	sext.h slli16;srai16	p470	0.00000	0
+O2	wikisort	sext.b slli24;srai24	p470	0.00000	0
+O2	wikisort	andn/orn xori-1;and/or	p470	0.00000	0
+O2	wikisort	lui;addi (32-bit constant)	p470	0.30513	9672
+O2	wikisort	auipc;addi (pc-relative address)	p470	0.00520	163
+O2	wikisort	A1 shift-add k1-3 (built)	nanhu	0.34560	2282
+O2	wikisort	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+O2	wikisort	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	wikisort	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	wikisort	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	wikisort	wide shift-add k4-31	nanhu	0.00000	0
+O2	wikisort	zext.h slli16;srli16	nanhu	0.00000	0
+O2	wikisort	sext.h slli16;srai16	nanhu	0.00000	0
+O2	wikisort	sext.b slli24;srai24	nanhu	0.00000	0
+O2	wikisort	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	wikisort	lui;addi (32-bit constant)	nanhu	0.09076	9672
+O2	wikisort	auipc;addi (pc-relative address)	nanhu	0.00390	163
+O2	xgboost	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+O2	xgboost	A2 add;lw/lbu 0 (built)	ibex2	3.59100	183282
+O2	xgboost	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+O2	xgboost	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+O2	xgboost	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+O2	xgboost	wide shift-add k4-31	ibex2	0.00251	128
+O2	xgboost	zext.h slli16;srli16	ibex2	0.00000	0
+O2	xgboost	sext.h slli16;srai16	ibex2	0.00000	0
+O2	xgboost	sext.b slli24;srai24	ibex2	0.00000	0
+O2	xgboost	andn/orn xori-1;and/or	ibex2	0.00000	0
+O2	xgboost	lui;addi (32-bit constant)	ibex2	0.00000	0
+O2	xgboost	auipc;addi (pc-relative address)	ibex2	0.01759	898
+O2	xgboost	lui;load/store (absolute address)	ibex2	0.00000	0
+O2	xgboost	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+O2	xgboost	post-increment load l*;addi base	ibex2	0.00000	0
+O2	xgboost	store with post-increment s*;addi base	ibex2	0.00000	0
+O2	xgboost	mv;mv	ibex2	0.00633	323
+O2	xgboost	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+O2	xgboost	A2 add;lw/lbu 0 (built)	ibex3	4.21732	183282
+O2	xgboost	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+O2	xgboost	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+O2	xgboost	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+O2	xgboost	wide shift-add k4-31	ibex3	0.00295	128
+O2	xgboost	zext.h slli16;srli16	ibex3	0.00000	0
+O2	xgboost	sext.h slli16;srai16	ibex3	0.00000	0
+O2	xgboost	sext.b slli24;srai24	ibex3	0.00000	0
+O2	xgboost	andn/orn xori-1;and/or	ibex3	0.00000	0
+O2	xgboost	lui;addi (32-bit constant)	ibex3	0.00000	0
+O2	xgboost	auipc;addi (pc-relative address)	ibex3	0.02066	898
+O2	xgboost	lui;load/store (absolute address)	ibex3	0.00000	0
+O2	xgboost	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+O2	xgboost	post-increment load l*;addi base	ibex3	0.00000	0
+O2	xgboost	store with post-increment s*;addi base	ibex3	0.00000	0
+O2	xgboost	mv;mv	ibex3	0.00743	323
+O2	xgboost	A1 shift-add k1-3 (built)	rocket	0.00000	0
+O2	xgboost	A2 add;lw/lbu 0 (built)	rocket	4.32960	183282
+O2	xgboost	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+O2	xgboost	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+O2	xgboost	indexed load with offset add;l* off!=0	rocket	0.00000	0
+O2	xgboost	wide shift-add k4-31	rocket	0.00302	128
+O2	xgboost	zext.h slli16;srli16	rocket	0.00000	0
+O2	xgboost	sext.h slli16;srai16	rocket	0.00000	0
+O2	xgboost	sext.b slli24;srai24	rocket	0.00000	0
+O2	xgboost	andn/orn xori-1;and/or	rocket	0.00000	0
+O2	xgboost	lui;addi (32-bit constant)	rocket	0.00000	0
+O2	xgboost	auipc;addi (pc-relative address)	rocket	0.02121	898
+O2	xgboost	post-increment load l*;addi base	rocket	0.00000	0
+O2	xgboost	store with post-increment s*;addi base	rocket	0.00000	0
+O2	xgboost	A1 shift-add k1-3 (built)	p470	0.00000	0
+O2	xgboost	A2 add;lw/lbu 0 (built)	p470	7.11049	183282
+O2	xgboost	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+O2	xgboost	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+O2	xgboost	indexed load with offset add;l* off!=0	p470	0.00000	0
+O2	xgboost	wide shift-add k4-31	p470	0.00516	128
+O2	xgboost	zext.h slli16;srli16	p470	0.00000	0
+O2	xgboost	sext.h slli16;srai16	p470	0.00000	0
+O2	xgboost	sext.b slli24;srai24	p470	0.00000	0
+O2	xgboost	andn/orn xori-1;and/or	p470	0.00000	0
+O2	xgboost	lui;addi (32-bit constant)	p470	0.00000	0
+O2	xgboost	auipc;addi (pc-relative address)	p470	0.00497	898
+O2	xgboost	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+O2	xgboost	A2 add;lw/lbu 0 (built)	nanhu	0.07820	183282
+O2	xgboost	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+O2	xgboost	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+O2	xgboost	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+O2	xgboost	wide shift-add k4-31	nanhu	0.00120	128
+O2	xgboost	zext.h slli16;srli16	nanhu	0.00000	0
+O2	xgboost	sext.h slli16;srai16	nanhu	0.00000	0
+O2	xgboost	sext.b slli24;srai24	nanhu	0.00000	0
+O2	xgboost	andn/orn xori-1;and/or	nanhu	0.00000	0
+O2	xgboost	lui;addi (32-bit constant)	nanhu	0.00000	0
+O2	xgboost	auipc;addi (pc-relative address)	nanhu	0.00421	898
+Os	aha-mont64	A1 shift-add k1-3 (built)	ibex2	2.87207	181248
+Os	aha-mont64	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	aha-mont64	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	aha-mont64	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	aha-mont64	wide shift-add k4-31	ibex2	0.00000	0
+Os	aha-mont64	zext.h slli16;srli16	ibex2	0.00000	0
+Os	aha-mont64	sext.h slli16;srai16	ibex2	0.00000	0
+Os	aha-mont64	sext.b slli24;srai24	ibex2	0.00000	0
+Os	aha-mont64	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	aha-mont64	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	aha-mont64	auipc;addi (pc-relative address)	ibex2	0.00000	0
+Os	aha-mont64	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	aha-mont64	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	aha-mont64	post-increment load l*;addi base	ibex2	0.00000	0
+Os	aha-mont64	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	aha-mont64	mv;mv	ibex2	0.15707	9912
+Os	aha-mont64	A1 shift-add k1-3 (built)	ibex3	2.90621	181248
+Os	aha-mont64	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	aha-mont64	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	aha-mont64	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	aha-mont64	wide shift-add k4-31	ibex3	0.00000	0
+Os	aha-mont64	zext.h slli16;srli16	ibex3	0.00000	0
+Os	aha-mont64	sext.h slli16;srai16	ibex3	0.00000	0
+Os	aha-mont64	sext.b slli24;srai24	ibex3	0.00000	0
+Os	aha-mont64	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	aha-mont64	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	aha-mont64	auipc;addi (pc-relative address)	ibex3	0.00000	0
+Os	aha-mont64	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	aha-mont64	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	aha-mont64	post-increment load l*;addi base	ibex3	0.00000	0
+Os	aha-mont64	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	aha-mont64	mv;mv	ibex3	0.15893	9912
+Os	aha-mont64	A1 shift-add k1-3 (built)	rocket	2.96948	181248
+Os	aha-mont64	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	aha-mont64	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	aha-mont64	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	aha-mont64	wide shift-add k4-31	rocket	0.00000	0
+Os	aha-mont64	zext.h slli16;srli16	rocket	0.00000	0
+Os	aha-mont64	sext.h slli16;srai16	rocket	0.00000	0
+Os	aha-mont64	sext.b slli24;srai24	rocket	0.00000	0
+Os	aha-mont64	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	aha-mont64	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	aha-mont64	auipc;addi (pc-relative address)	rocket	0.00000	0
+Os	aha-mont64	post-increment load l*;addi base	rocket	0.00000	0
+Os	aha-mont64	store with post-increment s*;addi base	rocket	0.00000	0
+Os	aha-mont64	A1 shift-add k1-3 (built)	p470	3.17589	181248
+Os	aha-mont64	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	aha-mont64	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	aha-mont64	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	aha-mont64	wide shift-add k4-31	p470	0.00000	0
+Os	aha-mont64	zext.h slli16;srli16	p470	0.00000	0
+Os	aha-mont64	sext.h slli16;srai16	p470	0.00000	0
+Os	aha-mont64	sext.b slli24;srai24	p470	0.00000	0
+Os	aha-mont64	andn/orn xori-1;and/or	p470	0.00000	0
+Os	aha-mont64	lui;addi (32-bit constant)	p470	0.00000	0
+Os	aha-mont64	auipc;addi (pc-relative address)	p470	0.00000	0
+Os	aha-mont64	A1 shift-add k1-3 (built)	nanhu	3.04236	181248
+Os	aha-mont64	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	aha-mont64	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	aha-mont64	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	aha-mont64	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	aha-mont64	wide shift-add k4-31	nanhu	0.00000	0
+Os	aha-mont64	zext.h slli16;srli16	nanhu	0.00000	0
+Os	aha-mont64	sext.h slli16;srai16	nanhu	0.00000	0
+Os	aha-mont64	sext.b slli24;srai24	nanhu	0.00000	0
+Os	aha-mont64	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	aha-mont64	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	aha-mont64	auipc;addi (pc-relative address)	nanhu	0.00000	0
+Os	crc32	A1 shift-add k1-3 (built)	ibex2	3.12012	174080
+Os	crc32	A2 add;lw/lbu 0 (built)	ibex2	3.12012	174080
+Os	crc32	scaled indexed load slli;add;lw/lbu 0	ibex2	6.24025	174080
+Os	crc32	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	crc32	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	crc32	wide shift-add k4-31	ibex2	0.00000	0
+Os	crc32	zext.h slli16;srli16	ibex2	0.00000	0
+Os	crc32	sext.h slli16;srai16	ibex2	0.00000	0
+Os	crc32	sext.b slli24;srai24	ibex2	0.00000	0
+Os	crc32	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	crc32	lui;addi (32-bit constant)	ibex2	6.24025	348160
+Os	crc32	auipc;addi (pc-relative address)	ibex2	0.00305	170
+Os	crc32	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	crc32	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	crc32	post-increment load l*;addi base	ibex2	0.00305	170
+Os	crc32	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	crc32	mv;mv	ibex2	0.00000	0
+Os	crc32	A1 shift-add k1-3 (built)	ibex3	3.44362	174080
+Os	crc32	A2 add;lw/lbu 0 (built)	ibex3	3.44362	174080
+Os	crc32	scaled indexed load slli;add;lw/lbu 0	ibex3	6.88724	174080
+Os	crc32	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	crc32	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	crc32	wide shift-add k4-31	ibex3	0.00000	0
+Os	crc32	zext.h slli16;srli16	ibex3	0.00000	0
+Os	crc32	sext.h slli16;srai16	ibex3	0.00000	0
+Os	crc32	sext.b slli24;srai24	ibex3	0.00000	0
+Os	crc32	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	crc32	lui;addi (32-bit constant)	ibex3	6.88724	348160
+Os	crc32	auipc;addi (pc-relative address)	ibex3	0.00336	170
+Os	crc32	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	crc32	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	crc32	post-increment load l*;addi base	ibex3	0.00336	170
+Os	crc32	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	crc32	mv;mv	ibex3	0.00000	0
+Os	crc32	A1 shift-add k1-3 (built)	rocket	0.81127	174080
+Os	crc32	A2 add;lw/lbu 0 (built)	rocket	0.81127	174080
+Os	crc32	scaled indexed load slli;add;lw/lbu 0	rocket	1.62255	174080
+Os	crc32	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	crc32	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	crc32	wide shift-add k4-31	rocket	0.00000	0
+Os	crc32	zext.h slli16;srli16	rocket	0.00000	0
+Os	crc32	sext.h slli16;srai16	rocket	0.00000	0
+Os	crc32	sext.b slli24;srai24	rocket	0.00000	0
+Os	crc32	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	crc32	lui;addi (32-bit constant)	rocket	1.62255	348160
+Os	crc32	auipc;addi (pc-relative address)	rocket	0.00079	170
+Os	crc32	post-increment load l*;addi base	rocket	0.00079	170
+Os	crc32	store with post-increment s*;addi base	rocket	0.00000	0
+Os	crc32	A1 shift-add k1-3 (built)	p470	6.42255	174080
+Os	crc32	A2 add;lw/lbu 0 (built)	p470	6.42255	174080
+Os	crc32	scaled indexed load slli;add;lw/lbu 0	p470	12.84511	174080
+Os	crc32	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	crc32	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	crc32	wide shift-add k4-31	p470	0.00000	0
+Os	crc32	zext.h slli16;srli16	p470	0.00000	0
+Os	crc32	sext.h slli16;srai16	p470	0.00000	0
+Os	crc32	sext.b slli24;srai24	p470	0.00000	0
+Os	crc32	andn/orn xori-1;and/or	p470	0.00000	0
+Os	crc32	lui;addi (32-bit constant)	p470	4.17466	348160
+Os	crc32	auipc;addi (pc-relative address)	p470	0.00000	170
+Os	crc32	A1 shift-add k1-3 (built)	nanhu	7.15091	174080
+Os	crc32	A2 add;lw/lbu 0 (built)	nanhu	7.15091	174080
+Os	crc32	scaled indexed load slli;add;lw/lbu 0	nanhu	14.30183	174080
+Os	crc32	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	crc32	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	crc32	wide shift-add k4-31	nanhu	0.00000	0
+Os	crc32	zext.h slli16;srli16	nanhu	0.00000	0
+Os	crc32	sext.h slli16;srai16	nanhu	0.00000	0
+Os	crc32	sext.b slli24;srai24	nanhu	0.00000	0
+Os	crc32	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	crc32	lui;addi (32-bit constant)	nanhu	1.35867	348160
+Os	crc32	auipc;addi (pc-relative address)	nanhu	0.00000	170
+Os	depthconv	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+Os	depthconv	A2 add;lw/lbu 0 (built)	ibex2	0.17472	52448
+Os	depthconv	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	depthconv	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	depthconv	indexed load with offset add;l* off!=0	ibex2	0.69888	209792
+Os	depthconv	wide shift-add k4-31	ibex2	0.00000	0
+Os	depthconv	zext.h slli16;srli16	ibex2	0.00000	0
+Os	depthconv	sext.h slli16;srai16	ibex2	0.00000	0
+Os	depthconv	sext.b slli24;srai24	ibex2	0.00000	0
+Os	depthconv	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	depthconv	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	depthconv	auipc;addi (pc-relative address)	ibex2	0.70434	211431
+Os	depthconv	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	depthconv	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	depthconv	post-increment load l*;addi base	ibex2	0.00000	0
+Os	depthconv	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	depthconv	mv;mv	ibex2	1.74720	524480
+Os	depthconv	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+Os	depthconv	A2 add;lw/lbu 0 (built)	ibex3	0.20279	52448
+Os	depthconv	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	depthconv	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	depthconv	indexed load with offset add;l* off!=0	ibex3	0.81115	209792
+Os	depthconv	wide shift-add k4-31	ibex3	0.00000	0
+Os	depthconv	zext.h slli16;srli16	ibex3	0.00000	0
+Os	depthconv	sext.h slli16;srai16	ibex3	0.00000	0
+Os	depthconv	sext.b slli24;srai24	ibex3	0.00000	0
+Os	depthconv	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	depthconv	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	depthconv	auipc;addi (pc-relative address)	ibex3	0.81749	211431
+Os	depthconv	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	depthconv	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	depthconv	post-increment load l*;addi base	ibex3	0.00000	0
+Os	depthconv	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	depthconv	mv;mv	ibex3	2.02788	524480
+Os	depthconv	A1 shift-add k1-3 (built)	rocket	0.00000	0
+Os	depthconv	A2 add;lw/lbu 0 (built)	rocket	0.06551	52448
+Os	depthconv	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	depthconv	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	depthconv	indexed load with offset add;l* off!=0	rocket	0.52409	209792
+Os	depthconv	wide shift-add k4-31	rocket	0.00000	0
+Os	depthconv	zext.h slli16;srli16	rocket	0.00000	0
+Os	depthconv	sext.h slli16;srai16	rocket	0.00000	0
+Os	depthconv	sext.b slli24;srai24	rocket	0.00000	0
+Os	depthconv	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	depthconv	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	depthconv	auipc;addi (pc-relative address)	rocket	0.26409	211431
+Os	depthconv	post-increment load l*;addi base	rocket	0.00000	0
+Os	depthconv	store with post-increment s*;addi base	rocket	0.00000	0
+Os	depthconv	A1 shift-add k1-3 (built)	p470	0.00000	0
+Os	depthconv	A2 add;lw/lbu 0 (built)	p470	0.75413	52448
+Os	depthconv	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	depthconv	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	depthconv	indexed load with offset add;l* off!=0	p470	0.01306	209792
+Os	depthconv	wide shift-add k4-31	p470	0.00000	0
+Os	depthconv	zext.h slli16;srli16	p470	0.00000	0
+Os	depthconv	sext.h slli16;srai16	p470	0.00000	0
+Os	depthconv	sext.b slli24;srai24	p470	0.00000	0
+Os	depthconv	andn/orn xori-1;and/or	p470	0.00000	0
+Os	depthconv	lui;addi (32-bit constant)	p470	0.00000	0
+Os	depthconv	auipc;addi (pc-relative address)	p470	1.34504	211431
+Os	depthconv	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+Os	depthconv	A2 add;lw/lbu 0 (built)	nanhu	0.08083	52448
+Os	depthconv	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	depthconv	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	depthconv	indexed load with offset add;l* off!=0	nanhu	0.00000	209792
+Os	depthconv	wide shift-add k4-31	nanhu	0.00000	0
+Os	depthconv	zext.h slli16;srli16	nanhu	0.00000	0
+Os	depthconv	sext.h slli16;srai16	nanhu	0.00000	0
+Os	depthconv	sext.b slli24;srai24	nanhu	0.00000	0
+Os	depthconv	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	depthconv	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	depthconv	auipc;addi (pc-relative address)	nanhu	0.23095	211431
+Os	edn	A1 shift-add k1-3 (built)	ibex2	0.25492	16119
+Os	edn	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	edn	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	edn	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.70456	44550
+Os	edn	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	edn	wide shift-add k4-31	ibex2	0.00000	0
+Os	edn	zext.h slli16;srli16	ibex2	0.02050	1296
+Os	edn	sext.h slli16;srai16	ibex2	0.18447	11664
+Os	edn	sext.b slli24;srai24	ibex2	0.00000	0
+Os	edn	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	edn	lui;addi (32-bit constant)	ibex2	0.00128	81
+Os	edn	auipc;addi (pc-relative address)	ibex2	0.00256	162
+Os	edn	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	edn	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	edn	post-increment load l*;addi base	ibex2	0.01025	648
+Os	edn	store with post-increment s*;addi base	ibex2	0.07430	4698
+Os	edn	mv;mv	ibex2	0.08456	5347
+Os	edn	A1 shift-add k1-3 (built)	ibex3	0.29702	16119
+Os	edn	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	edn	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	edn	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.82090	44550
+Os	edn	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	edn	wide shift-add k4-31	ibex3	0.00000	0
+Os	edn	zext.h slli16;srli16	ibex3	0.02388	1296
+Os	edn	sext.h slli16;srai16	ibex3	0.21493	11664
+Os	edn	sext.b slli24;srai24	ibex3	0.00000	0
+Os	edn	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	edn	lui;addi (32-bit constant)	ibex3	0.00149	81
+Os	edn	auipc;addi (pc-relative address)	ibex3	0.00299	162
+Os	edn	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	edn	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	edn	post-increment load l*;addi base	ibex3	0.01194	648
+Os	edn	store with post-increment s*;addi base	ibex3	0.08657	4698
+Os	edn	mv;mv	ibex3	0.09853	5347
+Os	edn	A1 shift-add k1-3 (built)	rocket	0.30124	16119
+Os	edn	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	edn	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	edn	indexed load, other widths add;lh/lhu/lb 0	rocket	0.83258	44550
+Os	edn	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	edn	wide shift-add k4-31	rocket	0.00000	0
+Os	edn	zext.h slli16;srli16	rocket	0.02422	1296
+Os	edn	sext.h slli16;srai16	rocket	0.21799	11664
+Os	edn	sext.b slli24;srai24	rocket	0.00000	0
+Os	edn	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	edn	lui;addi (32-bit constant)	rocket	0.00151	81
+Os	edn	auipc;addi (pc-relative address)	rocket	0.00303	162
+Os	edn	post-increment load l*;addi base	rocket	0.01211	648
+Os	edn	store with post-increment s*;addi base	rocket	0.08780	4698
+Os	edn	A1 shift-add k1-3 (built)	p470	0.43501	16119
+Os	edn	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	edn	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	edn	indexed load, other widths add;lh/lhu/lb 0	p470	1.22607	44550
+Os	edn	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	edn	wide shift-add k4-31	p470	0.00000	0
+Os	edn	zext.h slli16;srli16	p470	0.03576	1296
+Os	edn	sext.h slli16;srai16	p470	0.31556	11664
+Os	edn	sext.b slli24;srai24	p470	0.00000	0
+Os	edn	andn/orn xori-1;and/or	p470	0.00000	0
+Os	edn	lui;addi (32-bit constant)	p470	0.01144	81
+Os	edn	auipc;addi (pc-relative address)	p470	0.00500	162
+Os	edn	A1 shift-add k1-3 (built)	nanhu	0.41085	16119
+Os	edn	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	edn	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	edn	indexed load, other widths add;lh/lhu/lb 0	nanhu	1.17941	44550
+Os	edn	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	edn	wide shift-add k4-31	nanhu	0.00000	0
+Os	edn	zext.h slli16;srli16	nanhu	0.19260	1296
+Os	edn	sext.h slli16;srai16	nanhu	0.91046	11664
+Os	edn	sext.b slli24;srai24	nanhu	0.00000	0
+Os	edn	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	edn	lui;addi (32-bit constant)	nanhu	0.00839	81
+Os	edn	auipc;addi (pc-relative address)	nanhu	0.00292	162
+Os	huffbench	A1 shift-add k1-3 (built)	ibex2	3.94595	157509
+Os	huffbench	A2 add;lw/lbu 0 (built)	ibex2	2.94120	117403
+Os	huffbench	scaled indexed load slli;add;lw/lbu 0	ibex2	5.86477	117051
+Os	huffbench	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	huffbench	indexed load with offset add;l* off!=0	ibex2	1.65014	65868
+Os	huffbench	wide shift-add k4-31	ibex2	0.00000	0
+Os	huffbench	zext.h slli16;srli16	ibex2	0.00000	0
+Os	huffbench	sext.h slli16;srai16	ibex2	0.00000	0
+Os	huffbench	sext.b slli24;srai24	ibex2	0.00000	0
+Os	huffbench	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	huffbench	lui;addi (32-bit constant)	ibex2	0.00193	77
+Os	huffbench	auipc;addi (pc-relative address)	ibex2	0.00083	33
+Os	huffbench	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	huffbench	load-op lw;add/xor/or/and/sub	ibex2	0.68728	27434
+Os	huffbench	post-increment load l*;addi base	ibex2	0.20861	8327
+Os	huffbench	store with post-increment s*;addi base	ibex2	1.56333	62403
+Os	huffbench	mv;mv	ibex2	0.09648	3851
+Os	huffbench	A1 shift-add k1-3 (built)	ibex3	4.25612	157509
+Os	huffbench	A2 add;lw/lbu 0 (built)	ibex3	3.17240	117403
+Os	huffbench	scaled indexed load slli;add;lw/lbu 0	ibex3	6.32577	117051
+Os	huffbench	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	huffbench	indexed load with offset add;l* off!=0	ibex3	1.77985	65868
+Os	huffbench	wide shift-add k4-31	ibex3	0.00000	0
+Os	huffbench	zext.h slli16;srli16	ibex3	0.00000	0
+Os	huffbench	sext.h slli16;srai16	ibex3	0.00000	0
+Os	huffbench	sext.b slli24;srai24	ibex3	0.00000	0
+Os	huffbench	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	huffbench	lui;addi (32-bit constant)	ibex3	0.00208	77
+Os	huffbench	auipc;addi (pc-relative address)	ibex3	0.00089	33
+Os	huffbench	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	huffbench	load-op lw;add/xor/or/and/sub	ibex3	0.74131	27434
+Os	huffbench	post-increment load l*;addi base	ibex3	0.22501	8327
+Os	huffbench	store with post-increment s*;addi base	ibex3	1.68622	62403
+Os	huffbench	mv;mv	ibex3	0.10406	3851
+Os	huffbench	A1 shift-add k1-3 (built)	rocket	5.19702	157509
+Os	huffbench	A2 add;lw/lbu 0 (built)	rocket	3.87372	117403
+Os	huffbench	scaled indexed load slli;add;lw/lbu 0	rocket	7.72421	117051
+Os	huffbench	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	huffbench	indexed load with offset add;l* off!=0	rocket	2.17332	65868
+Os	huffbench	wide shift-add k4-31	rocket	0.00000	0
+Os	huffbench	zext.h slli16;srli16	rocket	0.00000	0
+Os	huffbench	sext.h slli16;srai16	rocket	0.00000	0
+Os	huffbench	sext.b slli24;srai24	rocket	0.00000	0
+Os	huffbench	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	huffbench	lui;addi (32-bit constant)	rocket	0.00254	77
+Os	huffbench	auipc;addi (pc-relative address)	rocket	0.00109	33
+Os	huffbench	post-increment load l*;addi base	rocket	0.01161	8327
+Os	huffbench	store with post-increment s*;addi base	rocket	2.05899	62403
+Os	huffbench	A1 shift-add k1-3 (built)	p470	3.56529	157509
+Os	huffbench	A2 add;lw/lbu 0 (built)	p470	3.30657	117403
+Os	huffbench	scaled indexed load slli;add;lw/lbu 0	p470	3.58338	117051
+Os	huffbench	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	huffbench	indexed load with offset add;l* off!=0	p470	2.70954	65868
+Os	huffbench	wide shift-add k4-31	p470	0.00000	0
+Os	huffbench	zext.h slli16;srli16	p470	0.00000	0
+Os	huffbench	sext.h slli16;srai16	p470	0.00000	0
+Os	huffbench	sext.b slli24;srai24	p470	0.00000	0
+Os	huffbench	andn/orn xori-1;and/or	p470	0.00000	0
+Os	huffbench	lui;addi (32-bit constant)	p470	0.00246	77
+Os	huffbench	auipc;addi (pc-relative address)	p470	0.00159	33
+Os	huffbench	A1 shift-add k1-3 (built)	nanhu	1.03738	157509
+Os	huffbench	A2 add;lw/lbu 0 (built)	nanhu	0.30625	117403
+Os	huffbench	scaled indexed load slli;add;lw/lbu 0	nanhu	0.43401	117051
+Os	huffbench	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	huffbench	indexed load with offset add;l* off!=0	nanhu	0.76736	65868
+Os	huffbench	wide shift-add k4-31	nanhu	0.00000	0
+Os	huffbench	zext.h slli16;srli16	nanhu	0.00000	0
+Os	huffbench	sext.h slli16;srai16	nanhu	0.00000	0
+Os	huffbench	sext.b slli24;srai24	nanhu	0.00000	0
+Os	huffbench	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	huffbench	lui;addi (32-bit constant)	nanhu	0.00158	77
+Os	huffbench	auipc;addi (pc-relative address)	nanhu	0.00066	33
+Os	matmult-int	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+Os	matmult-int	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	matmult-int	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	matmult-int	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	matmult-int	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	matmult-int	wide shift-add k4-31	ibex2	0.00000	0
+Os	matmult-int	zext.h slli16;srli16	ibex2	0.00000	0
+Os	matmult-int	sext.h slli16;srai16	ibex2	0.00000	0
+Os	matmult-int	sext.b slli24;srai24	ibex2	0.00000	0
+Os	matmult-int	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	matmult-int	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	matmult-int	auipc;addi (pc-relative address)	ibex2	0.00148	78
+Os	matmult-int	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	matmult-int	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	matmult-int	post-increment load l*;addi base	ibex2	0.02371	1248
+Os	matmult-int	store with post-increment s*;addi base	ibex2	0.02371	1248
+Os	matmult-int	mv;mv	ibex2	0.00002	1
+Os	matmult-int	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+Os	matmult-int	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	matmult-int	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	matmult-int	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	matmult-int	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	matmult-int	wide shift-add k4-31	ibex3	0.00000	0
+Os	matmult-int	zext.h slli16;srli16	ibex3	0.00000	0
+Os	matmult-int	sext.h slli16;srai16	ibex3	0.00000	0
+Os	matmult-int	sext.b slli24;srai24	ibex3	0.00000	0
+Os	matmult-int	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	matmult-int	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	matmult-int	auipc;addi (pc-relative address)	ibex3	0.00184	78
+Os	matmult-int	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	matmult-int	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	matmult-int	post-increment load l*;addi base	ibex3	0.02937	1248
+Os	matmult-int	store with post-increment s*;addi base	ibex3	0.02937	1248
+Os	matmult-int	mv;mv	ibex3	0.00002	1
+Os	matmult-int	A1 shift-add k1-3 (built)	rocket	0.00000	0
+Os	matmult-int	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	matmult-int	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	matmult-int	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	matmult-int	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	matmult-int	wide shift-add k4-31	rocket	0.00000	0
+Os	matmult-int	zext.h slli16;srli16	rocket	0.00000	0
+Os	matmult-int	sext.h slli16;srai16	rocket	0.00000	0
+Os	matmult-int	sext.b slli24;srai24	rocket	0.00000	0
+Os	matmult-int	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	matmult-int	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	matmult-int	auipc;addi (pc-relative address)	rocket	0.00214	78
+Os	matmult-int	post-increment load l*;addi base	rocket	0.03423	1248
+Os	matmult-int	store with post-increment s*;addi base	rocket	0.03423	1248
+Os	matmult-int	A1 shift-add k1-3 (built)	p470	0.00000	0
+Os	matmult-int	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	matmult-int	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	matmult-int	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	matmult-int	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	matmult-int	wide shift-add k4-31	p470	0.00000	0
+Os	matmult-int	zext.h slli16;srli16	p470	0.00000	0
+Os	matmult-int	sext.h slli16;srai16	p470	0.00000	0
+Os	matmult-int	sext.b slli24;srai24	p470	0.00000	0
+Os	matmult-int	andn/orn xori-1;and/or	p470	0.00000	0
+Os	matmult-int	lui;addi (32-bit constant)	p470	0.00000	0
+Os	matmult-int	auipc;addi (pc-relative address)	p470	0.00315	78
+Os	matmult-int	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+Os	matmult-int	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	matmult-int	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	matmult-int	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	matmult-int	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	matmult-int	wide shift-add k4-31	nanhu	0.00000	0
+Os	matmult-int	zext.h slli16;srli16	nanhu	0.00000	0
+Os	matmult-int	sext.h slli16;srai16	nanhu	0.00000	0
+Os	matmult-int	sext.b slli24;srai24	nanhu	0.00000	0
+Os	matmult-int	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	matmult-int	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	matmult-int	auipc;addi (pc-relative address)	nanhu	0.00185	78
+Os	md5sum	A1 shift-add k1-3 (built)	ibex2	1.79181	67584
+Os	md5sum	A2 add;lw/lbu 0 (built)	ibex2	1.79181	67584
+Os	md5sum	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	md5sum	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	md5sum	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	md5sum	wide shift-add k4-31	ibex2	0.00000	0
+Os	md5sum	zext.h slli16;srli16	ibex2	0.00000	0
+Os	md5sum	sext.h slli16;srai16	ibex2	0.00000	0
+Os	md5sum	sext.b slli24;srai24	ibex2	0.00000	0
+Os	md5sum	andn/orn xori-1;and/or	ibex2	0.44795	16896
+Os	md5sum	lui;addi (32-bit constant)	ibex2	0.00350	132
+Os	md5sum	auipc;addi (pc-relative address)	ibex2	0.00875	330
+Os	md5sum	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	md5sum	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	md5sum	post-increment load l*;addi base	ibex2	0.06999	2640
+Os	md5sum	store with post-increment s*;addi base	ibex2	0.06999	2640
+Os	md5sum	mv;mv	ibex2	1.82333	68773
+Os	md5sum	A1 shift-add k1-3 (built)	ibex3	1.97182	67584
+Os	md5sum	A2 add;lw/lbu 0 (built)	ibex3	1.97182	67584
+Os	md5sum	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	md5sum	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	md5sum	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	md5sum	wide shift-add k4-31	ibex3	0.00000	0
+Os	md5sum	zext.h slli16;srli16	ibex3	0.00000	0
+Os	md5sum	sext.h slli16;srai16	ibex3	0.00000	0
+Os	md5sum	sext.b slli24;srai24	ibex3	0.00000	0
+Os	md5sum	andn/orn xori-1;and/or	ibex3	0.49296	16896
+Os	md5sum	lui;addi (32-bit constant)	ibex3	0.00385	132
+Os	md5sum	auipc;addi (pc-relative address)	ibex3	0.00963	330
+Os	md5sum	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	md5sum	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	md5sum	post-increment load l*;addi base	ibex3	0.07702	2640
+Os	md5sum	store with post-increment s*;addi base	ibex3	0.07702	2640
+Os	md5sum	mv;mv	ibex3	2.00651	68773
+Os	md5sum	A1 shift-add k1-3 (built)	rocket	2.45316	67584
+Os	md5sum	A2 add;lw/lbu 0 (built)	rocket	2.45316	67584
+Os	md5sum	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	md5sum	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	md5sum	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	md5sum	wide shift-add k4-31	rocket	0.00000	0
+Os	md5sum	zext.h slli16;srli16	rocket	0.00000	0
+Os	md5sum	sext.h slli16;srai16	rocket	0.00000	0
+Os	md5sum	sext.b slli24;srai24	rocket	0.00000	0
+Os	md5sum	andn/orn xori-1;and/or	rocket	0.61329	16896
+Os	md5sum	lui;addi (32-bit constant)	rocket	0.00479	132
+Os	md5sum	auipc;addi (pc-relative address)	rocket	0.01198	330
+Os	md5sum	post-increment load l*;addi base	rocket	0.09583	2640
+Os	md5sum	store with post-increment s*;addi base	rocket	0.09583	2640
+Os	md5sum	A1 shift-add k1-3 (built)	p470	5.42519	67584
+Os	md5sum	A2 add;lw/lbu 0 (built)	p470	5.42519	67584
+Os	md5sum	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	md5sum	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	md5sum	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	md5sum	wide shift-add k4-31	p470	0.00000	0
+Os	md5sum	zext.h slli16;srli16	p470	0.00000	0
+Os	md5sum	sext.h slli16;srai16	p470	0.00000	0
+Os	md5sum	sext.b slli24;srai24	p470	0.00000	0
+Os	md5sum	andn/orn xori-1;and/or	p470	0.44758	16896
+Os	md5sum	lui;addi (32-bit constant)	p470	0.00318	132
+Os	md5sum	auipc;addi (pc-relative address)	p470	0.00959	330
+Os	md5sum	A1 shift-add k1-3 (built)	nanhu	5.96630	67584
+Os	md5sum	A2 add;lw/lbu 0 (built)	nanhu	5.96630	67584
+Os	md5sum	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	md5sum	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	md5sum	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	md5sum	wide shift-add k4-31	nanhu	0.00000	0
+Os	md5sum	zext.h slli16;srli16	nanhu	0.00000	0
+Os	md5sum	sext.h slli16;srai16	nanhu	0.00000	0
+Os	md5sum	sext.b slli24;srai24	nanhu	0.00000	0
+Os	md5sum	andn/orn xori-1;and/or	nanhu	0.00000	16896
+Os	md5sum	lui;addi (32-bit constant)	nanhu	0.00519	132
+Os	md5sum	auipc;addi (pc-relative address)	nanhu	0.00536	330
+Os	nettle-aes	A1 shift-add k1-3 (built)	ibex2	2.24124	134368
+Os	nettle-aes	A2 add;lw/lbu 0 (built)	ibex2	1.71643	102904
+Os	nettle-aes	scaled indexed load slli;add;lw/lbu 0	ibex2	1.05470	31616
+Os	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	nettle-aes	indexed load with offset add;l* off!=0	ibex2	0.13184	7904
+Os	nettle-aes	wide shift-add k4-31	ibex2	0.08367	5016
+Os	nettle-aes	zext.h slli16;srli16	ibex2	0.00000	0
+Os	nettle-aes	sext.h slli16;srai16	ibex2	0.00000	0
+Os	nettle-aes	sext.b slli24;srai24	ibex2	0.00000	0
+Os	nettle-aes	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	nettle-aes	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	nettle-aes	auipc;addi (pc-relative address)	ibex2	0.02662	1596
+Os	nettle-aes	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	nettle-aes	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	nettle-aes	post-increment load l*;addi base	ibex2	0.00000	0
+Os	nettle-aes	store with post-increment s*;addi base	ibex2	0.19776	11856
+Os	nettle-aes	mv;mv	ibex2	0.00002	1
+Os	nettle-aes	A1 shift-add k1-3 (built)	ibex3	2.66115	134368
+Os	nettle-aes	A2 add;lw/lbu 0 (built)	ibex3	2.03800	102904
+Os	nettle-aes	scaled indexed load slli;add;lw/lbu 0	ibex3	1.25230	31616
+Os	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	nettle-aes	indexed load with offset add;l* off!=0	ibex3	0.15654	7904
+Os	nettle-aes	wide shift-add k4-31	ibex3	0.09934	5016
+Os	nettle-aes	zext.h slli16;srli16	ibex3	0.00000	0
+Os	nettle-aes	sext.h slli16;srai16	ibex3	0.00000	0
+Os	nettle-aes	sext.b slli24;srai24	ibex3	0.00000	0
+Os	nettle-aes	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	nettle-aes	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	nettle-aes	auipc;addi (pc-relative address)	ibex3	0.03161	1596
+Os	nettle-aes	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	nettle-aes	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	nettle-aes	post-increment load l*;addi base	ibex3	0.00000	0
+Os	nettle-aes	store with post-increment s*;addi base	ibex3	0.23481	11856
+Os	nettle-aes	mv;mv	ibex3	0.00002	1
+Os	nettle-aes	A1 shift-add k1-3 (built)	rocket	2.73758	134368
+Os	nettle-aes	A2 add;lw/lbu 0 (built)	rocket	2.18945	102904
+Os	nettle-aes	scaled indexed load slli;add;lw/lbu 0	rocket	1.28827	31616
+Os	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	nettle-aes	indexed load with offset add;l* off!=0	rocket	0.16103	7904
+Os	nettle-aes	wide shift-add k4-31	rocket	0.10219	5016
+Os	nettle-aes	zext.h slli16;srli16	rocket	0.00000	0
+Os	nettle-aes	sext.h slli16;srai16	rocket	0.00000	0
+Os	nettle-aes	sext.b slli24;srai24	rocket	0.00000	0
+Os	nettle-aes	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	nettle-aes	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	nettle-aes	auipc;addi (pc-relative address)	rocket	0.03252	1596
+Os	nettle-aes	post-increment load l*;addi base	rocket	0.00000	0
+Os	nettle-aes	store with post-increment s*;addi base	rocket	0.24155	11856
+Os	nettle-aes	A1 shift-add k1-3 (built)	p470	2.50037	134368
+Os	nettle-aes	A2 add;lw/lbu 0 (built)	p470	1.94605	102904
+Os	nettle-aes	scaled indexed load slli;add;lw/lbu 0	p470	1.19736	31616
+Os	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	nettle-aes	indexed load with offset add;l* off!=0	p470	0.13426	7904
+Os	nettle-aes	wide shift-add k4-31	p470	0.06383	5016
+Os	nettle-aes	zext.h slli16;srli16	p470	0.00000	0
+Os	nettle-aes	sext.h slli16;srai16	p470	0.00000	0
+Os	nettle-aes	sext.b slli24;srai24	p470	0.00000	0
+Os	nettle-aes	andn/orn xori-1;and/or	p470	0.00000	0
+Os	nettle-aes	lui;addi (32-bit constant)	p470	0.00000	0
+Os	nettle-aes	auipc;addi (pc-relative address)	p470	0.02205	1596
+Os	nettle-aes	A1 shift-add k1-3 (built)	nanhu	3.24868	134368
+Os	nettle-aes	A2 add;lw/lbu 0 (built)	nanhu	2.35909	102904
+Os	nettle-aes	scaled indexed load slli;add;lw/lbu 0	nanhu	1.66640	31616
+Os	nettle-aes	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	nettle-aes	indexed load with offset add;l* off!=0	nanhu	0.26839	7904
+Os	nettle-aes	wide shift-add k4-31	nanhu	0.06810	5016
+Os	nettle-aes	zext.h slli16;srli16	nanhu	0.00000	0
+Os	nettle-aes	sext.h slli16;srai16	nanhu	0.00000	0
+Os	nettle-aes	sext.b slli24;srai24	nanhu	0.00000	0
+Os	nettle-aes	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	nettle-aes	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	nettle-aes	auipc;addi (pc-relative address)	nanhu	0.02249	1596
+Os	nettle-sha256	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+Os	nettle-sha256	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	nettle-sha256	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	nettle-sha256	wide shift-add k4-31	ibex2	0.01020	562
+Os	nettle-sha256	zext.h slli16;srli16	ibex2	0.00000	0
+Os	nettle-sha256	sext.h slli16;srai16	ibex2	0.00000	0
+Os	nettle-sha256	sext.b slli24;srai24	ibex2	0.00000	0
+Os	nettle-sha256	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	nettle-sha256	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	nettle-sha256	auipc;addi (pc-relative address)	ibex2	0.05099	2810
+Os	nettle-sha256	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	nettle-sha256	load-op lw;add/xor/or/and/sub	ibex2	0.04080	2248
+Os	nettle-sha256	post-increment load l*;addi base	ibex2	0.97908	53952
+Os	nettle-sha256	store with post-increment s*;addi base	ibex2	1.26465	69688
+Os	nettle-sha256	mv;mv	ibex2	0.03061	1687
+Os	nettle-sha256	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+Os	nettle-sha256	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	nettle-sha256	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	nettle-sha256	wide shift-add k4-31	ibex3	0.01121	562
+Os	nettle-sha256	zext.h slli16;srli16	ibex3	0.00000	0
+Os	nettle-sha256	sext.h slli16;srai16	ibex3	0.00000	0
+Os	nettle-sha256	sext.b slli24;srai24	ibex3	0.00000	0
+Os	nettle-sha256	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	nettle-sha256	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	nettle-sha256	auipc;addi (pc-relative address)	ibex3	0.05604	2810
+Os	nettle-sha256	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	nettle-sha256	load-op lw;add/xor/or/and/sub	ibex3	0.04483	2248
+Os	nettle-sha256	post-increment load l*;addi base	ibex3	1.07598	53952
+Os	nettle-sha256	store with post-increment s*;addi base	ibex3	1.38981	69688
+Os	nettle-sha256	mv;mv	ibex3	0.03364	1687
+Os	nettle-sha256	A1 shift-add k1-3 (built)	rocket	0.00000	0
+Os	nettle-sha256	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	nettle-sha256	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	nettle-sha256	wide shift-add k4-31	rocket	0.01004	562
+Os	nettle-sha256	zext.h slli16;srli16	rocket	0.00000	0
+Os	nettle-sha256	sext.h slli16;srai16	rocket	0.00000	0
+Os	nettle-sha256	sext.b slli24;srai24	rocket	0.00000	0
+Os	nettle-sha256	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	nettle-sha256	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	nettle-sha256	auipc;addi (pc-relative address)	rocket	0.05022	2810
+Os	nettle-sha256	post-increment load l*;addi base	rocket	0.88380	53952
+Os	nettle-sha256	store with post-increment s*;addi base	rocket	1.16501	69688
+Os	nettle-sha256	A1 shift-add k1-3 (built)	p470	0.00000	0
+Os	nettle-sha256	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	nettle-sha256	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	nettle-sha256	wide shift-add k4-31	p470	0.01886	562
+Os	nettle-sha256	zext.h slli16;srli16	p470	0.00000	0
+Os	nettle-sha256	sext.h slli16;srai16	p470	0.00000	0
+Os	nettle-sha256	sext.b slli24;srai24	p470	0.00000	0
+Os	nettle-sha256	andn/orn xori-1;and/or	p470	0.00000	0
+Os	nettle-sha256	lui;addi (32-bit constant)	p470	0.00000	0
+Os	nettle-sha256	auipc;addi (pc-relative address)	p470	0.15554	2810
+Os	nettle-sha256	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+Os	nettle-sha256	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	nettle-sha256	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	nettle-sha256	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	nettle-sha256	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	nettle-sha256	wide shift-add k4-31	nanhu	0.01063	562
+Os	nettle-sha256	zext.h slli16;srli16	nanhu	0.00000	0
+Os	nettle-sha256	sext.h slli16;srai16	nanhu	0.00000	0
+Os	nettle-sha256	sext.b slli24;srai24	nanhu	0.00000	0
+Os	nettle-sha256	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	nettle-sha256	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	nettle-sha256	auipc;addi (pc-relative address)	nanhu	0.08795	2810
+Os	nsichneu	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+Os	nsichneu	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	nsichneu	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	nsichneu	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	nsichneu	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	nsichneu	wide shift-add k4-31	ibex2	0.00000	0
+Os	nsichneu	zext.h slli16;srli16	ibex2	0.00000	0
+Os	nsichneu	sext.h slli16;srai16	ibex2	0.00000	0
+Os	nsichneu	sext.b slli24;srai24	ibex2	0.00000	0
+Os	nsichneu	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	nsichneu	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	nsichneu	auipc;addi (pc-relative address)	ibex2	0.00005	2
+Os	nsichneu	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	nsichneu	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	nsichneu	post-increment load l*;addi base	ibex2	0.00000	0
+Os	nsichneu	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	nsichneu	mv;mv	ibex2	0.00000	0
+Os	nsichneu	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+Os	nsichneu	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	nsichneu	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	nsichneu	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	nsichneu	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	nsichneu	wide shift-add k4-31	ibex3	0.00000	0
+Os	nsichneu	zext.h slli16;srli16	ibex3	0.00000	0
+Os	nsichneu	sext.h slli16;srai16	ibex3	0.00000	0
+Os	nsichneu	sext.b slli24;srai24	ibex3	0.00000	0
+Os	nsichneu	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	nsichneu	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	nsichneu	auipc;addi (pc-relative address)	ibex3	0.00006	2
+Os	nsichneu	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	nsichneu	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	nsichneu	post-increment load l*;addi base	ibex3	0.00000	0
+Os	nsichneu	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	nsichneu	mv;mv	ibex3	0.00000	0
+Os	nsichneu	A1 shift-add k1-3 (built)	rocket	0.00000	0
+Os	nsichneu	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	nsichneu	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	nsichneu	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	nsichneu	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	nsichneu	wide shift-add k4-31	rocket	0.00000	0
+Os	nsichneu	zext.h slli16;srli16	rocket	0.00000	0
+Os	nsichneu	sext.h slli16;srai16	rocket	0.00000	0
+Os	nsichneu	sext.b slli24;srai24	rocket	0.00000	0
+Os	nsichneu	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	nsichneu	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	nsichneu	auipc;addi (pc-relative address)	rocket	0.00007	2
+Os	nsichneu	post-increment load l*;addi base	rocket	0.00000	0
+Os	nsichneu	store with post-increment s*;addi base	rocket	0.00000	0
+Os	nsichneu	A1 shift-add k1-3 (built)	p470	0.00000	0
+Os	nsichneu	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	nsichneu	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	nsichneu	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	nsichneu	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	nsichneu	wide shift-add k4-31	p470	0.00000	0
+Os	nsichneu	zext.h slli16;srli16	p470	0.00000	0
+Os	nsichneu	sext.h slli16;srai16	p470	0.00000	0
+Os	nsichneu	sext.b slli24;srai24	p470	0.00000	0
+Os	nsichneu	andn/orn xori-1;and/or	p470	0.00000	0
+Os	nsichneu	lui;addi (32-bit constant)	p470	0.00000	0
+Os	nsichneu	auipc;addi (pc-relative address)	p470	0.00005	2
+Os	nsichneu	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+Os	nsichneu	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	nsichneu	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	nsichneu	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	nsichneu	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	nsichneu	wide shift-add k4-31	nanhu	0.00000	0
+Os	nsichneu	zext.h slli16;srli16	nanhu	0.00000	0
+Os	nsichneu	sext.h slli16;srai16	nanhu	0.00000	0
+Os	nsichneu	sext.b slli24;srai24	nanhu	0.00000	0
+Os	nsichneu	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	nsichneu	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	nsichneu	auipc;addi (pc-relative address)	nanhu	0.00006	2
+Os	picojpeg	A1 shift-add k1-3 (built)	ibex2	0.99942	55355
+Os	picojpeg	A2 add;lw/lbu 0 (built)	ibex2	0.04631	2565
+Os	picojpeg	scaled indexed load slli;add;lw/lbu 0	ibex2	0.08720	2415
+Os	picojpeg	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.08359	4630
+Os	picojpeg	indexed load with offset add;l* off!=0	ibex2	0.05064	2805
+Os	picojpeg	wide shift-add k4-31	ibex2	0.00000	0
+Os	picojpeg	zext.h slli16;srli16	ibex2	1.68071	93090
+Os	picojpeg	sext.h slli16;srai16	ibex2	0.42781	23695
+Os	picojpeg	sext.b slli24;srai24	ibex2	0.00000	0
+Os	picojpeg	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	picojpeg	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	picojpeg	auipc;addi (pc-relative address)	ibex2	0.10156	5625
+Os	picojpeg	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	picojpeg	load-op lw;add/xor/or/and/sub	ibex2	0.01517	840
+Os	picojpeg	post-increment load l*;addi base	ibex2	0.00271	150
+Os	picojpeg	store with post-increment s*;addi base	ibex2	0.00271	150
+Os	picojpeg	mv;mv	ibex2	0.77574	42966
+Os	picojpeg	A1 shift-add k1-3 (built)	ibex3	1.18299	55355
+Os	picojpeg	A2 add;lw/lbu 0 (built)	ibex3	0.05482	2565
+Os	picojpeg	scaled indexed load slli;add;lw/lbu 0	ibex3	0.10322	2415
+Os	picojpeg	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.09895	4630
+Os	picojpeg	indexed load with offset add;l* off!=0	ibex3	0.05995	2805
+Os	picojpeg	wide shift-add k4-31	ibex3	0.00000	0
+Os	picojpeg	zext.h slli16;srli16	ibex3	1.98943	93090
+Os	picojpeg	sext.h slli16;srai16	ibex3	0.50639	23695
+Os	picojpeg	sext.b slli24;srai24	ibex3	0.00000	0
+Os	picojpeg	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	picojpeg	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	picojpeg	auipc;addi (pc-relative address)	ibex3	0.12021	5625
+Os	picojpeg	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	picojpeg	load-op lw;add/xor/or/and/sub	ibex3	0.01795	840
+Os	picojpeg	post-increment load l*;addi base	ibex3	0.00321	150
+Os	picojpeg	store with post-increment s*;addi base	ibex3	0.00321	150
+Os	picojpeg	mv;mv	ibex3	0.91823	42966
+Os	picojpeg	A1 shift-add k1-3 (built)	rocket	0.36504	55355
+Os	picojpeg	A2 add;lw/lbu 0 (built)	rocket	0.01692	2565
+Os	picojpeg	scaled indexed load slli;add;lw/lbu 0	rocket	0.03185	2415
+Os	picojpeg	indexed load, other widths add;lh/lhu/lb 0	rocket	0.03053	4630
+Os	picojpeg	indexed load with offset add;l* off!=0	rocket	0.01850	2805
+Os	picojpeg	wide shift-add k4-31	rocket	0.00000	0
+Os	picojpeg	zext.h slli16;srli16	rocket	0.61389	93090
+Os	picojpeg	sext.h slli16;srai16	rocket	0.15626	23695
+Os	picojpeg	sext.b slli24;srai24	rocket	0.00000	0
+Os	picojpeg	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	picojpeg	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	picojpeg	auipc;addi (pc-relative address)	rocket	0.03709	5625
+Os	picojpeg	post-increment load l*;addi base	rocket	0.00099	150
+Os	picojpeg	store with post-increment s*;addi base	rocket	0.00099	150
+Os	picojpeg	A1 shift-add k1-3 (built)	p470	0.80959	55355
+Os	picojpeg	A2 add;lw/lbu 0 (built)	p470	0.05983	2565
+Os	picojpeg	scaled indexed load slli;add;lw/lbu 0	p470	0.11647	2415
+Os	picojpeg	indexed load, other widths add;lh/lhu/lb 0	p470	0.06571	4630
+Os	picojpeg	indexed load with offset add;l* off!=0	p470	0.02315	2805
+Os	picojpeg	wide shift-add k4-31	p470	0.00000	0
+Os	picojpeg	zext.h slli16;srli16	p470	3.37342	93090
+Os	picojpeg	sext.h slli16;srai16	p470	1.12856	23695
+Os	picojpeg	sext.b slli24;srai24	p470	0.00000	0
+Os	picojpeg	andn/orn xori-1;and/or	p470	0.00000	0
+Os	picojpeg	lui;addi (32-bit constant)	p470	0.00000	0
+Os	picojpeg	auipc;addi (pc-relative address)	p470	0.06877	5625
+Os	picojpeg	A1 shift-add k1-3 (built)	nanhu	0.06138	55355
+Os	picojpeg	A2 add;lw/lbu 0 (built)	nanhu	0.06657	2565
+Os	picojpeg	scaled indexed load slli;add;lw/lbu 0	nanhu	0.12095	2415
+Os	picojpeg	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00329	4630
+Os	picojpeg	indexed load with offset add;l* off!=0	nanhu	0.00087	2805
+Os	picojpeg	wide shift-add k4-31	nanhu	0.00000	0
+Os	picojpeg	zext.h slli16;srli16	nanhu	5.11098	93090
+Os	picojpeg	sext.h slli16;srai16	nanhu	0.78476	23695
+Os	picojpeg	sext.b slli24;srai24	nanhu	0.00000	0
+Os	picojpeg	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	picojpeg	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	picojpeg	auipc;addi (pc-relative address)	nanhu	0.02020	5625
+Os	qrduino	A1 shift-add k1-3 (built)	ibex2	0.00177	80
+Os	qrduino	A2 add;lw/lbu 0 (built)	ibex2	1.97368	88965
+Os	qrduino	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00200	45
+Os	qrduino	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	qrduino	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	qrduino	wide shift-add k4-31	ibex2	0.00000	0
+Os	qrduino	zext.h slli16;srli16	ibex2	0.00000	0
+Os	qrduino	sext.h slli16;srai16	ibex2	0.00000	0
+Os	qrduino	sext.b slli24;srai24	ibex2	0.03905	1760
+Os	qrduino	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	qrduino	lui;addi (32-bit constant)	ibex2	0.00011	5
+Os	qrduino	auipc;addi (pc-relative address)	ibex2	0.00235	106
+Os	qrduino	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	qrduino	load-op lw;add/xor/or/and/sub	ibex2	0.19501	8790
+Os	qrduino	post-increment load l*;addi base	ibex2	0.03505	1580
+Os	qrduino	store with post-increment s*;addi base	ibex2	0.03938	1775
+Os	qrduino	mv;mv	ibex2	0.50983	22981
+Os	qrduino	A1 shift-add k1-3 (built)	ibex3	0.00195	80
+Os	qrduino	A2 add;lw/lbu 0 (built)	ibex3	2.17233	88965
+Os	qrduino	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00220	45
+Os	qrduino	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	qrduino	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	qrduino	wide shift-add k4-31	ibex3	0.00000	0
+Os	qrduino	zext.h slli16;srli16	ibex3	0.00000	0
+Os	qrduino	sext.h slli16;srai16	ibex3	0.00000	0
+Os	qrduino	sext.b slli24;srai24	ibex3	0.04298	1760
+Os	qrduino	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	qrduino	lui;addi (32-bit constant)	ibex3	0.00012	5
+Os	qrduino	auipc;addi (pc-relative address)	ibex3	0.00259	106
+Os	qrduino	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	qrduino	load-op lw;add/xor/or/and/sub	ibex3	0.21463	8790
+Os	qrduino	post-increment load l*;addi base	ibex3	0.03858	1580
+Os	qrduino	store with post-increment s*;addi base	ibex3	0.04334	1775
+Os	qrduino	mv;mv	ibex3	0.56115	22981
+Os	qrduino	A1 shift-add k1-3 (built)	rocket	0.00138	80
+Os	qrduino	A2 add;lw/lbu 0 (built)	rocket	1.93652	88965
+Os	qrduino	scaled indexed load slli;add;lw/lbu 0	rocket	0.00156	45
+Os	qrduino	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	qrduino	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	qrduino	wide shift-add k4-31	rocket	0.00000	0
+Os	qrduino	zext.h slli16;srli16	rocket	0.00000	0
+Os	qrduino	sext.h slli16;srai16	rocket	0.00000	0
+Os	qrduino	sext.b slli24;srai24	rocket	0.03043	1760
+Os	qrduino	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	qrduino	lui;addi (32-bit constant)	rocket	0.00009	5
+Os	qrduino	auipc;addi (pc-relative address)	rocket	0.00183	106
+Os	qrduino	post-increment load l*;addi base	rocket	0.02680	1580
+Os	qrduino	store with post-increment s*;addi base	rocket	0.03069	1775
+Os	qrduino	A1 shift-add k1-3 (built)	p470	0.00011	80
+Os	qrduino	A2 add;lw/lbu 0 (built)	p470	2.51943	88965
+Os	qrduino	scaled indexed load slli;add;lw/lbu 0	p470	0.00003	45
+Os	qrduino	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	qrduino	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	qrduino	wide shift-add k4-31	p470	0.00000	0
+Os	qrduino	zext.h slli16;srli16	p470	0.00000	0
+Os	qrduino	sext.h slli16;srai16	p470	0.00000	0
+Os	qrduino	sext.b slli24;srai24	p470	0.00116	1760
+Os	qrduino	andn/orn xori-1;and/or	p470	0.00000	0
+Os	qrduino	lui;addi (32-bit constant)	p470	0.00011	5
+Os	qrduino	auipc;addi (pc-relative address)	p470	0.00184	106
+Os	qrduino	A1 shift-add k1-3 (built)	nanhu	0.00067	80
+Os	qrduino	A2 add;lw/lbu 0 (built)	nanhu	3.18436	88965
+Os	qrduino	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00003	45
+Os	qrduino	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	qrduino	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	qrduino	wide shift-add k4-31	nanhu	0.00000	0
+Os	qrduino	zext.h slli16;srli16	nanhu	0.00000	0
+Os	qrduino	sext.h slli16;srai16	nanhu	0.00000	0
+Os	qrduino	sext.b slli24;srai24	nanhu	0.00135	1760
+Os	qrduino	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	qrduino	lui;addi (32-bit constant)	nanhu	0.00010	5
+Os	qrduino	auipc;addi (pc-relative address)	nanhu	0.00130	106
+Os	sglib-combined	A1 shift-add k1-3 (built)	ibex2	1.01548	54188
+Os	sglib-combined	A2 add;lw/lbu 0 (built)	ibex2	0.54202	28923
+Os	sglib-combined	scaled indexed load slli;add;lw/lbu 0	ibex2	0.60418	16120
+Os	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	sglib-combined	indexed load with offset add;l* off!=0	ibex2	0.05809	3100
+Os	sglib-combined	wide shift-add k4-31	ibex2	0.00000	0
+Os	sglib-combined	zext.h slli16;srli16	ibex2	0.00000	0
+Os	sglib-combined	sext.h slli16;srai16	ibex2	0.17370	9269
+Os	sglib-combined	sext.b slli24;srai24	ibex2	0.00000	0
+Os	sglib-combined	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	sglib-combined	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	sglib-combined	auipc;addi (pc-relative address)	ibex2	0.35263	18817
+Os	sglib-combined	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	sglib-combined	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	sglib-combined	post-increment load l*;addi base	ibex2	0.00232	124
+Os	sglib-combined	store with post-increment s*;addi base	ibex2	0.00232	124
+Os	sglib-combined	mv;mv	ibex2	0.02326	1241
+Os	sglib-combined	A1 shift-add k1-3 (built)	ibex3	1.20880	54188
+Os	sglib-combined	A2 add;lw/lbu 0 (built)	ibex3	0.64520	28923
+Os	sglib-combined	scaled indexed load slli;add;lw/lbu 0	ibex3	0.71919	16120
+Os	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	sglib-combined	indexed load with offset add;l* off!=0	ibex3	0.06915	3100
+Os	sglib-combined	wide shift-add k4-31	ibex3	0.00000	0
+Os	sglib-combined	zext.h slli16;srli16	ibex3	0.00000	0
+Os	sglib-combined	sext.h slli16;srai16	ibex3	0.20677	9269
+Os	sglib-combined	sext.b slli24;srai24	ibex3	0.00000	0
+Os	sglib-combined	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	sglib-combined	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	sglib-combined	auipc;addi (pc-relative address)	ibex3	0.41976	18817
+Os	sglib-combined	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	sglib-combined	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	sglib-combined	post-increment load l*;addi base	ibex3	0.00277	124
+Os	sglib-combined	store with post-increment s*;addi base	ibex3	0.00277	124
+Os	sglib-combined	mv;mv	ibex3	0.02768	1241
+Os	sglib-combined	A1 shift-add k1-3 (built)	rocket	0.60596	54188
+Os	sglib-combined	A2 add;lw/lbu 0 (built)	rocket	0.32343	28923
+Os	sglib-combined	scaled indexed load slli;add;lw/lbu 0	rocket	0.36052	16120
+Os	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	sglib-combined	indexed load with offset add;l* off!=0	rocket	0.03467	3100
+Os	sglib-combined	wide shift-add k4-31	rocket	0.00000	0
+Os	sglib-combined	zext.h slli16;srli16	rocket	0.00000	0
+Os	sglib-combined	sext.h slli16;srai16	rocket	0.10365	9269
+Os	sglib-combined	sext.b slli24;srai24	rocket	0.00000	0
+Os	sglib-combined	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	sglib-combined	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	sglib-combined	auipc;addi (pc-relative address)	rocket	0.21042	18817
+Os	sglib-combined	post-increment load l*;addi base	rocket	0.00139	124
+Os	sglib-combined	store with post-increment s*;addi base	rocket	0.00139	124
+Os	sglib-combined	A1 shift-add k1-3 (built)	p470	0.67390	54188
+Os	sglib-combined	A2 add;lw/lbu 0 (built)	p470	0.29232	28923
+Os	sglib-combined	scaled indexed load slli;add;lw/lbu 0	p470	0.24908	16120
+Os	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	sglib-combined	indexed load with offset add;l* off!=0	p470	0.13762	3100
+Os	sglib-combined	wide shift-add k4-31	p470	0.00000	0
+Os	sglib-combined	zext.h slli16;srli16	p470	0.00000	0
+Os	sglib-combined	sext.h slli16;srai16	p470	0.41147	9269
+Os	sglib-combined	sext.b slli24;srai24	p470	0.00000	0
+Os	sglib-combined	andn/orn xori-1;and/or	p470	0.00000	0
+Os	sglib-combined	lui;addi (32-bit constant)	p470	0.00000	0
+Os	sglib-combined	auipc;addi (pc-relative address)	p470	0.28184	18817
+Os	sglib-combined	A1 shift-add k1-3 (built)	nanhu	0.37600	54188
+Os	sglib-combined	A2 add;lw/lbu 0 (built)	nanhu	0.08405	28923
+Os	sglib-combined	scaled indexed load slli;add;lw/lbu 0	nanhu	0.05234	16120
+Os	sglib-combined	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	sglib-combined	indexed load with offset add;l* off!=0	nanhu	0.19102	3100
+Os	sglib-combined	wide shift-add k4-31	nanhu	0.00000	0
+Os	sglib-combined	zext.h slli16;srli16	nanhu	0.00000	0
+Os	sglib-combined	sext.h slli16;srai16	nanhu	0.57115	9269
+Os	sglib-combined	sext.b slli24;srai24	nanhu	0.00000	0
+Os	sglib-combined	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	sglib-combined	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	sglib-combined	auipc;addi (pc-relative address)	nanhu	0.27308	18817
+Os	slre	A1 shift-add k1-3 (built)	ibex2	0.05384	2784
+Os	slre	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	slre	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	slre	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	slre	indexed load with offset add;l* off!=0	ibex2	0.12564	6496
+Os	slre	wide shift-add k4-31	ibex2	0.15256	7888
+Os	slre	zext.h slli16;srli16	ibex2	0.00000	0
+Os	slre	sext.h slli16;srai16	ibex2	0.00000	0
+Os	slre	sext.b slli24;srai24	ibex2	0.00000	0
+Os	slre	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	slre	lui;addi (32-bit constant)	ibex2	0.01122	580
+Os	slre	auipc;addi (pc-relative address)	ibex2	0.02019	1044
+Os	slre	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	slre	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	slre	post-increment load l*;addi base	ibex2	0.04936	2552
+Os	slre	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	slre	mv;mv	ibex2	0.75833	39209
+Os	slre	A1 shift-add k1-3 (built)	ibex3	0.06410	2784
+Os	slre	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	slre	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	slre	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	slre	indexed load with offset add;l* off!=0	ibex3	0.14956	6496
+Os	slre	wide shift-add k4-31	ibex3	0.18161	7888
+Os	slre	zext.h slli16;srli16	ibex3	0.00000	0
+Os	slre	sext.h slli16;srai16	ibex3	0.00000	0
+Os	slre	sext.b slli24;srai24	ibex3	0.00000	0
+Os	slre	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	slre	lui;addi (32-bit constant)	ibex3	0.01335	580
+Os	slre	auipc;addi (pc-relative address)	ibex3	0.02404	1044
+Os	slre	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	slre	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	slre	post-increment load l*;addi base	ibex3	0.05876	2552
+Os	slre	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	slre	mv;mv	ibex3	0.90272	39209
+Os	slre	A1 shift-add k1-3 (built)	rocket	0.02227	2784
+Os	slre	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	slre	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	slre	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	slre	indexed load with offset add;l* off!=0	rocket	0.05196	6496
+Os	slre	wide shift-add k4-31	rocket	0.06310	7888
+Os	slre	zext.h slli16;srli16	rocket	0.00000	0
+Os	slre	sext.h slli16;srai16	rocket	0.00000	0
+Os	slre	sext.b slli24;srai24	rocket	0.00000	0
+Os	slre	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	slre	lui;addi (32-bit constant)	rocket	0.00464	580
+Os	slre	auipc;addi (pc-relative address)	rocket	0.00835	1044
+Os	slre	post-increment load l*;addi base	rocket	0.00000	2552
+Os	slre	store with post-increment s*;addi base	rocket	0.00000	0
+Os	slre	A1 shift-add k1-3 (built)	p470	0.04821	2784
+Os	slre	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	slre	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	slre	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	slre	indexed load with offset add;l* off!=0	p470	0.06574	6496
+Os	slre	wide shift-add k4-31	p470	0.26933	7888
+Os	slre	zext.h slli16;srli16	p470	0.00000	0
+Os	slre	sext.h slli16;srai16	p470	0.00000	0
+Os	slre	sext.b slli24;srai24	p470	0.00000	0
+Os	slre	andn/orn xori-1;and/or	p470	0.00000	0
+Os	slre	lui;addi (32-bit constant)	p470	0.01035	580
+Os	slre	auipc;addi (pc-relative address)	p470	0.03664	1044
+Os	slre	A1 shift-add k1-3 (built)	nanhu	0.03429	2784
+Os	slre	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	slre	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	slre	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	slre	indexed load with offset add;l* off!=0	nanhu	0.04303	6496
+Os	slre	wide shift-add k4-31	nanhu	0.34278	7888
+Os	slre	zext.h slli16;srli16	nanhu	0.00000	0
+Os	slre	sext.h slli16;srai16	nanhu	0.00000	0
+Os	slre	sext.b slli24;srai24	nanhu	0.00000	0
+Os	slre	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	slre	lui;addi (32-bit constant)	nanhu	0.01092	580
+Os	slre	auipc;addi (pc-relative address)	nanhu	0.01143	1044
+Os	statemate	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+Os	statemate	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	statemate	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	statemate	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	statemate	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	statemate	wide shift-add k4-31	ibex2	0.00000	0
+Os	statemate	zext.h slli16;srli16	ibex2	0.00000	0
+Os	statemate	sext.h slli16;srai16	ibex2	0.00000	0
+Os	statemate	sext.b slli24;srai24	ibex2	0.00000	0
+Os	statemate	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	statemate	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	statemate	auipc;addi (pc-relative address)	ibex2	0.00000	0
+Os	statemate	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	statemate	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	statemate	post-increment load l*;addi base	ibex2	0.00000	0
+Os	statemate	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	statemate	mv;mv	ibex2	0.00003	1
+Os	statemate	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+Os	statemate	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	statemate	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	statemate	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	statemate	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	statemate	wide shift-add k4-31	ibex3	0.00000	0
+Os	statemate	zext.h slli16;srli16	ibex3	0.00000	0
+Os	statemate	sext.h slli16;srai16	ibex3	0.00000	0
+Os	statemate	sext.b slli24;srai24	ibex3	0.00000	0
+Os	statemate	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	statemate	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	statemate	auipc;addi (pc-relative address)	ibex3	0.00000	0
+Os	statemate	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	statemate	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	statemate	post-increment load l*;addi base	ibex3	0.00000	0
+Os	statemate	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	statemate	mv;mv	ibex3	0.00003	1
+Os	statemate	A1 shift-add k1-3 (built)	rocket	0.00000	0
+Os	statemate	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	statemate	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	statemate	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	statemate	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	statemate	wide shift-add k4-31	rocket	0.00000	0
+Os	statemate	zext.h slli16;srli16	rocket	0.00000	0
+Os	statemate	sext.h slli16;srai16	rocket	0.00000	0
+Os	statemate	sext.b slli24;srai24	rocket	0.00000	0
+Os	statemate	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	statemate	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	statemate	auipc;addi (pc-relative address)	rocket	0.00000	0
+Os	statemate	post-increment load l*;addi base	rocket	0.00000	0
+Os	statemate	store with post-increment s*;addi base	rocket	0.00000	0
+Os	statemate	A1 shift-add k1-3 (built)	p470	0.00000	0
+Os	statemate	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	statemate	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	statemate	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	statemate	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	statemate	wide shift-add k4-31	p470	0.00000	0
+Os	statemate	zext.h slli16;srli16	p470	0.00000	0
+Os	statemate	sext.h slli16;srai16	p470	0.00000	0
+Os	statemate	sext.b slli24;srai24	p470	0.00000	0
+Os	statemate	andn/orn xori-1;and/or	p470	0.00000	0
+Os	statemate	lui;addi (32-bit constant)	p470	0.00000	0
+Os	statemate	auipc;addi (pc-relative address)	p470	0.00000	0
+Os	statemate	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+Os	statemate	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	statemate	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	statemate	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	statemate	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	statemate	wide shift-add k4-31	nanhu	0.00000	0
+Os	statemate	zext.h slli16;srli16	nanhu	0.00000	0
+Os	statemate	sext.h slli16;srai16	nanhu	0.00000	0
+Os	statemate	sext.b slli24;srai24	nanhu	0.00000	0
+Os	statemate	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	statemate	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	statemate	auipc;addi (pc-relative address)	nanhu	0.00000	0
+Os	tarfind	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+Os	tarfind	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	tarfind	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	tarfind	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	tarfind	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	tarfind	wide shift-add k4-31	ibex2	0.00000	0
+Os	tarfind	zext.h slli16;srli16	ibex2	0.00000	0
+Os	tarfind	sext.h slli16;srai16	ibex2	0.00000	0
+Os	tarfind	sext.b slli24;srai24	ibex2	0.00000	0
+Os	tarfind	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	tarfind	lui;addi (32-bit constant)	ibex2	2.58454	70932
+Os	tarfind	auipc;addi (pc-relative address)	ibex2	0.00335	92
+Os	tarfind	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	tarfind	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	tarfind	post-increment load l*;addi base	ibex2	0.00000	0
+Os	tarfind	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	tarfind	mv;mv	ibex2	0.16932	4647
+Os	tarfind	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+Os	tarfind	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	tarfind	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	tarfind	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	tarfind	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	tarfind	wide shift-add k4-31	ibex3	0.00000	0
+Os	tarfind	zext.h slli16;srli16	ibex3	0.00000	0
+Os	tarfind	sext.h slli16;srai16	ibex3	0.00000	0
+Os	tarfind	sext.b slli24;srai24	ibex3	0.00000	0
+Os	tarfind	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	tarfind	lui;addi (32-bit constant)	ibex3	2.80640	70932
+Os	tarfind	auipc;addi (pc-relative address)	ibex3	0.00364	92
+Os	tarfind	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	tarfind	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	tarfind	post-increment load l*;addi base	ibex3	0.00000	0
+Os	tarfind	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	tarfind	mv;mv	ibex3	0.18386	4647
+Os	tarfind	A1 shift-add k1-3 (built)	rocket	0.00000	0
+Os	tarfind	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	tarfind	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	tarfind	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	tarfind	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	tarfind	wide shift-add k4-31	rocket	0.00000	0
+Os	tarfind	zext.h slli16;srli16	rocket	0.00000	0
+Os	tarfind	sext.h slli16;srai16	rocket	0.00000	0
+Os	tarfind	sext.b slli24;srai24	rocket	0.00000	0
+Os	tarfind	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	tarfind	lui;addi (32-bit constant)	rocket	1.19278	70932
+Os	tarfind	auipc;addi (pc-relative address)	rocket	0.00155	92
+Os	tarfind	post-increment load l*;addi base	rocket	0.00000	0
+Os	tarfind	store with post-increment s*;addi base	rocket	0.00000	0
+Os	tarfind	A1 shift-add k1-3 (built)	p470	0.00000	0
+Os	tarfind	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	tarfind	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	tarfind	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	tarfind	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	tarfind	wide shift-add k4-31	p470	0.00000	0
+Os	tarfind	zext.h slli16;srli16	p470	0.00000	0
+Os	tarfind	sext.h slli16;srai16	p470	0.00000	0
+Os	tarfind	sext.b slli24;srai24	p470	0.00000	0
+Os	tarfind	andn/orn xori-1;and/or	p470	0.00000	0
+Os	tarfind	lui;addi (32-bit constant)	p470	1.35642	70932
+Os	tarfind	auipc;addi (pc-relative address)	p470	0.00192	92
+Os	tarfind	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+Os	tarfind	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	tarfind	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	tarfind	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	tarfind	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	tarfind	wide shift-add k4-31	nanhu	0.00000	0
+Os	tarfind	zext.h slli16;srli16	nanhu	0.00000	0
+Os	tarfind	sext.h slli16;srai16	nanhu	0.00000	0
+Os	tarfind	sext.b slli24;srai24	nanhu	0.00000	0
+Os	tarfind	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	tarfind	lui;addi (32-bit constant)	nanhu	0.64241	70932
+Os	tarfind	auipc;addi (pc-relative address)	nanhu	0.00171	92
+Os	ud	A1 shift-add k1-3 (built)	ibex2	0.44510	26775
+Os	ud	A2 add;lw/lbu 0 (built)	ibex2	0.59347	35700
+Os	ud	scaled indexed load slli;add;lw/lbu 0	ibex2	0.89020	26775
+Os	ud	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	ud	indexed load with offset add;l* off!=0	ibex2	0.02967	1785
+Os	ud	wide shift-add k4-31	ibex2	0.00000	0
+Os	ud	zext.h slli16;srli16	ibex2	0.00000	0
+Os	ud	sext.h slli16;srai16	ibex2	0.00000	0
+Os	ud	sext.b slli24;srai24	ibex2	0.00000	0
+Os	ud	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	ud	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	ud	auipc;addi (pc-relative address)	ibex2	0.02967	1785
+Os	ud	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	ud	load-op lw;add/xor/or/and/sub	ibex2	0.00000	0
+Os	ud	post-increment load l*;addi base	ibex2	0.00000	0
+Os	ud	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	ud	mv;mv	ibex2	0.17806	10711
+Os	ud	A1 shift-add k1-3 (built)	ibex3	0.49196	26775
+Os	ud	A2 add;lw/lbu 0 (built)	ibex3	0.65595	35700
+Os	ud	scaled indexed load slli;add;lw/lbu 0	ibex3	0.98392	26775
+Os	ud	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	ud	indexed load with offset add;l* off!=0	ibex3	0.03280	1785
+Os	ud	wide shift-add k4-31	ibex3	0.00000	0
+Os	ud	zext.h slli16;srli16	ibex3	0.00000	0
+Os	ud	sext.h slli16;srai16	ibex3	0.00000	0
+Os	ud	sext.b slli24;srai24	ibex3	0.00000	0
+Os	ud	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	ud	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	ud	auipc;addi (pc-relative address)	ibex3	0.03280	1785
+Os	ud	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	ud	load-op lw;add/xor/or/and/sub	ibex3	0.00000	0
+Os	ud	post-increment load l*;addi base	ibex3	0.00000	0
+Os	ud	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	ud	mv;mv	ibex3	0.19680	10711
+Os	ud	A1 shift-add k1-3 (built)	rocket	0.56923	26775
+Os	ud	A2 add;lw/lbu 0 (built)	rocket	0.75898	35700
+Os	ud	scaled indexed load slli;add;lw/lbu 0	rocket	1.13847	26775
+Os	ud	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	ud	indexed load with offset add;l* off!=0	rocket	0.03795	1785
+Os	ud	wide shift-add k4-31	rocket	0.00000	0
+Os	ud	zext.h slli16;srli16	rocket	0.00000	0
+Os	ud	sext.h slli16;srai16	rocket	0.00000	0
+Os	ud	sext.b slli24;srai24	rocket	0.00000	0
+Os	ud	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	ud	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	ud	auipc;addi (pc-relative address)	rocket	0.03795	1785
+Os	ud	post-increment load l*;addi base	rocket	0.00000	0
+Os	ud	store with post-increment s*;addi base	rocket	0.00000	0
+Os	ud	A1 shift-add k1-3 (built)	p470	0.37767	26775
+Os	ud	A2 add;lw/lbu 0 (built)	p470	0.50356	35700
+Os	ud	scaled indexed load slli;add;lw/lbu 0	p470	0.74423	26775
+Os	ud	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	ud	indexed load with offset add;l* off!=0	p470	0.00074	1785
+Os	ud	wide shift-add k4-31	p470	0.00000	0
+Os	ud	zext.h slli16;srli16	p470	0.00000	0
+Os	ud	sext.h slli16;srai16	p470	0.00000	0
+Os	ud	sext.b slli24;srai24	p470	0.00000	0
+Os	ud	andn/orn xori-1;and/or	p470	0.00000	0
+Os	ud	lui;addi (32-bit constant)	p470	0.00000	0
+Os	ud	auipc;addi (pc-relative address)	p470	0.00000	1785
+Os	ud	A1 shift-add k1-3 (built)	nanhu	0.30886	26775
+Os	ud	A2 add;lw/lbu 0 (built)	nanhu	0.46026	35700
+Os	ud	scaled indexed load slli;add;lw/lbu 0	nanhu	0.63588	26775
+Os	ud	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	ud	indexed load with offset add;l* off!=0	nanhu	-0.00727	1785
+Os	ud	wide shift-add k4-31	nanhu	0.00000	0
+Os	ud	zext.h slli16;srli16	nanhu	0.00000	0
+Os	ud	sext.h slli16;srai16	nanhu	0.00000	0
+Os	ud	sext.b slli24;srai24	nanhu	0.00000	0
+Os	ud	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	ud	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	ud	auipc;addi (pc-relative address)	nanhu	0.00000	1785
+Os	wikisort	A1 shift-add k1-3 (built)	ibex2	0.41678	9312
+Os	wikisort	A2 add;lw/lbu 0 (built)	ibex2	0.00000	0
+Os	wikisort	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	wikisort	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	wikisort	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	wikisort	wide shift-add k4-31	ibex2	0.00000	0
+Os	wikisort	zext.h slli16;srli16	ibex2	0.00000	0
+Os	wikisort	sext.h slli16;srai16	ibex2	0.00000	0
+Os	wikisort	sext.b slli24;srai24	ibex2	0.00000	0
+Os	wikisort	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	wikisort	lui;addi (32-bit constant)	ibex2	0.43370	9690
+Os	wikisort	auipc;addi (pc-relative address)	ibex2	0.00730	163
+Os	wikisort	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	wikisort	load-op lw;add/xor/or/and/sub	ibex2	0.01208	270
+Os	wikisort	post-increment load l*;addi base	ibex2	0.44498	9942
+Os	wikisort	store with post-increment s*;addi base	ibex2	0.15934	3560
+Os	wikisort	mv;mv	ibex2	0.09663	2159
+Os	wikisort	A1 shift-add k1-3 (built)	ibex3	0.52440	9312
+Os	wikisort	A2 add;lw/lbu 0 (built)	ibex3	0.00000	0
+Os	wikisort	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	wikisort	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	wikisort	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	wikisort	wide shift-add k4-31	ibex3	0.00000	0
+Os	wikisort	zext.h slli16;srli16	ibex3	0.00000	0
+Os	wikisort	sext.h slli16;srai16	ibex3	0.00000	0
+Os	wikisort	sext.b slli24;srai24	ibex3	0.00000	0
+Os	wikisort	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	wikisort	lui;addi (32-bit constant)	ibex3	0.54569	9690
+Os	wikisort	auipc;addi (pc-relative address)	ibex3	0.00918	163
+Os	wikisort	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	wikisort	load-op lw;add/xor/or/and/sub	ibex3	0.01520	270
+Os	wikisort	post-increment load l*;addi base	ibex3	0.55988	9942
+Os	wikisort	store with post-increment s*;addi base	ibex3	0.20048	3560
+Os	wikisort	mv;mv	ibex3	0.12158	2159
+Os	wikisort	A1 shift-add k1-3 (built)	rocket	0.13182	9312
+Os	wikisort	A2 add;lw/lbu 0 (built)	rocket	0.00000	0
+Os	wikisort	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	wikisort	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	wikisort	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	wikisort	wide shift-add k4-31	rocket	0.00000	0
+Os	wikisort	zext.h slli16;srli16	rocket	0.00000	0
+Os	wikisort	sext.h slli16;srai16	rocket	0.00000	0
+Os	wikisort	sext.b slli24;srai24	rocket	0.00000	0
+Os	wikisort	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	wikisort	lui;addi (32-bit constant)	rocket	0.13717	9690
+Os	wikisort	auipc;addi (pc-relative address)	rocket	0.00231	163
+Os	wikisort	post-increment load l*;addi base	rocket	0.05040	9942
+Os	wikisort	store with post-increment s*;addi base	rocket	0.05040	3560
+Os	wikisort	A1 shift-add k1-3 (built)	p470	0.47241	9312
+Os	wikisort	A2 add;lw/lbu 0 (built)	p470	0.00000	0
+Os	wikisort	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	wikisort	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	wikisort	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	wikisort	wide shift-add k4-31	p470	0.00000	0
+Os	wikisort	zext.h slli16;srli16	p470	0.00000	0
+Os	wikisort	sext.h slli16;srai16	p470	0.00000	0
+Os	wikisort	sext.b slli24;srai24	p470	0.00000	0
+Os	wikisort	andn/orn xori-1;and/or	p470	0.00000	0
+Os	wikisort	lui;addi (32-bit constant)	p470	0.29602	9690
+Os	wikisort	auipc;addi (pc-relative address)	p470	0.00502	163
+Os	wikisort	A1 shift-add k1-3 (built)	nanhu	0.57263	9312
+Os	wikisort	A2 add;lw/lbu 0 (built)	nanhu	0.00000	0
+Os	wikisort	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	wikisort	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	wikisort	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	wikisort	wide shift-add k4-31	nanhu	0.00000	0
+Os	wikisort	zext.h slli16;srli16	nanhu	0.00000	0
+Os	wikisort	sext.h slli16;srai16	nanhu	0.00000	0
+Os	wikisort	sext.b slli24;srai24	nanhu	0.00000	0
+Os	wikisort	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	wikisort	lui;addi (32-bit constant)	nanhu	0.14288	9690
+Os	wikisort	auipc;addi (pc-relative address)	nanhu	0.00379	163
+Os	xgboost	A1 shift-add k1-3 (built)	ibex2	0.00000	0
+Os	xgboost	A2 add;lw/lbu 0 (built)	ibex2	3.71730	183410
+Os	xgboost	scaled indexed load slli;add;lw/lbu 0	ibex2	0.00000	0
+Os	xgboost	indexed load, other widths add;lh/lhu/lb 0	ibex2	0.00000	0
+Os	xgboost	indexed load with offset add;l* off!=0	ibex2	0.00000	0
+Os	xgboost	wide shift-add k4-31	ibex2	0.00259	128
+Os	xgboost	zext.h slli16;srli16	ibex2	0.00000	0
+Os	xgboost	sext.h slli16;srai16	ibex2	0.00000	0
+Os	xgboost	sext.b slli24;srai24	ibex2	3.71471	183282
+Os	xgboost	andn/orn xori-1;and/or	ibex2	0.00000	0
+Os	xgboost	lui;addi (32-bit constant)	ibex2	0.00000	0
+Os	xgboost	auipc;addi (pc-relative address)	ibex2	0.01561	770
+Os	xgboost	lui;load/store (absolute address)	ibex2	0.00000	0
+Os	xgboost	load-op lw;add/xor/or/and/sub	ibex2	0.00259	128
+Os	xgboost	post-increment load l*;addi base	ibex2	0.00000	0
+Os	xgboost	store with post-increment s*;addi base	ibex2	0.00000	0
+Os	xgboost	mv;mv	ibex2	0.00655	323
+Os	xgboost	A1 shift-add k1-3 (built)	ibex3	0.00000	0
+Os	xgboost	A2 add;lw/lbu 0 (built)	ibex3	4.20602	183410
+Os	xgboost	scaled indexed load slli;add;lw/lbu 0	ibex3	0.00000	0
+Os	xgboost	indexed load, other widths add;lh/lhu/lb 0	ibex3	0.00000	0
+Os	xgboost	indexed load with offset add;l* off!=0	ibex3	0.00000	0
+Os	xgboost	wide shift-add k4-31	ibex3	0.00294	128
+Os	xgboost	zext.h slli16;srli16	ibex3	0.00000	0
+Os	xgboost	sext.h slli16;srai16	ibex3	0.00000	0
+Os	xgboost	sext.b slli24;srai24	ibex3	4.20309	183282
+Os	xgboost	andn/orn xori-1;and/or	ibex3	0.00000	0
+Os	xgboost	lui;addi (32-bit constant)	ibex3	0.00000	0
+Os	xgboost	auipc;addi (pc-relative address)	ibex3	0.01766	770
+Os	xgboost	lui;load/store (absolute address)	ibex3	0.00000	0
+Os	xgboost	load-op lw;add/xor/or/and/sub	ibex3	0.00294	128
+Os	xgboost	post-increment load l*;addi base	ibex3	0.00000	0
+Os	xgboost	store with post-increment s*;addi base	ibex3	0.00000	0
+Os	xgboost	mv;mv	ibex3	0.00741	323
+Os	xgboost	A1 shift-add k1-3 (built)	rocket	0.00000	0
+Os	xgboost	A2 add;lw/lbu 0 (built)	rocket	4.27496	183410
+Os	xgboost	scaled indexed load slli;add;lw/lbu 0	rocket	0.00000	0
+Os	xgboost	indexed load, other widths add;lh/lhu/lb 0	rocket	0.00000	0
+Os	xgboost	indexed load with offset add;l* off!=0	rocket	0.00000	0
+Os	xgboost	wide shift-add k4-31	rocket	0.00298	128
+Os	xgboost	zext.h slli16;srli16	rocket	0.00000	0
+Os	xgboost	sext.h slli16;srai16	rocket	0.00000	0
+Os	xgboost	sext.b slli24;srai24	rocket	4.27198	183282
+Os	xgboost	andn/orn xori-1;and/or	rocket	0.00000	0
+Os	xgboost	lui;addi (32-bit constant)	rocket	0.00000	0
+Os	xgboost	auipc;addi (pc-relative address)	rocket	0.01795	770
+Os	xgboost	post-increment load l*;addi base	rocket	0.00000	0
+Os	xgboost	store with post-increment s*;addi base	rocket	0.00000	0
+Os	xgboost	A1 shift-add k1-3 (built)	p470	0.00000	0
+Os	xgboost	A2 add;lw/lbu 0 (built)	p470	0.18734	183410
+Os	xgboost	scaled indexed load slli;add;lw/lbu 0	p470	0.00000	0
+Os	xgboost	indexed load, other widths add;lh/lhu/lb 0	p470	0.00000	0
+Os	xgboost	indexed load with offset add;l* off!=0	p470	0.00000	0
+Os	xgboost	wide shift-add k4-31	p470	0.00672	128
+Os	xgboost	zext.h slli16;srli16	p470	0.00000	0
+Os	xgboost	sext.h slli16;srai16	p470	0.00000	0
+Os	xgboost	sext.b slli24;srai24	p470	0.09257	183282
+Os	xgboost	andn/orn xori-1;and/or	p470	0.00000	0
+Os	xgboost	lui;addi (32-bit constant)	p470	0.00000	0
+Os	xgboost	auipc;addi (pc-relative address)	p470	0.00213	770
+Os	xgboost	A1 shift-add k1-3 (built)	nanhu	0.00000	0
+Os	xgboost	A2 add;lw/lbu 0 (built)	nanhu	0.19856	183410
+Os	xgboost	scaled indexed load slli;add;lw/lbu 0	nanhu	0.00000	0
+Os	xgboost	indexed load, other widths add;lh/lhu/lb 0	nanhu	0.00000	0
+Os	xgboost	indexed load with offset add;l* off!=0	nanhu	0.00000	0
+Os	xgboost	wide shift-add k4-31	nanhu	0.00151	128
+Os	xgboost	zext.h slli16;srli16	nanhu	0.00000	0
+Os	xgboost	sext.h slli16;srai16	nanhu	0.00000	0
+Os	xgboost	sext.b slli24;srai24	nanhu	0.09835	183282
+Os	xgboost	andn/orn xori-1;and/or	nanhu	0.00000	0
+Os	xgboost	lui;addi (32-bit constant)	nanhu	0.00000	0
+Os	xgboost	auipc;addi (pc-relative address)	nanhu	0.00179	770

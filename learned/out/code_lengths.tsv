@@ -1,0 +1,6 @@
+scheme	static	dynamic	static_short	dynamic_short	insample_static	insample_dynamic
+RVC as encoded (reference)	22.744	24.551	0.578	0.466		
+one class (32)	32.0	32.0	0.0	0.0	32.0	32.0
+two classes (16/32, corpus-optimal 16-bit dictionary)	20.781	22.596	0.701	0.588	20.789	17.575
+three classes (16/24/32; split 0.75/0.125/0.125 static, 0.5/0.375/0.125 dynamic)	18.876	21.121	0.701	0.57	18.675	16.973
+unlimited (Huffman over shape+width, flat payload)	16.983	22.566			15.749	12.406

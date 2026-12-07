@@ -1,0 +1,5 @@
+origin	static_insns	static_bytes	dynamic	static_pct	dynamic_pct
+app	1340169	3801544	2678849989	92.6	69.5
+libc	64383	188880	480091251	4.5	12.5
+libm	31021	85284	6041137	2.1	0.2
+libgcc	11197	33844	687377441	0.8	17.8

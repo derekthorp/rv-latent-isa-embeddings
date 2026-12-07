@@ -1,0 +1,6 @@
+# lib	prog	reason   -- builds kept in the corpus but excluded from training statistics
+zephyr	c_lib	built without linker relaxation: every call is auipc+jalr, 1 direct jal in the whole image
+zephyr	kernel_common	built without linker relaxation: every call is auipc+jalr
+zephyr	schedule_api	built without linker relaxation: every call is auipc+jalr; 140M of its instructions are timer polling
+tacle-bench	petrinet	same source as held-out Embench nsichneu (55-77% of its unshared windows occur here); found by the 2026-11-23 review
+tacle-bench	statemate	same source as held-out Embench statemate (hot function shared, some bodies fingerprint-identical); 2026-11-23 review

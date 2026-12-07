@@ -1,0 +1,147 @@
+patterns: 507509, keys: 242346, unparsed: 0
+
+===== k=2: 62087 patterns -> 10906 keys (5.69 patterns per key); keys with >=2 members: 5132
+-- top 25 keys by dyn_trim (gain = best member's per-pattern rank minus key rank)
+                     dfg_key  dyn_trim  n_members  best_member_rank  rank_gain  n_libs_exec  top_lib_frac  robust_dyn  imm_width_max  heldout_builds
+ lw [sp+#]>r0 ; lw [sp+#]>r1   0.01738          1                 1          0           10          0.24        True             12              42
+ sw r0>[sp+#] ; sw r1>[sp+#]   0.01536          1                 2          0           10          0.26        True             12              42
+ addi r0,#>r0 ; addi r1,#>r1   0.01512        262                 5          2           10          0.18        True             12              42
+         mv r0>r1 ; mv r2>r3   0.00993          1                 3         -1           10          0.24        True              0              42
+ lw [r0+#]>r1 ; lw [r0+#]>r2   0.00835        124                41         36           10          0.27        True             12              42
+ sw r0>[r1+#] ; sw r0>[r1+#]   0.00814         50                 6          0           10          0.41        True             11              42
+ addi sp,#>sp ; jalr ra,#>x0   0.00528          1                 4         -3           10          0.21        True             12              42
+ slli r0,#>r0 ; add r0,r1>r0   0.00524         25                 8          0           10          0.31        True              6              42
+ lw [r0+#]>r1 ; lw [r2+#]>r3   0.00425        164                21         12           10          0.34        True             12              42
+lbu [r0+#]>r1 ; addi r0,#>r0   0.00423         38                 7         -3           10          0.43        True             11              34
+    sb r0>[r1+#] ; bne r2,r3   0.00418         15                 9         -2            9          0.43        True             10              32
+ addi r0,#>r0 ; sb r1>[r0+#]   0.00404         18                11         -1           10          0.44        True              7              32
+     addi x0,#>r0 ; mv r1>r2   0.00377         77                61         48           10          0.19        True             12              42
+ sw r0>[r1+#] ; sw r2>[r1+#]   0.00377        106                70         56           10          0.19        True             12              42
+ addi sp,#>sp ; sw r0>[sp+#]   0.00371          1                10         -5           10          0.24        True             12              42
+ lw [sp+#]>r0 ; lw [sp+#]>ra   0.00365          2                14         -2           10          0.25        True             12              42
+ add r0,r1>r0 ; lw [r0+#]>r0   0.00359         14                16         -1           10          0.24        True             12              22
+          mv r0>r1 ; jal >ra   0.00349          1                12         -6           10          0.28        True              0              42
+ lw [sp+#]>r0 ; addi sp,#>sp   0.00329          1                13         -6           10          0.24        True             12              42
+   auipc #>r0 ; addi r0,#>r0   0.00307          1                15         -5           10          0.19        True             20              42
+      addi r0,#>r0 ; jal >x0   0.00302         34                31         10           10          0.44        True             12              42
+ addi x0,#>r0 ; addi x0,#>r1   0.00295        618                60         38           10          0.17        True             12              42
+ addi r0,#>r0 ; sb r1>[r2+#]   0.00294        135                53         30           10          0.47        True             12              30
+ addi r0,#>r0 ; lw [r1+#]>r2   0.00261        274               116         92           10          0.27        True             12              42
+ slli r0,#>r1 ; add r1,r2>r1   0.00256         25                20         -5           10          0.21        True              6              42
+-- keys in the top 25 that no single member put in the per-pattern top 25 (what canonicalisation surfaces):
+                    dfg_key  rank_dyn_trim  n_members  best_member_rank                                                                                                              top_members
+lw [r0+#]>r1 ; lw [r0+#]>r2              5        124                41        lw r1,0(r0) ; lw r2,4(r0) | lw r1,4(r0) ; lw r2,8(r0) | lw r1,b6(r0) ; lw r2,b6(r0) | lw r1,b7(r0) ; lw r2,b7(r0)
+    addi x0,#>r0 ; mv r1>r2             13         77                61                   mv r1,r0 ; addi r2,x0,0 | addi r0,x0,0 ; mv r2,r1 | addi r0,x0,1 ; mv r2,r1 | addi r0,x0,b6 ; mv r2,r1
+sw r0>[r1+#] ; sw r2>[r1+#]             14        106                70       sw r1,0(r0) ; sw r2,4(r0) | sw r1,b6(r0) ; sw r2,b6(r0) | sw r1,b8(r0) ; sw r2,b8(r0) | sw r1,8(r0) ; sw r2,12(r0)
+     addi r0,#>r0 ; jal >x0             21         34                31                          addi r0,r0,1 ; jal x0 | addi r0,r0,-1 ; jal x0 | addi r0,r0,4 ; jal x0 | addi r0,r0,lo ; jal x0
+addi x0,#>r0 ; addi x0,#>r1             22        618                60 addi r0,x0,-2 ; addi r1,x0,4 | addi r0,x0,10 ; addi r1,x0,4 | addi r0,x0,-8 ; addi r1,x0,-4 | addi r0,x0,14 ; addi r1...
+addi r0,#>r0 ; sb r1>[r2+#]             23        135                53    addi r0,r0,-4 ; sb r2,0(r1) | addi r0,r0,4 ; sb r2,-1(r1) | sb r1,1(r0) ; addi r2,r2,2 | sb r1,b11(r0) ; addi r2,r2,4
+addi r0,#>r0 ; lw [r1+#]>r2             24        274               116     lw r1,0(r0) ; addi r2,r2,-7 | addi r0,r0,b8 ; lw r2,0(r1) | lw r1,0(r0) ; addi r2,r2,-9 | lw r1,0(r0) ; addi r2,r2,4
+-- static_trim top 10 keys:
+                    dfg_key  static_trim  n_members  rank_dyn_trim
+  auipc #>r0 ; addi r0,#>r0       0.0604          1             20
+lw [sp+#]>r0 ; lw [sp+#]>r1       0.0479          1              1
+sw r0>[sp+#] ; sw r1>[sp+#]       0.0376          1              2
+         mv r0>r1 ; jal >ra       0.0288          1             18
+        mv r0>r1 ; mv r2>r3       0.0266          1              4
+addi x0,#>r0 ; addi x0,#>r1       0.0184        618             22
+addi r0,#>r0 ; addi x0,#>r1       0.0160        547             79
+lw [r0+#]>r1 ; lw [r0+#]>r2       0.0153        124              5
+    addi x0,#>r0 ; mv r1>r2       0.0152         77             13
+     addi r0,#>r0 ; jal >ra       0.0146         28            239
+
+===== k=3: 199438 patterns -> 75180 keys (2.65 patterns per key); keys with >=2 members: 25937
+-- top 25 keys by dyn_trim (gain = best member's per-pattern rank minus key rank)
+                                      dfg_key  dyn_trim  n_members  best_member_rank  rank_gain  n_libs_exec  top_lib_frac  robust_dyn  imm_width_max  heldout_builds
+   lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2   0.01199          1                 1          0           10          0.28        True             12              42
+   sw r0>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#]   0.00940          1                 2          0           10          0.31        True             12              42
+   sw r0>[r1+#] ; sw r0>[r1+#] ; sw r0>[r1+#]   0.00741         33                 3          0           10          0.42        True             10              42
+  addi r0,#>r0 ; lbu [r1+#]>r2 ; addi r1,#>r1   0.00472         53                 5          1           10          0.40        True             12              34
+   addi r0,#>r0 ; addi r1,#>r1 ; sb r2>[r0+#]   0.00402         31                 4         -1           10          0.44        True              7              32
+      addi r0,#>r0 ; sb r1>[r0+#] ; bne r2,r3   0.00347          4                 6          0            9          0.47        True              6              32
+   lw [sp+#]>r0 ; addi sp,#>sp ; jalr ra,#>x0   0.00307          1                 7          0           10          0.25        True             12              42
+   lw [r0+#]>r1 ; lw [r0+#]>r2 ; lw [r0+#]>r3   0.00265        288                69         61           10          0.33        True             12              42
+   lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>ra   0.00238          3                10          1           10          0.24        True             12              42
+   lw [sp+#]>r0 ; lw [sp+#]>r1 ; addi sp,#>sp   0.00223          1                 8         -2           10          0.24        True             12              42
+               mv r0>r1 ; mv r2>r3 ; mv r4>r5   0.00223          1                 9         -2           10          0.41        True              0              42
+   slli r0,#>r0 ; add r0,r1>r0 ; lw [r0+#]>r0   0.00188         20                11         -1            9          0.37        True             12              16
+   sw r0>[r1+#] ; sw r2>[r1+#] ; sw r3>[r1+#]   0.00162        226               104         91           10          0.24        True             12              42
+   sw ra>[sp+#] ; sw r0>[sp+#] ; sw r1>[sp+#]   0.00159          1                12         -2           10          0.22        True             12              42
+   lw [sp+#]>r0 ; addi r0,#>r0 ; sw r0>[sp+#]   0.00158         14                13         -2            9          0.61       False             12               8
+   addi sp,#>sp ; sw r0>[sp+#] ; sw r1>[sp+#]   0.00143          1                14         -2           10          0.29        True             12              42
+lbu [r0+#]>r1 ; lbu [r0+#]>r2 ; lbu [r0+#]>r3   0.00116        220                33         16           10          0.41        True             12              20
+       mv r0>r1 ; sw r2>[sp+#] ; sw r3>[sp+#]   0.00112          3                25          7           10          0.22        True             12              42
+   sw r0>[sp+#] ; sw r1>[sp+#] ; sw ra>[sp+#]   0.00108          1                16         -3           10          0.35        True             12              42
+           addi x0,#>r0 ; mv r1>r2 ; mv r3>r4   0.00100         95                99         79           10          0.27        True             12              42
+   addi r0,#>r0 ; sw r0>[sp+#] ; lw [sp+#]>r0   0.00099         14                19         -2            9          0.58        True             12               1
+                mv r0>r1 ; mv r2>r3 ; jal >ra   0.00099          1                17         -5           10          0.38        True              0              42
+   lw [r0+#]>r1 ; lw [r0+#]>r2 ; lw [r3+#]>r4   0.00094        462               616        593           10          0.53        True             12               9
+   sw r0>[sp+#] ; sw ra>[sp+#] ; sw r1>[sp+#]   0.00094          1                18         -6           10          0.30        True             12              42
+       lw [sp+#]>r0 ; lw [sp+#]>r1 ; mv r2>r3   0.00090          3                20         -5           10          0.20        True             12              42
+-- keys in the top 25 that no single member put in the per-pattern top 25 (what canonicalisation surfaces):
+                                      dfg_key  rank_dyn_trim  n_members  best_member_rank                                                                                                              top_members
+   lw [r0+#]>r1 ; lw [r0+#]>r2 ; lw [r0+#]>r3              8        288                69 lw r1,0(r0) ; lw r2,4(r0) ; lw r3,-8(r0) | lw r1,8(r0) ; lw r2,12(r0) ; lw r3,16(r0) | lw r1,0(r0) ; lw r2,4(r0) ; lw...
+   sw r0>[r1+#] ; sw r2>[r1+#] ; sw r3>[r1+#]             13        226               104 sw r1,0(r0) ; sw r2,12(r0) ; sw r3,4(r0) | sw r1,12(r0) ; sw r2,16(r0) ; sw r3,4(r0) | sw r1,b8(r0) ; sw r2,b8(r0) ; ...
+lbu [r0+#]>r1 ; lbu [r0+#]>r2 ; lbu [r0+#]>r3             17        220                33 lbu r1,b9(r0) ; lbu r2,b9(r0) ; lbu r3,b9(r0) | lbu r1,5(r0) ; lbu r2,9(r0) ; lbu r3,13(r0) | lbu r1,-3(r0) ; lbu r2,...
+           addi x0,#>r0 ; mv r1>r2 ; mv r3>r4             20         95                99 mv r1,r0 ; mv r3,r2 ; addi r4,x0,0 | mv r1,r0 ; mv r3,r2 ; addi r4,x0,1 | mv r1,r0 ; addi r2,x0,0 ; mv r4,r3 | addi r...
+   lw [r0+#]>r1 ; lw [r0+#]>r2 ; lw [r3+#]>r4             23        462               616 lw r1,0(r0) ; lw r2,4(r0) ; lw r4,-8(r3) | lw r1,-8(r0) ; lw r3,4(r2) ; lw r4,0(r0) | lw r1,8(r0) ; lw r3,4(r2) ; lw ...
+-- static_trim top 10 keys:
+                                   dfg_key  static_trim  n_members  rank_dyn_trim
+lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2       0.0454          1              1
+sw r0>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#]       0.0328          1              2
+  addi x0,#>r0 ; auipc #>r1 ; addi r1,#>r1       0.0328         64             42
+  addi r0,#>r0 ; auipc #>r1 ; addi r1,#>r1       0.0184         41            134
+       auipc #>r0 ; addi r0,#>r0 ; jal >ra       0.0171          1            485
+             mv r0>r1 ; mv r2>r3 ; jal >ra       0.0127          1             22
+    auipc #>r0 ; addi r0,#>r0 ; auipc #>r1       0.0126          1            369
+lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>ra       0.0095          3              9
+lw [sp+#]>r0 ; addi sp,#>sp ; jalr ra,#>x0       0.0091          1              7
+            mv r0>r1 ; mv r2>r3 ; mv r4>r5       0.0091          1             11
+
+===== k=4: 245984 patterns -> 146582 keys (1.68 patterns per key); keys with >=2 members: 30316
+-- top 25 keys by dyn_trim (gain = best member's per-pattern rank minus key rank)
+                                                   dfg_key  dyn_trim  n_members  best_member_rank  rank_gain  n_libs_exec  top_lib_frac  robust_dyn  imm_width_max  heldout_builds
+ lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2 ; lw [sp+#]>r3   0.00867          1                 1          0           10          0.32        True             12              42
+ sw r0>[r1+#] ; sw r0>[r1+#] ; sw r0>[r1+#] ; sw r0>[r1+#]   0.00679         31                 3          1           10          0.42        True             10              42
+ sw r0>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#] ; sw r3>[sp+#]   0.00621          1                 2         -1           10          0.37        True             12              42
+addi r0,#>r0 ; lbu [r1+#]>r2 ; addi r1,#>r1 ; sb r2>[r0+#]   0.00379         21                 4          0           10          0.45        True              6              32
+    addi r0,#>r0 ; addi r1,#>r1 ; sb r2>[r0+#] ; bne r3,r1   0.00308          2                 5          0            9          0.49        True              2              18
+ lw [sp+#]>r0 ; lw [sp+#]>r1 ; addi sp,#>sp ; jalr ra,#>x0   0.00206          1                 6          0           10          0.25        True             12              42
+ lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2 ; addi sp,#>sp   0.00169          1                 7          0           10          0.25        True             12              42
+ lw [r0+#]>r1 ; lw [r0+#]>r2 ; lw [r0+#]>r3 ; lw [r0+#]>r4   0.00169        198                50         42           10          0.28        True             12              23
+ lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2 ; lw [sp+#]>ra   0.00161          4                 8         -1           10          0.26        True             12              42
+ sw r0>[r1+#] ; sw r2>[r1+#] ; sw r3>[r1+#] ; sw r4>[r1+#]   0.00107        201                75         65           10          0.25        True             12              42
+ addi sp,#>sp ; sw r0>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#]   0.00087          1                10         -1           10          0.29        True             12              42
+ lw [sp+#]>r0 ; addi r0,#>r0 ; sw r0>[sp+#] ; lw [sp+#]>r0   0.00084          8                11         -1            6          0.61       False             12               0
+    addi r0,#>r0 ; sb r1>[r2+#] ; addi r2,#>r2 ; bne r0,x0   0.00076          1                12         -1            2          0.74       False              2               0
+    addi r0,#>r0 ; sw r0>[sp+#] ; lw [sp+#]>r0 ; bge r1,r0   0.00074          1                13         -1            2          0.64       False             12               0
+      lw [sp+#]>r0 ; addi r0,#>r0 ; sw r0>[sp+#] ; jal >x0   0.00070          7                14         -1            7          0.61       False             12               5
+ sw r0>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#] ; sw ra>[sp+#]   0.00068          1                15         -1           10          0.34        True             12              42
+ sw ra>[sp+#] ; sw r0>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#]   0.00067          1                16         -1           10          0.36        True             12              24
+     lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2 ; mv r3>r4   0.00062          4                19          1           10          0.21        True             12              42
+ sw r0>[sp+#] ; sw ra>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#]   0.00062          1                17         -2           10          0.34        True             12              42
+     mv r0>r1 ; sw r2>[sp+#] ; sw r3>[sp+#] ; sw r4>[sp+#]   0.00062          4                26          6           10          0.30        True             12              42
+ sw r0>[sp+#] ; sw r1>[sp+#] ; sw ra>[sp+#] ; sw r2>[sp+#]   0.00059          1                18         -3           10          0.26        True             12              42
+     lw [sp+#]>r0 ; lw [sp+#]>r1 ; mv r2>r3 ; lw [sp+#]>r2   0.00056          6                41         19           10          0.45        True             12              42
+lbu [r0+#]>r1 ; lbu [r0+#]>r2 ; lbu [r0+#]>r3 ; lbu [r0...   0.00055        180                22         -1           10          0.44        True             10              19
+                 mv r0>r1 ; mv r2>r3 ; mv r4>r5 ; mv r6>r7   0.00053          1                20         -4           10          0.65       False              0              16
+lbu [r0+#]>r1 ; addi r0,#>r0 ; lbu [r2+#]>r3 ; addi r2,...   0.00051         11                30          5            9          0.28        True              9              23
+-- keys in the top 25 that no single member put in the per-pattern top 25 (what canonicalisation surfaces):
+                                                    dfg_key  rank_dyn_trim  n_members  best_member_rank                                                                                                              top_members
+  lw [r0+#]>r1 ; lw [r0+#]>r2 ; lw [r0+#]>r3 ; lw [r0+#]>r4              8        198                50 lw r1,0(r0) ; lw r2,4(r0) ; lw r3,-8(r0) ; lw r4,-4(r0) | lw r1,8(r0) ; lw r2,12(r0) ; lw r3,16(r0) ; lw r4,b6(r0) | ...
+  sw r0>[r1+#] ; sw r2>[r1+#] ; sw r3>[r1+#] ; sw r4>[r1+#]             10        201                75 sw r1,8(r0) ; sw r2,b6(r0) ; sw r3,12(r0) ; sw r4,16(r0) | sw r1,0(r0) ; sw r2,4(r0) ; sw r3,8(r0) ; sw r4,b6(r0) | s...
+      mv r0>r1 ; sw r2>[sp+#] ; sw r3>[sp+#] ; sw r4>[sp+#]             20          4                26 sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; mv r4,r3 | mv r1,r0 ; sw r2,s(sp) ; sw r3,s(sp) ; sw r4,s(sp) | sw r0,s(sp)...
+      lw [sp+#]>r0 ; lw [sp+#]>r1 ; mv r2>r3 ; lw [sp+#]>r2             22          6                41 lw r0,s(sp) ; lw r1,s(sp) ; mv r3,r2 ; lw r2,s(sp) | mv r1,r0 ; lw r0,s(sp) ; lw r2,s(sp) ; lw r3,s(sp) | mv r1,r0 ; ...
+lbu [r0+#]>r1 ; addi r0,#>r0 ; lbu [r2+#]>r3 ; addi r2,#>r2             25         11                30 lbu r1,0(r0) ; lbu r3,0(r2) ; addi r0,r0,1 ; addi r2,r2,1 | lbu r1,0(r0) ; lbu r3,0(r2) ; addi r2,r2,1 ; addi r0,r0,1...
+-- static_trim top 10 keys:
+                                                  dfg_key  static_trim  n_members  rank_dyn_trim
+lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2 ; lw [sp+#]>r3       0.0417          1              1
+sw r0>[sp+#] ; sw r1>[sp+#] ; sw r2>[sp+#] ; sw r3>[sp+#]       0.0279          1              3
+    auipc #>r0 ; addi r0,#>r0 ; auipc #>r1 ; addi r1,#>r1       0.0168          1            202
+       addi x0,#>r0 ; auipc #>r1 ; addi r1,#>r1 ; jal >ra       0.0117         54           1667
+  addi r0,#>r0 ; addi x0,#>r1 ; auipc #>r2 ; addi r2,#>r2       0.0100        157            680
+    addi x0,#>r0 ; auipc #>r1 ; addi r1,#>r1 ; auipc #>r2       0.0099         43           2237
+lw [sp+#]>r0 ; lw [sp+#]>r1 ; lw [sp+#]>r2 ; lw [sp+#]>ra       0.0097          4              9
+       addi r0,#>r0 ; auipc #>r1 ; addi r1,#>r1 ; jal >ra       0.0085         14            803
+lw [sp+#]>r0 ; lw [sp+#]>r1 ; addi sp,#>sp ; jalr ra,#>x0       0.0076          1              6
+  addi x0,#>r0 ; addi x0,#>r1 ; auipc #>r2 ; addi r2,#>r2       0.0076        548             65

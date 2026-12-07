@@ -1,0 +1,162 @@
+diff --git a/disasm/disasm.cc b/disasm/disasm.cc
+index a1fcbe8..3f00b20 100644
+--- a/disasm/disasm.cc
++++ b/disasm/disasm.cc
+@@ -1280,6 +1280,21 @@ void disassembler_t::add_instructions(const isa_parser_t* isa, bool strict)
+     }
+   }
+ 
++  if (ext_enabled(EXT_XRVLAT)) {
++    // one entry per width and scale: "lw.idx" (k = 0), "lw.idx.s1" .. "lw.idx.s3" ((rs1 << k) + rs2)
++    static const struct { const char* n; uint32_t match; } xidx[] = {
++      {"lb.idx", MATCH_LB_IDX}, {"lh.idx", MATCH_LH_IDX}, {"lw.idx", MATCH_LW_IDX},
++      {"lbu.idx", MATCH_LBU_IDX}, {"lhu.idx", MATCH_LHU_IDX}};
++    static std::vector<std::string> xidx_names;
++    if (xidx_names.empty())
++      for (auto& w : xidx)
++        for (int k = 0; k < 4; k++) xidx_names.push_back(std::string(w.n) + (k ? ".s" + std::to_string(k) : ""));
++    for (size_t i = 0; i < 5; i++)
++      for (int k = 0; k < 4; k++)
++        add_insn(new disasm_insn_t(xidx_names[i * 4 + k].c_str(), xidx[i].match | (uint32_t(k) << 26),
++                                   0xfe00707f, {&xrd, &xrs1, &xrs2}));
++  }
++
+   if (ext_enabled(EXT_ZBB)) {
+     DEFINE_RTYPE(ror);
+     DEFINE_RTYPE(rol);
+diff --git a/disasm/isa_parser.cc b/disasm/isa_parser.cc
+index 8476c6f..bc5d6e6 100644
+--- a/disasm/isa_parser.cc
++++ b/disasm/isa_parser.cc
+@@ -146,6 +146,7 @@ static const extension_info_t extension_infos[] = {
+   {"zama16b", 32 | 64, {EXT_ZAMA16B}},
+   {"zmmul", 32 | 64, {EXT_ZMMUL}},
+   {"zba", 32 | 64, {EXT_ZBA}},
++  {"xrvlat", 32, {EXT_XRVLAT}},
+   {"zbb", 32 | 64, {EXT_ZBB}},
+   {"zbc", 32 | 64, {EXT_ZBC}},
+   {"zbs", 32 | 64, {EXT_ZBS}},
+diff --git a/riscv/encoding.h b/riscv/encoding.h
+index 433bfe7..8bae7d3 100644
+--- a/riscv/encoding.h
++++ b/riscv/encoding.h
+@@ -2716,6 +2716,18 @@
+ #define MATCH_SH1ADD_UW 0x2000203b
+ #define MASK_SH1ADD_UW 0xfe00707f
+ #define MATCH_SH2ADD 0x20004033
++/* rv-latent-isa custom-0 (opcode 0001011) indexed loads: funct3 = LOAD width code, funct7 = 0 0 0 0 k1 k0 0
++   with inst[27:26] = scale k: address = (rs1 << k) + rs2 (funct7 = 0 is the unscaled lw.idx / lbu.idx) */
++#define MATCH_LB_IDX 0x0b
++#define MASK_LB_IDX 0xf200707f
++#define MATCH_LH_IDX 0x100b
++#define MASK_LH_IDX 0xf200707f
++#define MATCH_LW_IDX 0x200b
++#define MASK_LW_IDX 0xf200707f
++#define MATCH_LBU_IDX 0x400b
++#define MASK_LBU_IDX 0xf200707f
++#define MATCH_LHU_IDX 0x500b
++#define MASK_LHU_IDX 0xf200707f
+ #define MASK_SH2ADD 0xfe00707f
+ #define MATCH_SH2ADD_UW 0x2000403b
+ #define MASK_SH2ADD_UW 0xfe00707f
+@@ -5558,6 +5570,11 @@ DECLARE_INSN(sh, MATCH_SH, MASK_SH)
+ DECLARE_INSN(sh1add, MATCH_SH1ADD, MASK_SH1ADD)
+ DECLARE_INSN(sh1add_uw, MATCH_SH1ADD_UW, MASK_SH1ADD_UW)
+ DECLARE_INSN(sh2add, MATCH_SH2ADD, MASK_SH2ADD)
++DECLARE_INSN(lb_idx, MATCH_LB_IDX, MASK_LB_IDX)
++DECLARE_INSN(lh_idx, MATCH_LH_IDX, MASK_LH_IDX)
++DECLARE_INSN(lw_idx, MATCH_LW_IDX, MASK_LW_IDX)
++DECLARE_INSN(lbu_idx, MATCH_LBU_IDX, MASK_LBU_IDX)
++DECLARE_INSN(lhu_idx, MATCH_LHU_IDX, MASK_LHU_IDX)
+ DECLARE_INSN(sh2add_uw, MATCH_SH2ADD_UW, MASK_SH2ADD_UW)
+ DECLARE_INSN(sh3add, MATCH_SH3ADD, MASK_SH3ADD)
+ DECLARE_INSN(sh3add_uw, MATCH_SH3ADD_UW, MASK_SH3ADD_UW)
+diff --git a/riscv/insns/lb_idx.h b/riscv/insns/lb_idx.h
+new file mode 100644
+index 0000000..5df612f
+--- /dev/null
++++ b/riscv/insns/lb_idx.h
+@@ -0,0 +1,4 @@
++// rv-latent-isa: lb.idx rd,rs1,rs2[,k] = sext8(M[(rs1 << k) + rs2]), k = inst[27:26] (docs/isa_ext.md A2, A4);
++// lb.h with the scaled register sum in place of RS1 + I-immediate, so alignment and fault behaviour are inherited
++require_extension(EXT_XRVLAT);
++WRITE_RD(MMU.load<int8_t>((RS1 << ((insn.bits() >> 26) & 3)) + RS2));
+diff --git a/riscv/insns/lbu_idx.h b/riscv/insns/lbu_idx.h
+new file mode 100644
+index 0000000..8fc218a
+--- /dev/null
++++ b/riscv/insns/lbu_idx.h
+@@ -0,0 +1,4 @@
++// rv-latent-isa: lbu.idx rd,rs1,rs2[,k] = zext8(M[(rs1 << k) + rs2]), k = inst[27:26] (docs/isa_ext.md A2, A4);
++// lbu.h with the scaled register sum in place of RS1 + I-immediate, so alignment and fault behaviour are inherited
++require_extension(EXT_XRVLAT);
++WRITE_RD(MMU.load<uint8_t>((RS1 << ((insn.bits() >> 26) & 3)) + RS2));
+diff --git a/riscv/insns/lh_idx.h b/riscv/insns/lh_idx.h
+new file mode 100644
+index 0000000..6cee725
+--- /dev/null
++++ b/riscv/insns/lh_idx.h
+@@ -0,0 +1,4 @@
++// rv-latent-isa: lh.idx rd,rs1,rs2[,k] = sext16(M[(rs1 << k) + rs2]), k = inst[27:26] (docs/isa_ext.md A2, A4);
++// lh.h with the scaled register sum in place of RS1 + I-immediate, so alignment and fault behaviour are inherited
++require_extension(EXT_XRVLAT);
++WRITE_RD(MMU.load<int16_t>((RS1 << ((insn.bits() >> 26) & 3)) + RS2));
+diff --git a/riscv/insns/lhu_idx.h b/riscv/insns/lhu_idx.h
+new file mode 100644
+index 0000000..9e8b93b
+--- /dev/null
++++ b/riscv/insns/lhu_idx.h
+@@ -0,0 +1,4 @@
++// rv-latent-isa: lhu.idx rd,rs1,rs2[,k] = zext16(M[(rs1 << k) + rs2]), k = inst[27:26] (docs/isa_ext.md A2, A4);
++// lhu.h with the scaled register sum in place of RS1 + I-immediate, so alignment and fault behaviour are inherited
++require_extension(EXT_XRVLAT);
++WRITE_RD(MMU.load<uint16_t>((RS1 << ((insn.bits() >> 26) & 3)) + RS2));
+diff --git a/riscv/insns/lw_idx.h b/riscv/insns/lw_idx.h
+new file mode 100644
+index 0000000..87fb065
+--- /dev/null
++++ b/riscv/insns/lw_idx.h
+@@ -0,0 +1,4 @@
++// rv-latent-isa: lw.idx rd,rs1,rs2[,k] = sext32(M[(rs1 << k) + rs2]), k = inst[27:26] (docs/isa_ext.md A2, A4);
++// lw.h with the scaled register sum in place of RS1 + I-immediate, so alignment and fault behaviour are inherited
++require_extension(EXT_XRVLAT);
++WRITE_RD(MMU.load<int32_t>((RS1 << ((insn.bits() >> 26) & 3)) + RS2));
+diff --git a/riscv/isa_parser.h b/riscv/isa_parser.h
+index 65e2179..a251cb7 100644
+--- a/riscv/isa_parser.h
++++ b/riscv/isa_parser.h
+@@ -13,6 +13,7 @@ typedef enum {
+   EXT_ZFH = 'Z' + 1,
+   EXT_ZFHMIN,
+   EXT_ZBA,
++  EXT_XRVLAT,   // rv-latent-isa: custom-0 indexed loads l{b,h,w,bu,hu}.idx, scaled (docs/isa_ext.md)
+   EXT_ZBB,
+   EXT_ZBC,
+   EXT_ZBS,
+diff --git a/riscv/riscv.mk.in b/riscv/riscv.mk.in
+index df29533..5d73729 100644
+--- a/riscv/riscv.mk.in
++++ b/riscv/riscv.mk.in
+@@ -402,6 +402,14 @@ riscv_insn_ext_q_zfa = \
+ 	fleq_q \
+ 	fltq_q
+ 
++# rv-latent-isa custom-0 indexed loads (extension xrvlat)
++riscv_insn_ext_xrvlat = \
++	lb_idx \
++	lh_idx \
++	lw_idx \
++	lbu_idx \
++	lhu_idx \
++
+ riscv_insn_ext_b = \
+ 	add_uw \
+ 	andn \
+@@ -1817,6 +1825,7 @@ riscv_insn_list = \
+ 	$(riscv_insn_ext_d) \
+ 	$(riscv_insn_ext_m) \
+ 	$(riscv_insn_ext_b) \
++	$(riscv_insn_ext_xrvlat) \
+ 	$(riscv_insn_ext_a) \
+ 	$(if $(HAVE_INT128),$(riscv_insn_ext_v),) \
+ 	$(riscv_insn_ext_zvfofp4min) \

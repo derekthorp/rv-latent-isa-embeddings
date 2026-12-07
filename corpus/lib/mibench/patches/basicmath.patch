@@ -1,0 +1,39 @@
+--- a/automotive/basicmath/basicmath_small.c
++++ b/automotive/basicmath/basicmath_small.c
+@@ -42,10 +42,11 @@
+     printf(" %f",x[i]);
+   printf("\n");
+   /* Now solve some random equations */
+-  for(a1=1;a1<10;a1++) {
+-    for(b1=10;b1>0;b1--) {
++  /* MiBench port: was a1<10, b1>0, d1>-11 (18000 cubics); now 100 */
++  for(a1=1;a1<2;a1++) {
++    for(b1=10;b1>9;b1--) {
+       for(c1=5;c1<15;c1+=0.5) {
+-	for(d1=-1;d1>-11;d1--) {
++	for(d1=-1;d1>-6;d1--) {
+ 	  SolveCubic(a1, b1, c1, d1, &solutions, x);  
+ 	  printf("Solutions:");
+ 	  for(i=0;i<solutions;i++)
+@@ -58,7 +59,7 @@
+   
+   printf("********* INTEGER SQR ROOTS ***********\n");
+   /* perform some integer square roots */
+-  for (i = 0; i < 1001; ++i)
++  for (i = 0; i < 251; ++i)  /* MiBench port: was 1001 */
+     {
+       usqrt(i, &q);
+ 			// remainder differs on some machines
+@@ -73,10 +74,10 @@
+ 
+   printf("********* ANGLE CONVERSION ***********\n");
+   /* convert some rads to degrees */
+-  for (X = 0.0; X <= 360.0; X += 1.0)
++  for (X = 0.0; X <= 360.0; X += 5.0)  /* MiBench port: was X += 1.0 */
+     printf("%3.0f degrees = %.12f radians\n", X, deg2rad(X));
+   puts("");
+-  for (X = 0.0; X <= (2 * PI + 1e-6); X += (PI / 180))
++  for (X = 0.0; X <= (2 * PI + 1e-6); X += (PI / 36))  /* MiBench port: was PI / 180 */
+     printf("%.12f radians = %3.0f degrees\n", X, rad2deg(X));
+   
+   

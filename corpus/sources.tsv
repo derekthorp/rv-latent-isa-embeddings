@@ -1,0 +1,13 @@
+# name	role	url	notes
+picolibc	train	https://github.com/picolibc/picolibc.git	libc; built once, hashed and deduped out of other programs
+mbedtls	train	https://github.com/Mbed-TLS/mbedtls.git	crypto kernels
+zlib	train	https://github.com/madler/zlib.git	compression
+littlefs	train	https://github.com/littlefs-project/littlefs.git	embedded filesystem
+lua	train	https://github.com/lua/lua.git	interpreter + GC
+freertos-kernel	train	https://github.com/FreeRTOS/FreeRTOS-Kernel.git	scheduler, has RISC-V port
+zephyr	train	https://github.com/zephyrproject-rtos/zephyr.git	optional; heavy build (west + SDK)
+mibench	train	https://github.com/embecosm/mibench.git	classic embedded benchmarks
+tacle-bench	train	https://github.com/tacle/tacle-bench.git	self-contained bare-metal kernels
+sqlite	train	https://github.com/sqlite/sqlite.git	mirror; amalgamation fetched separately from sqlite.org
+embench-iot	heldout	https://github.com/embench/embench-iot.git	22 programs; ARISE evaluation set; never used in pattern discovery
+coremark	heldout	https://github.com/eembc/coremark.git	Ibex bring-up check

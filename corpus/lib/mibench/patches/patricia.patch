@@ -1,0 +1,9 @@
+--- a/network/patricia/patricia_test.c
++++ b/network/patricia/patricia_test.c
+@@ -195,5 +195,5 @@
+ 		}
+ 	}
+ 
+-	exit(1);
++	exit(0);  /* MiBench port: was exit(1) on success */
+ }

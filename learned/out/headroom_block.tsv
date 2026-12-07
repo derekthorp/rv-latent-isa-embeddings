@@ -1,0 +1,8 @@
+context	subset	n	shape_static	payload_static	total_static	shape_dynamic	payload_dynamic	total_dynamic
+block	all	215354	10.6	3.217	13.817	12.762	1.855	14.617
+block	app	69380	10.719	3.271	13.99	12.779	1.85	14.629
+block	libc	122096	10.207	3.339	13.546	11.396	2.167	13.563
+block	libgcc	22924	12.388	2.397	14.786	12.466	2.258	14.724
+block	libm	954	9.161	3.392	12.553	13.236	1.255	14.492
+block	BASELINE unigram	215354	25.657	3.217	28.874	27.853	1.855	29.708
+block	BASELINE bigram	215354	15.371	3.217	18.588	17.627	1.855	19.482

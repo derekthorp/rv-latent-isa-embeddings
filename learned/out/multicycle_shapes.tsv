@@ -1,0 +1,1228 @@
+hardware	mnemonics	cycles_separate	cycles_fused	mean_pct_cycles	static_sites
+as built	lw ; lw ; addi ; addi	6	4	0.8571	10
+as built	slli ; add	2	1	0.5946	74
+as built	add ; lbu	3	2	0.3870	89
+as built	lw ; srli ; addi ; xor	5	3	0.3339	2
+as built	slli ; add ; lw	4	2	0.2949	28
+as built	lw ; addi	3	2	0.2863	61
+as built	sw ; srli	3	2	0.2667	11
+as built	add ; add ; lbu ; lbu	6	4	0.2470	2
+as built	lbu ; addi	3	2	0.2105	31
+as built	add ; sb ; addi	4	2	0.1994	3
+as built	sw ; addi	3	2	0.1974	116
+as built	lb ; lb ; addi ; addi	6	4	0.1925	1
+as built	lh ; lh ; addi ; addi	6	4	0.1818	3
+as built	add ; lh ; lh ; addi	6	4	0.1787	2
+as built	lw ; lui ; addi	4	3	0.1422	3
+as built	lw ; lui	3	2	0.1222	5
+as built	sb ; addi ; addi	4	2	0.1176	7
+as built	slli ; slli ; srli ; add	4	3	0.1148	4
+as built	addi ; add ; lw ; add	5	3	0.1104	2
+as built	addi ; add ; sh ; add	5	3	0.1074	2
+as built	add ; sw	3	2	0.0983	53
+as built	lw ; add ; lw ; add	6	4	0.0943	1
+as built	add ; lw ; add ; addi	5	3	0.0943	1
+as built	addi ; sw	3	2	0.0930	89
+as built	lbu ; addi ; addi ; sb	6	4	0.0868	15
+as built	sw ; add	3	2	0.0849	80
+as built	addi ; sb ; addi	4	2	0.0830	2
+as built	sw ; add ; addi	4	2	0.0817	4
+as built	lw ; add	3	2	0.0709	17
+as built	sb ; addi	3	2	0.0706	37
+as built	add ; addi ; addi ; sb	5	3	0.0679	1
+as built	addi ; slli ; add ; sh	5	3	0.0601	1
+as built	add ; lw	3	2	0.0584	11
+as built	lbu ; add ; lbu ; andi	6	4	0.0572	2
+as built	add ; slli ; lw ; add	5	3	0.0555	4
+as built	lw ; slli ; addi ; add	5	3	0.0555	4
+as built	sw ; sw ; add ; add	6	4	0.0541	52
+as built	andi ; add ; add ; lhu	5	3	0.0528	1
+as built	add ; lw ; lw ; addi	6	4	0.0512	3
+as built	lw ; srli	3	2	0.0481	20
+as built	addi ; lw	3	2	0.0471	10
+as built	sh ; addi	3	2	0.0424	14
+as built	lw ; slli	3	2	0.0418	16
+as built	sw ; lbu ; addi	5	4	0.0409	1
+as built	sw ; sw ; addi ; addi	6	4	0.0401	23
+as built	slli ; srli ; add	3	2	0.0392	3
+as built	auipc ; addi ; sw ; sw	6	4	0.0368	2
+as built	sw ; addi ; addi	4	2	0.0367	8
+as built	lbu ; addi ; andi ; addi	5	3	0.0332	1
+as built	lbu ; add	3	2	0.0332	2
+as built	lhu ; addi	3	2	0.0331	3
+as built	xori ; andi ; lw ; addi	5	3	0.0328	1
+as built	addi ; add ; lbu ; sra	5	3	0.0328	1
+as built	slli ; add ; add ; lw	5	3	0.0324	3
+as built	lw ; lw ; addi	5	4	0.0309	2
+as built	sw ; lw ; srli	5	4	0.0299	4
+as built	andi ; sra ; andi ; lw	5	3	0.0292	1
+as built	lw ; lw ; lw ; add	7	6	0.0290	4
+as built	slli ; xor ; add	3	2	0.0278	4
+as built	xor ; add ; lw ; xor	5	3	0.0278	2
+as built	slli ; xor ; add ; lw	5	3	0.0278	2
+as built	xor ; lw ; xor ; addi	5	3	0.0278	2
+as built	lh ; lh ; addi	5	4	0.0270	1
+as built	lw ; sub ; addi	4	3	0.0241	1
+as built	sb ; sb ; addi ; addi	6	4	0.0240	5
+as built	lb ; addi	3	2	0.0238	1
+as built	sw ; sw ; sub ; add	6	4	0.0234	5
+as built	sw ; sub	3	2	0.0231	24
+as built	slli ; add ; lw	4	3	0.0231	3
+as built	lw ; xor ; and	4	3	0.0227	15
+as built	sw ; sw ; add ; addi	6	4	0.0217	17
+as built	sb ; lbu ; addi ; addi	6	4	0.0215	2
+as built	lhu ; addi ; addi ; sb	6	4	0.0215	1
+as built	sb ; addi ; srli	4	2	0.0215	1
+as built	andi ; add ; sb	4	3	0.0213	4
+as built	lw ; add ; addi ; and	5	4	0.0210	1
+as built	lw ; add ; add	4	3	0.0202	7
+as built	addi ; sb	3	2	0.0199	11
+as built	lbu ; xori ; andi ; sra	5	3	0.0198	9
+as built	add ; lbu ; andi ; sra	5	3	0.0192	1
+as built	lb ; add ; lb	5	4	0.0184	1
+as built	sw ; addi ; c.addi4spn	4	2	0.0181	1
+as built	lbu ; andi	3	2	0.0181	5
+as built	add ; lbu ; addi ; addi	5	3	0.0177	2
+as built	addi ; andi ; addi ; sb	5	3	0.0174	1
+as built	slli ; lw	3	2	0.0173	3
+as built	add ; add ; sb ; add	5	3	0.0170	1
+as built	sw ; add ; add ; addi	5	3	0.0160	2
+as built	lw ; add ; add ; sw	6	4	0.0159	1
+as built	lw ; lw ; srli ; addi	6	4	0.0156	1
+as built	add ; lw ; add	4	3	0.0156	22
+as built	lw ; lw ; lw ; andi	7	6	0.0149	2
+as built	lbu ; xori	3	2	0.0146	1
+as built	lw ; sra ; andi	4	3	0.0146	1
+as built	or ; lh ; or	4	3	0.0144	4
+as built	lh ; or ; or	4	3	0.0144	4
+as built	or ; or ; lh	4	3	0.0144	4
+as built	add ; add ; lw ; lw	6	4	0.0140	7
+as built	or ; lbu ; slli	4	3	0.0139	11
+as built	slli ; addi ; xor ; add	4	3	0.0139	2
+as built	lw ; xor ; addi	4	3	0.0139	2
+as built	addi ; xor ; sw ; addi	5	3	0.0139	2
+as built	sb ; srli	3	2	0.0135	27
+as built	lhu ; add ; sh ; add	6	4	0.0135	1
+as built	lhu ; add ; addi ; sh	6	4	0.0135	1
+as built	add ; add ; xor ; lw	5	4	0.0129	4
+as built	add ; lw ; add ; sw	6	4	0.0127	1
+as built	lw ; lw ; addi ; addi	6	5	0.0117	1
+as built	slli ; add ; add	3	2	0.0109	4
+as built	sw ; sw ; addi ; add	6	4	0.0107	6
+as built	sw ; addi ; add ; addi	5	3	0.0105	1
+as built	add ; lh ; lbu	5	4	0.0103	2
+as built	lbu ; slli ; slli ; or	5	4	0.0097	2
+as built	slli ; or ; lbu	4	3	0.0097	3
+as built	add ; lw ; srli ; xori	5	4	0.0096	1
+as built	add ; lw ; lw	5	4	0.0094	2
+as built	sw ; and	3	2	0.0093	4
+as built	sw ; slli	3	2	0.0092	11
+as built	add ; add ; add ; lw	5	4	0.0091	8
+as built	lw ; add ; srli	4	3	0.0090	8
+as built	lbu ; andi ; sra ; xor	5	3	0.0089	8
+as built	sb ; lbu ; andi	5	4	0.0089	2
+as built	slt ; sw	3	2	0.0089	1
+as built	lw ; lw ; add	5	4	0.0089	2
+as built	lh ; lh ; addi ; add	6	4	0.0088	2
+as built	lbu ; addi ; ori	4	3	0.0087	1
+as built	lbu ; addi ; srli ; add	5	4	0.0085	1
+as built	lbu ; srli ; addi	4	3	0.0085	1
+as built	srli ; add ; lw	4	3	0.0085	6
+as built	lw ; slli ; add	4	3	0.0081	7
+as built	lw ; lbu ; add ; add	6	4	0.0080	2
+as built	sw ; sb ; addi ; addi	6	4	0.0080	2
+as built	sh ; add	3	2	0.0079	4
+as built	lw ; lw ; lw ; slli	7	6	0.0078	1
+as built	slli ; lw ; xor ; lw	6	5	0.0078	1
+as built	lw ; add ; lw ; addi	6	5	0.0078	1
+as built	add ; sw ; addi ; addi	5	3	0.0078	1
+as built	lbu ; addi ; addi ; ori	5	4	0.0077	1
+as built	sb ; lbu ; addi	5	4	0.0076	2
+as built	add ; lhu	3	2	0.0074	6
+as built	add ; srai ; sw ; addi	5	3	0.0072	2
+as built	add ; lhu ; add ; sub	5	3	0.0070	2
+as built	srli ; xor ; lw	4	3	0.0068	4
+as built	lbu ; addi ; addi ; sub	5	3	0.0067	1
+as built	sw ; andi	3	2	0.0066	5
+as built	sh ; sh ; addi ; addi	6	4	0.0064	1
+as built	lw ; c.addi16sp	3	2	0.0064	7
+as built	add ; sw ; addi	4	2	0.0061	2
+as built	lw ; auipc ; lw	5	4	0.0059	5
+as built	lw ; slt ; and	4	3	0.0058	1
+as built	lw ; add ; andi	4	3	0.0057	6
+as built	add ; addi ; sw	4	2	0.0057	2
+as built	srli ; srli ; sb ; sb	6	4	0.0054	5
+as built	lh ; addi	3	2	0.0053	3
+as built	add ; add ; sw ; sw	6	4	0.0052	6
+as built	add ; lw ; add ; add	5	4	0.0051	3
+as built	sw ; auipc	3	2	0.0051	14
+as built	add ; lh	3	2	0.0051	1
+as built	addi ; srai ; add ; sh	5	4	0.0051	1
+as built	sb ; sb ; add ; add	6	4	0.0050	2
+as built	addi ; lbu ; addi ; sw	6	4	0.0050	1
+as built	lw ; slli ; srli	4	3	0.0049	3
+as built	lw ; auipc	3	2	0.0047	5
+as built	sub ; sw	3	2	0.0046	1
+as built	add ; lw ; sw	5	4	0.0046	2
+as built	add ; sb	3	2	0.0045	6
+as built	lhu ; slli	3	2	0.0045	1
+as built	lbu ; add ; add	4	3	0.0044	2
+as built	sb ; addi ; or	4	2	0.0043	1
+as built	sb ; addi ; addi ; addi	5	3	0.0043	1
+as built	slli ; or ; lbu ; lbu	6	4	0.0043	4
+as built	lbu ; srli	3	2	0.0041	7
+as built	slli ; sb	3	2	0.0040	2
+as built	addi ; add ; sw	4	3	0.0040	4
+as built	srai ; sw	3	2	0.0040	5
+as built	add ; lw ; addi	4	3	0.0040	5
+as built	add ; sltu ; sw ; add	5	3	0.0039	1
+as built	lw ; add ; addi	4	3	0.0039	1
+as built	lui ; add ; sw ; sw	6	4	0.0039	1
+as built	addi ; addi ; sw	4	3	0.0039	2
+as built	lbu ; slli ; or ; slli	5	3	0.0039	4
+as built	lbu ; add ; sra	4	3	0.0038	1
+as built	lw ; addi ; slli ; add	5	3	0.0038	1
+as built	sb ; add	3	2	0.0038	11
+as built	sb ; sw ; addi ; addi	6	4	0.0037	1
+as built	sw ; sw ; slt ; add	6	4	0.0036	1
+as built	addi ; add ; lbu ; addi	5	4	0.0036	1
+as built	slli ; lw ; sb	5	4	0.0036	1
+as built	slli ; add ; lw ; add	5	3	0.0035	1
+as built	add ; slli ; lbu	4	3	0.0035	2
+as built	lw ; lw ; add ; addi	6	4	0.0035	1
+as built	add ; add ; sw	4	3	0.0035	2
+as built	lw ; slli ; srli ; add	5	4	0.0034	2
+as built	srli ; slli ; add ; lw	5	4	0.0034	2
+as built	lw ; srli ; slli ; srli	5	4	0.0034	2
+as built	add ; lhu ; add ; lb	6	4	0.0034	2
+as built	lbu ; add ; lbu ; slli	6	4	0.0033	3
+as built	lh ; lh ; addi ; addi	6	5	0.0033	1
+as built	lw ; slli ; add ; srli	5	4	0.0033	2
+as built	sw ; sw ; addi ; auipc	6	4	0.0033	3
+as built	lw ; xor ; srli ; xor	5	4	0.0032	2
+as built	add ; lw ; add ; slli	5	3	0.0032	1
+as built	add ; sw ; slli ; srli	5	3	0.0032	1
+as built	add ; lw ; addi ; add	5	3	0.0032	1
+as built	lw ; lw ; add ; slli	6	4	0.0032	1
+as built	srli ; add ; lw ; xor	5	3	0.0032	1
+as built	lw ; add ; slli ; add	5	3	0.0032	1
+as built	lw ; add ; add ; xor	5	4	0.0032	2
+as built	lw ; srli ; slli ; add	5	4	0.0032	2
+as built	add ; lw ; slli ; srli	5	3	0.0032	1
+as built	xor ; lw ; srli	4	3	0.0032	2
+as built	lw ; add ; sw ; lw	7	6	0.0032	6
+as built	add ; lui ; sw ; sw	6	4	0.0031	1
+as built	lw ; sw ; add ; addi	6	4	0.0031	1
+as built	add ; sw ; c.addi4spn	4	2	0.0031	1
+as built	add ; xor ; lw	4	3	0.0028	2
+as built	lbu ; addi ; sb ; addi	6	4	0.0027	1
+as built	lbu ; andi ; sra ; or	5	3	0.0026	25
+as built	lw ; addi ; addi ; add	5	3	0.0025	5
+as built	lbu ; lbu ; add ; addi	6	5	0.0025	1
+as built	sw ; lw ; addi	5	4	0.0024	3
+as built	sw ; c.addi4spn	3	2	0.0023	4
+as built	xor ; lw ; lw ; xor	6	4	0.0023	1
+as built	c.addi4spn ; sw	3	2	0.0022	4
+as built	lbu ; addi ; sb ; lhu	7	6	0.0021	1
+as built	andi ; add ; lbu ; add	5	3	0.0021	2
+as built	slli ; or ; or ; lw	5	3	0.0021	2
+as built	or ; lw ; xor	4	3	0.0021	4
+as built	add ; or ; lbu	4	3	0.0021	4
+as built	slli ; or ; lbu ; slli	5	3	0.0021	2
+as built	add ; slli ; or ; lbu	5	3	0.0021	2
+as built	slli ; or ; lw ; addi	5	3	0.0021	2
+as built	sb ; sb ; slli ; or	6	4	0.0021	2
+as built	lw ; sb ; xor ; srli	6	4	0.0021	2
+as built	sub ; add ; sw	4	3	0.0021	1
+as built	sub ; srai ; sw ; sw	6	4	0.0020	1
+as built	andi ; srli ; lw ; add	5	4	0.0020	1
+as built	andi ; lw ; add ; add	5	4	0.0020	1
+as built	lw ; srai ; add	4	3	0.0019	1
+as built	sw ; srai	3	2	0.0019	1
+as built	sw ; lw ; lw ; add	7	6	0.0019	4
+as built	srai ; sb	3	2	0.0019	1
+as built	slli ; add ; lhu	4	2	0.0019	1
+as built	add ; lw ; lbu	5	4	0.0019	1
+as built	lbu ; addi ; addi ; add	5	3	0.0018	2
+as built	lbu ; lbu ; addi ; add	6	4	0.0018	1
+as built	addi ; slli ; sw ; sw	6	4	0.0017	1
+as built	sw ; add ; addi ; add	5	3	0.0017	1
+as built	lw ; xor ; srli	4	3	0.0017	1
+as built	lw ; srli ; andi	4	3	0.0017	1
+as built	xor ; lw ; srli ; slli	5	4	0.0017	1
+as built	lbu ; addi ; addi ; add	5	4	0.0017	1
+as built	sb ; lw ; addi	5	4	0.0017	1
+as built	lw ; add ; slli ; add	5	4	0.0017	1
+as built	lw ; srli ; addi ; slli	5	4	0.0017	1
+as built	xor ; add ; lw	4	3	0.0017	1
+as built	lw ; xor ; srli ; srli	5	4	0.0017	1
+as built	lw ; and ; xor	4	3	0.0017	1
+as built	xor ; srli ; lw ; xor	5	4	0.0017	1
+as built	lw ; slli ; srli ; slli	5	4	0.0017	1
+as built	sw ; lw ; xor	5	4	0.0017	1
+as built	lw ; slli ; srli ; srli	5	4	0.0017	1
+as built	lw ; srli ; srli ; srli	5	4	0.0017	1
+as built	lw ; slli ; slli	4	3	0.0017	1
+as built	lw ; add ; xor ; srli	5	4	0.0017	1
+as built	lw ; xor ; add ; add	5	4	0.0017	1
+as built	lh ; add	3	2	0.0017	1
+as built	srai ; lh ; add	4	3	0.0017	1
+as built	addi ; addi ; sw ; sw	6	4	0.0017	8
+as built	addi ; sub ; lw	4	3	0.0017	1
+as built	sra ; lw ; slli	4	3	0.0017	1
+as built	sh ; lhu ; add	5	4	0.0016	3
+as built	xor ; srli ; xor ; lw	5	4	0.0016	1
+as built	lw ; add ; xor ; and	5	4	0.0016	1
+as built	xor ; lw ; srli ; add	5	4	0.0016	1
+as built	xor ; lw ; add	4	3	0.0016	1
+as built	add ; add ; srai ; lw	5	3	0.0016	1
+as built	sw ; auipc ; addi	4	2	0.0016	1
+as built	lw ; c.addi4spn	3	2	0.0015	1
+as built	lw ; add ; sw	5	4	0.0015	1
+as built	c.addi4spn ; addi ; sw	4	3	0.0015	1
+as built	andi ; slli ; add ; sh	5	3	0.0014	1
+as built	lw ; addi ; add ; sltu	5	4	0.0014	1
+as built	sh ; sra	3	2	0.0014	3
+as built	sh ; srli	3	2	0.0014	3
+as built	slli ; or ; or ; lw	5	4	0.0014	4
+as built	lh ; lbu ; addi ; addi	6	4	0.0014	2
+as built	lbu ; andi ; addi ; sra	5	3	0.0012	1
+as built	add ; add ; lbu	4	3	0.0012	2
+as built	lbu ; slli ; srli ; or	5	3	0.0012	1
+as built	andi ; lbu	3	2	0.0012	2
+as built	add ; add ; add ; lbu	5	4	0.0012	2
+as built	lbu ; lbu ; srli ; srli	6	4	0.0012	1
+as built	lbu ; add ; lbu ; add	6	4	0.0012	1
+as built	slli ; lw ; or ; lw	6	4	0.0012	1
+as built	andi ; add ; lbu ; lbu	6	4	0.0012	1
+as built	lbu ; srli ; andi ; slli	5	3	0.0012	1
+as built	andi ; andi ; lbu ; add	5	3	0.0012	1
+as built	add ; lbu ; lbu ; addi	6	4	0.0012	1
+as built	c.addi4spn ; c.addi4spn ; sw ; sw	6	4	0.0012	1
+as built	lbu ; addi ; xor	4	3	0.0012	2
+as built	lbu ; slli ; or	4	3	0.0011	4
+as built	lw ; add ; add ; add	5	4	0.0011	1
+as built	sb ; sb ; addi ; add	6	4	0.0011	2
+as built	slli ; srli ; add ; sh	5	3	0.0011	1
+as built	lh ; add ; slli	4	3	0.0011	2
+as built	add ; sra ; add ; sh	5	4	0.0011	2
+as built	slli ; srai ; sw ; sw	6	4	0.0011	1
+as built	sw ; c.addi16sp	3	2	0.0011	3
+as built	slli ; lbu ; or	4	3	0.0011	2
+as built	lbu ; addi ; addi ; slli	5	4	0.0011	2
+as built	xor ; lbu ; slli	4	3	0.0011	2
+as built	add ; lbu ; lbu	5	4	0.0011	2
+as built	slli ; slli ; or ; lbu	5	3	0.0011	1
+as built	sll ; sb	3	2	0.0011	2
+as built	slli ; slli ; add ; add	4	2	0.0011	3
+as built	sb ; sh ; add ; c.addi16sp	6	4	0.0011	1
+as built	lbu ; or ; slli ; or	5	3	0.0011	1
+as built	lbu ; lbu ; addi ; add	6	5	0.0010	1
+as built	lw ; addi ; srai	4	3	0.0010	1
+as built	lw ; add ; addi ; srai	5	4	0.0010	1
+as built	sll ; sub ; sb	4	3	0.0009	1
+as built	lw ; sub ; sra ; slli	5	4	0.0009	1
+as built	andi ; sh	3	2	0.0009	1
+as built	add ; sh	3	2	0.0009	2
+as built	lbu ; slli ; addi ; or	5	3	0.0009	1
+as built	add ; andi ; lbu ; add	5	3	0.0009	1
+as built	lhu ; or ; sub	4	3	0.0009	1
+as built	sub ; sh	3	2	0.0009	1
+as built	andi ; lbu ; lbu ; add	6	4	0.0009	1
+as built	lbu ; slli ; slli ; or	5	3	0.0009	1
+as built	lw ; slli ; or ; xor	5	3	0.0009	1
+as built	add ; addi ; sw ; addi	5	3	0.0009	1
+as built	slli ; addi ; add	3	2	0.0009	2
+as built	lw ; sub ; or ; sll	5	4	0.0009	2
+as built	sll ; sw	3	2	0.0008	1
+as built	lbu ; lbu ; addi ; addi	6	4	0.0008	1
+as built	add ; lbu ; add ; lbu	6	4	0.0008	1
+as built	slli ; addi ; add ; lhu	5	3	0.0008	1
+as built	slli ; add ; add ; addi	4	3	0.0008	1
+as built	lw ; add ; lw	5	4	0.0008	1
+as built	slli ; addi ; addi ; add	4	3	0.0008	1
+as built	slli ; slli ; sw ; sw	6	4	0.0007	1
+as built	addi ; addi ; sw	4	2	0.0007	3
+as built	add ; lw ; add ; lw	6	5	0.0007	2
+as built	sh ; addi ; srai ; add	5	3	0.0007	1
+as built	lw ; slli ; add ; add	5	3	0.0006	1
+as built	sll ; add ; sw ; sw	6	4	0.0006	1
+as built	addi ; lw ; sub	4	3	0.0006	2
+as built	lw ; srli ; add ; srli	5	4	0.0006	1
+as built	add ; add ; sw ; addi	5	3	0.0006	1
+as built	sub ; sub ; sw ; sw	6	4	0.0006	3
+as built	lbu ; add ; andi	4	3	0.0006	1
+as built	slli ; lbu	3	2	0.0006	1
+as built	andi ; lw	3	2	0.0006	1
+as built	lw ; or ; slli	4	3	0.0006	1
+as built	slt ; slt ; sw ; sw	6	4	0.0006	2
+as built	add ; sltu ; add ; lw	5	4	0.0006	1
+as built	lw ; add ; sltu ; add	5	4	0.0006	1
+as built	add ; sub ; lw	4	3	0.0006	1
+as built	lbu ; slli	3	2	0.0006	2
+as built	lw ; xori	3	2	0.0006	2
+as built	lw ; addi ; andi	4	3	0.0006	1
+as built	slli ; lw ; add ; lw	6	4	0.0006	1
+as built	addi ; add ; sw ; sw	6	4	0.0006	2
+as built	lb ; addi ; slli	4	3	0.0006	1
+as built	add ; add ; lw ; sw	6	5	0.0006	1
+as built	sb ; sh ; auipc ; addi	6	4	0.0006	1
+as built	sh ; lh ; lh ; add	7	6	0.0006	1
+as built	srai ; sra ; add ; sh	5	4	0.0006	1
+as built	sh ; lh ; add	5	4	0.0005	1
+as built	lh ; slli ; srli	4	3	0.0005	1
+as built	lw ; slli ; sb ; slli	6	4	0.0005	1
+as built	sb ; sb ; slli ; srli	6	4	0.0005	1
+as built	addi ; slli ; or ; sw	5	4	0.0005	1
+as built	sub ; add ; slli ; sh	5	3	0.0005	1
+as built	lw ; or ; addi ; addi	5	4	0.0005	1
+as built	add ; add ; lhu ; sh	6	5	0.0005	1
+as built	addi ; addi ; andi ; sw	5	4	0.0005	1
+as built	auipc ; addi ; lw	4	3	0.0005	1
+as built	lbu ; sub	3	2	0.0005	1
+as built	or ; lbu ; xor	4	3	0.0005	1
+as built	addi ; andi ; sw	4	3	0.0005	1
+as built	lbu ; sltu	3	2	0.0005	1
+as built	lw ; slli ; add ; slli	5	3	0.0004	1
+as built	add ; lw ; lw ; slli	6	4	0.0004	1
+as built	sw ; add ; sub ; addi	5	3	0.0004	1
+as built	add ; addi ; sw ; sw	6	4	0.0004	2
+as built	or ; lbu ; addi	4	3	0.0004	1
+as built	addi ; sub ; sw	4	3	0.0004	2
+as built	sw ; sw ; c.addi4spn ; c.addi4spn	6	4	0.0004	1
+as built	sb ; add ; slli ; addi	5	3	0.0004	1
+as built	sh ; sb ; c.addi4spn ; slli	6	4	0.0004	1
+as built	slli ; slli ; add	3	2	0.0004	3
+as built	add ; add ; slli ; sw	5	4	0.0003	1
+as built	sb ; andi ; add	4	2	0.0003	1
+as built	sh ; sb ; addi ; slli	6	4	0.0003	1
+as built	addi ; lbu	3	2	0.0003	1
+as built	lw ; addi ; addi ; slt	5	4	0.0003	1
+as built	sw ; lw ; add	5	4	0.0003	2
+as built	lw ; slli ; slli ; or	5	4	0.0003	1
+as built	slli ; srli ; add ; lw	5	4	0.0003	1
+as built	sb ; slli	3	2	0.0003	2
+as built	lw ; add ; srli ; slli	5	4	0.0003	1
+as built	lw ; lw ; add ; add	6	5	0.0003	1
+as built	addi ; add ; lbu ; sb	6	4	0.0003	2
+as built	lw ; lw ; add ; addi	6	5	0.0002	1
+as built	lw ; lw ; c.addi4spn	5	4	0.0002	1
+as built	sw ; lw ; lw ; c.addi4spn	7	6	0.0002	1
+as built	lw ; addi ; sltu	4	3	0.0002	1
+as built	xor ; lw ; xor ; or	5	4	0.0002	1
+as built	lw ; addi ; addi	4	3	0.0002	2
+as built	sw ; lui ; addi	4	2	0.0002	2
+as built	sw ; sw ; srli ; slli	6	4	0.0002	2
+as built	sw ; sw ; andi ; addi	6	4	0.0002	2
+as built	slli ; lw ; slli ; srli	5	4	0.0002	2
+as built	sb ; andi ; addi	4	2	0.0002	1
+as built	addi ; addi ; sh	4	3	0.0001	1
+as built	lw ; add ; addi ; lbu	6	4	0.0001	1
+as built	sw ; sw ; add ; auipc	6	4	0.0001	1
+as built	add ; lbu ; add	4	3	0.0001	1
+as built	andi ; add ; lbu ; sb	6	4	0.0001	2
+as built	add ; addi ; sb ; andi	5	3	0.0001	1
+as built	andi ; add ; lbu ; sra	5	3	0.0001	2
+as built	add ; add ; sw ; auipc	5	3	0.0001	2
+as built	addi ; addi ; sb ; srli	5	3	0.0001	1
+as built	srli ; srli ; sw ; sb	6	4	0.0001	1
+as built	addi ; c.addi4spn ; sw ; sw	6	4	0.0001	2
+as built	sw ; andi ; lui	4	2	0.0001	1
+as built	sb ; slli ; addi	4	2	0.0001	1
+as built	lw ; slli ; sw ; lw	7	6	0.0001	1
+as built	slli ; lw ; lw ; srli	6	5	0.0001	3
+as built	sw ; or	3	2	0.0001	2
+as built	srli ; sw	3	2	0.0001	2
+as built	or ; lw ; or ; lw	6	5	0.0001	2
+as built	or ; sw	3	2	0.0001	2
+as built	sb ; lbu ; srai	5	4	0.0001	3
+as built	addi ; lw ; addi ; andi	5	3	0.0001	1
+as built	lw ; add ; srli ; add	5	3	0.0001	1
+as built	sltiu ; lw ; xori	4	3	0.0001	1
+as built	slli ; sw	3	2	0.0001	2
+as built	slli ; add ; sw	4	2	0.0001	1
+as built	add ; slli ; add ; lw	5	3	0.0001	1
+as built	sub ; add ; sw ; sw	6	4	0.0001	1
+as built	sh ; sw ; addi ; addi	6	4	0.0001	1
+as built	addi ; srli ; sb	4	3	0.0001	1
+as built	sw ; addi ; add	4	2	0.0001	1
+as built	lw ; sub ; sltiu	4	3	0.0001	1
+as built	slli ; lw ; srli ; andi	5	3	0.0001	1
+as built	sb ; lbu ; add	5	4	0.0001	2
+as built	addi ; lbu ; sub ; add	5	3	0.0001	1
+as built	sb ; lbu ; lw ; add	7	6	0.0001	1
+as built	andi ; add ; sb ; add	5	3	0.0001	1
+as built	lw ; add ; add ; lbu	6	4	0.0001	2
+as built	lw ; add ; andi ; add	5	4	0.0001	2
+as built	lw ; addi ; addi ; andi	5	3	0.0001	1
+as built	slli ; add ; lbu	4	2	0.0000	2
+as built	lw ; addi ; srli ; add	5	3	0.0000	1
+as built	lw ; addi ; andi ; add	5	3	0.0000	1
+as built	lw ; addi ; add ; andi	5	3	0.0000	1
+as built	sw ; lw ; srai	5	4	0.0000	2
+as built	lw ; auipc ; addi ; addi	5	3	0.0000	1
+as built	lbu ; addi ; addi	4	3	0.0000	3
+as built	add ; lw ; add ; lbu	6	4	0.0000	2
+as built	andi ; sw	3	2	0.0000	2
+as built	andi ; sb	3	2	0.0000	2
+as built	sw ; sb ; addi ; add	6	4	0.0000	2
+as built	lbu ; lw ; addi ; sub	6	4	0.0000	1
+as built	lw ; add ; add ; sb	6	4	0.0000	1
+as built	addi ; add ; lbu ; ori	5	3	0.0000	1
+as built	sw ; sw ; addi ; sub	6	4	0.0000	1
+as built	lw ; andi	3	2	0.0000	2
+as built	lw ; sra ; addi	4	3	0.0000	2
+as built	sra ; add ; lbu ; or	5	3	0.0000	1
+as built	addi ; addi ; add ; sb	5	3	0.0000	1
+as built	addi ; lw ; lw ; andi	6	5	0.0000	1
+as built	or ; sub ; lw ; sll	5	4	0.0000	1
+as built	srai ; or ; sb	4	3	0.0000	2
+as built	sb ; lw ; addi ; addi	6	4	0.0000	1
+as built	addi ; add ; lbu ; sltu	5	3	0.0000	2
+as built	sb ; andi	3	2	0.0000	4
+as built	addi ; or ; sb	4	3	0.0000	1
+as built	lbu ; addi ; addi ; addi	5	4	0.0000	3
+as built	lbu ; addi ; sub	4	3	0.0000	2
+as built	lbu ; lw ; addi ; add	6	4	0.0000	1
+as built	andi ; or ; sb	4	3	0.0000	1
+as built	add ; sll ; sh	4	3	0.0000	1
+as built	sw ; sw ; lui ; addi	6	4	0.0000	1
+as built	sb ; add ; addi	4	2	0.0000	2
+as built	lw ; lbu ; addi	5	4	0.0000	1
+as built	lbu ; add ; addi	4	3	0.0000	1
+as built	lbu ; andi ; addi ; addi	5	4	0.0000	1
+as built	lw ; or ; srai ; or	5	4	0.0000	1
+as built	sw ; lui	3	2	0.0000	1
+as built	lbu ; add ; addi ; addi	5	4	0.0000	1
+as built	addi ; add ; sb	4	3	0.0000	1
+as built	or ; sb ; add ; add	5	3	0.0000	1
+as built	sw ; add ; add	4	2	0.0000	1
+as built	addi ; add ; lbu ; ori	5	4	0.0000	2
+as built	sb ; lui ; addi	4	2	0.0000	1
+as built	sb ; addi ; add ; sb	6	4	0.0000	1
+as built	add ; andi ; sb ; addi	5	3	0.0000	1
+as built	sra ; add ; lbu ; ori	5	4	0.0000	1
+as built	auipc ; addi ; sw	4	2	0.0000	2
+as built	lbu ; slli ; auipc ; addi	5	4	0.0000	1
+as built	lw ; sll ; or	4	3	0.0000	1
+as built	sw ; sw ; auipc ; addi	6	4	0.0000	1
+as built	lbu ; addi ; add	4	3	0.0000	1
+as built	sb ; lw ; lw ; addi	7	6	0.0000	2
+as built	lbu ; sll ; addi ; or	5	4	0.0000	1
+as built	addi ; c.addi4spn ; add ; lw	5	4	0.0000	1
+as built	slli ; lui ; add	3	2	0.0000	1
+as built	sw ; sw ; andi ; sra	6	4	0.0000	1
+as built	lbu ; add ; lbu ; addi	6	4	0.0000	1
+as built	lw ; sw ; addi ; addi	6	4	0.0000	1
+as built	lw ; c.addi16sp ; add ; addi	5	4	0.0000	2
+as built	sb ; sb ; add ; c.addi16sp	6	4	0.0000	1
+as built	lbu ; andi ; addi ; or	5	4	0.0000	1
+as built	addi ; addi ; sb ; sb	6	4	0.0000	1
+as built	addi ; addi ; sw ; sb	6	4	0.0000	1
+as built	lw ; sw ; add ; add	6	4	0.0000	1
+as built	or ; sb ; addi ; addi	5	3	0.0000	1
+as built	add ; lbu ; addi ; andi	5	3	0.0000	1
+as built	sb ; sb ; addi ; srai	6	4	0.0000	1
+as built	sb ; sw ; addi ; add	6	4	0.0000	1
+as built	slli ; sw ; add	4	2	0.0000	1
+as built	addi ; sh	3	2	0.0000	2
+as built	lhu ; addi ; addi ; sltu	5	4	0.0000	2
+as built	addi ; lui ; sw ; sw	6	4	0.0000	2
+as built	ori ; or ; sb	4	3	0.0000	1
+as built	addi ; lw ; add	4	3	0.0000	1
+as built	srai ; c.addi16sp ; sw	4	3	0.0000	1
+as built	slli ; auipc ; addi ; add	4	3	0.0000	1
+as built	lbu ; addi ; andi	4	3	0.0000	1
+as built	addi ; lw ; add ; lw	6	5	0.0000	1
+as built	sh ; lui	3	2	0.0000	1
+as built	srli ; sh	3	2	0.0000	1
+as built	lhu ; addi ; sltu	4	3	0.0000	1
+as built	srli ; sb	3	2	0.0000	1
+as built	addi ; lbu ; lw	5	4	0.0000	1
+as built	lbu ; lw ; lw ; add	7	6	0.0000	1
+as built	lw ; lbu ; lbu ; add	7	6	0.0000	1
+as built	lbu ; addi ; add ; lbu	6	5	0.0000	1
+as built	auipc ; addi ; lbu	4	3	0.0000	1
+as built	addi ; lbu ; addi	4	3	0.0000	1
+as built	lbu ; lbu ; addi ; addi	6	5	0.0000	1
+as built	sb ; lbu ; lbu ; add	7	6	0.0000	1
+as built	lui ; sw	3	2	0.0000	2
+as built	addi ; lw ; lw ; sltiu	6	5	0.0000	1
+as built	xor ; xor ; lw	4	3	0.0000	1
+as built	slli ; lw ; srli ; lw	6	5	0.0000	1
+as built	addi ; addi ; lw ; lw	6	5	0.0000	1
+as built	xor ; or ; lw ; lw	6	5	0.0000	1
+as built	addi ; sltu ; or ; lw	5	4	0.0000	1
++ both	lw ; addi ; addi	4	2	1.2660	69
++ both	slli ; add	2	1	0.5587	70
++ both	lw ; lui ; addi	4	2	0.5259	6
++ both	lw ; srli ; addi	4	2	0.3373	3
++ both	lw ; add	3	2	0.3145	65
++ both	lw ; add ; addi	4	2	0.3107	14
++ both	slli ; add ; lw	4	2	0.3020	32
++ both	sw ; srli	3	2	0.2665	7
++ both	add ; lbu	3	2	0.2625	67
++ both	add ; add ; lbu	4	2	0.2518	6
++ both	lh ; addi ; addi	4	2	0.2445	6
++ both	add ; lbu ; add	4	2	0.2194	6
++ both	add ; sb ; addi	4	2	0.1994	3
++ both	lbu ; addi	3	2	0.1945	58
++ both	lb ; addi ; addi	4	2	0.1925	1
++ both	lw ; addi	3	2	0.1911	93
++ both	lbu ; addi ; addi	4	2	0.1793	50
++ both	add ; add ; lh	4	2	0.1787	3
++ both	add ; lw	3	2	0.1565	66
++ both	sw ; addi	3	2	0.1540	86
++ both	sb ; addi ; addi	4	2	0.1330	19
++ both	lh ; addi	3	2	0.1233	7
++ both	add ; lbu ; addi	4	2	0.1206	10
++ both	add ; lw ; add ; add	5	3	0.1148	5
++ both	slli ; slli ; srli ; add	4	3	0.1148	4
++ both	sw ; addi ; addi	4	2	0.1148	39
++ both	addi ; sw	3	2	0.1093	53
++ both	addi ; add ; sh ; add	5	3	0.1074	2
++ both	sw ; add ; addi	4	2	0.0941	18
++ both	addi ; lw ; slli ; add	5	2	0.0833	4
++ both	lw ; slli ; addi ; add	5	2	0.0833	4
++ both	addi ; sb ; addi	4	2	0.0830	2
++ both	addi ; add ; sw	4	2	0.0755	5
++ both	sb ; addi	3	2	0.0696	27
++ both	add ; sw	3	2	0.0695	49
++ both	add ; addi ; addi ; sb	5	3	0.0679	1
++ both	slli ; add ; add ; lw	5	2	0.0678	9
++ both	lw ; slli ; slli	4	2	0.0677	8
++ both	lw ; add ; add	4	2	0.0664	30
++ both	add ; lh	3	2	0.0607	4
++ both	addi ; slli ; add ; sh	5	3	0.0601	1
++ both	lw ; xor ; addi	4	2	0.0555	4
++ both	add ; lw ; addi	4	2	0.0553	9
++ both	sw ; add	3	2	0.0538	47
++ both	lw ; srli	3	2	0.0537	19
++ both	andi ; add ; add ; lhu	5	3	0.0528	1
++ both	sw ; sw ; add ; add	6	4	0.0507	26
++ both	slli ; add ; lw ; add	5	2	0.0504	4
++ both	add ; lbu ; addi ; andi	5	2	0.0499	2
++ both	add ; add ; lw ; lw	6	4	0.0493	5
++ both	add ; lw ; sub ; addi	5	3	0.0481	1
++ both	lb ; addi ; andi	4	2	0.0477	1
++ both	lw ; add ; slli	4	2	0.0447	8
++ both	lbu ; add	3	2	0.0438	21
++ both	slli ; srli ; add	3	2	0.0435	5
++ both	lh ; or	3	2	0.0433	12
++ both	lbu ; andi ; sra	4	2	0.0418	34
++ both	add ; slli ; lw ; add	5	2	0.0416	2
++ both	sh ; addi	3	2	0.0416	10
++ both	slli ; or ; lbu	4	2	0.0384	21
++ both	auipc ; addi ; sw	4	2	0.0382	7
++ both	lw ; slli ; xor	4	2	0.0380	5
++ both	lw ; c.addi16sp	3	2	0.0379	76
++ both	lw ; slli ; srli	4	2	0.0364	9
++ both	lw ; addi ; add	4	2	0.0358	14
++ both	addi ; add ; lbu	4	2	0.0357	12
++ both	add ; lw ; add ; add	5	2	0.0351	1
++ both	add ; lhu ; add	4	2	0.0340	4
++ both	addi ; add ; add ; lbu	5	3	0.0335	9
++ both	xori ; andi ; lw	4	2	0.0328	1
++ both	add ; lw ; c.addi16sp	4	2	0.0322	9
++ both	addi ; lw	3	2	0.0319	18
++ both	slli ; lw ; add	4	2	0.0313	2
++ both	lbu ; srli	3	2	0.0305	12
++ both	srai ; lbu ; add	4	2	0.0303	1
++ both	add ; lbu ; xori	4	2	0.0292	1
++ both	andi ; sra ; andi ; lw	5	3	0.0292	1
++ both	lbu ; lw ; sra ; andi	6	4	0.0292	1
++ both	add ; slli ; lw	4	2	0.0290	3
++ both	andi ; add ; sb	4	3	0.0289	5
++ both	or ; or ; or ; lh	5	3	0.0289	4
++ both	lhu ; addi	3	2	0.0287	3
++ both	slli ; xor ; add	3	2	0.0278	4
++ both	slli ; xor ; add ; lw	5	3	0.0278	2
++ both	addi ; xor ; add ; lw	5	3	0.0278	2
++ both	slli ; addi ; lw	4	2	0.0278	2
++ both	xor ; add ; lw	4	2	0.0278	2
++ both	xor ; lw ; addi	4	2	0.0278	2
++ both	add ; lw ; xor	4	2	0.0278	2
++ both	lw ; slli ; add	4	2	0.0277	13
++ both	lbu ; andi ; andi	4	2	0.0269	1
++ both	lbu ; andi	3	2	0.0260	4
++ both	add ; add ; lw	4	2	0.0252	6
++ both	xor ; lw	3	2	0.0252	6
++ both	lbu ; slli ; slli	4	2	0.0249	7
++ both	lw ; xor	3	2	0.0246	4
++ both	lbu ; add ; add	4	2	0.0241	5
++ both	lw ; addi ; slt	4	2	0.0236	3
++ both	addi ; slli ; add ; lw	5	2	0.0235	2
++ both	sw ; sw ; sub ; add	6	4	0.0234	5
++ both	lhu ; addi ; addi	4	2	0.0230	6
++ both	addi ; slli ; lw	4	2	0.0228	2
++ both	xor ; add ; lw ; xor	5	3	0.0225	7
++ both	sb ; addi ; srli	4	2	0.0215	1
++ both	add ; add ; add ; lw	5	3	0.0215	9
++ both	addi ; sw ; add	4	2	0.0213	6
++ both	srai ; add ; lh	4	2	0.0206	2
++ both	lw ; srli ; slli	4	2	0.0206	8
++ both	srli ; xor ; lw	4	2	0.0200	6
++ both	sw ; sub	3	2	0.0199	21
++ both	lbu ; xori ; andi	4	2	0.0198	9
++ both	lw ; srli ; xori	4	2	0.0192	1
++ both	add ; lbu ; andi	4	2	0.0192	1
++ both	lw ; srli ; srli	4	2	0.0189	3
++ both	lw ; srli ; andi	4	2	0.0185	4
++ both	sw ; addi ; c.addi4spn	4	2	0.0185	2
++ both	lb ; add	3	2	0.0184	1
++ both	lw ; add ; srli ; add	5	3	0.0179	8
++ both	sw ; add ; add ; addi	5	3	0.0177	24
++ both	c.addi16sp ; srli ; slt ; sw	5	3	0.0177	1
++ both	addi ; andi ; addi ; sb	5	3	0.0174	1
++ both	lbu ; addi ; ori	4	2	0.0174	1
++ both	lw ; lw ; add ; add	6	4	0.0173	3
++ both	lbu ; addi ; slli	4	2	0.0172	1
++ both	lbu ; srli ; addi	4	2	0.0170	2
++ both	add ; add ; sb ; add	5	3	0.0170	1
++ both	sb ; sb ; addi ; addi	6	4	0.0170	1
++ both	lbu ; addi ; srli	4	2	0.0170	1
++ both	lw ; add ; add ; add	5	3	0.0170	5
++ both	addi ; add ; lw	4	2	0.0161	2
++ both	lhu ; addi ; slli ; add	5	2	0.0157	1
++ both	lw ; lw ; xor ; xor	6	4	0.0157	2
++ both	srli ; addi ; lw	4	2	0.0156	1
++ both	lw ; lw ; xor ; add	6	4	0.0156	1
++ both	add ; xor ; lw ; lw	6	4	0.0156	1
++ both	slli ; lw ; xor	4	2	0.0156	1
++ both	addi ; sb	3	2	0.0154	11
++ both	lbu ; addi ; andi	4	2	0.0152	4
++ both	srli ; sw	3	2	0.0150	4
++ both	andi ; srli ; lw	4	2	0.0150	2
++ both	lw ; andi	3	2	0.0150	3
++ both	srli ; srli ; lw	4	2	0.0149	1
++ both	addi ; xor ; sw ; addi	5	3	0.0139	2
++ both	add ; add ; lw ; addi	5	2	0.0138	1
++ both	sb ; srli	3	2	0.0135	26
++ both	add ; lw ; slli ; add	5	2	0.0133	1
++ both	sw ; andi ; addi	4	2	0.0132	3
++ both	add ; lbu ; addi ; sub	5	2	0.0129	1
++ both	add ; lw ; addi ; add	5	2	0.0124	2
++ both	auipc ; lw ; add ; andi	5	3	0.0119	7
++ both	sw ; addi ; add ; addi	5	3	0.0116	2
++ both	sw ; add ; addi ; addi	5	3	0.0111	2
++ both	srli ; add ; xor ; lw	5	3	0.0109	4
++ both	lw ; auipc	3	2	0.0107	14
++ both	lw ; add ; add ; sltu	5	3	0.0104	2
++ both	srli ; add ; lw	4	2	0.0102	4
++ both	lw ; slli	3	2	0.0102	12
++ both	add ; lbu ; addi ; addi	5	2	0.0101	1
++ both	or ; lbu	3	2	0.0101	4
++ both	lw ; add ; sub	4	2	0.0099	2
++ both	lw ; add ; add ; xor	5	3	0.0098	3
++ both	addi ; lw ; add ; andi	5	3	0.0095	5
++ both	sw ; addi ; add	4	2	0.0094	5
++ both	slli ; addi ; add ; lw	5	3	0.0092	1
++ both	sw ; and	3	2	0.0091	2
++ both	addi ; addi ; sb	4	2	0.0090	3
++ both	addi ; addi ; sb	4	3	0.0088	1
++ both	lw ; slli ; addi	4	2	0.0086	3
++ both	add ; lhu	3	2	0.0079	7
++ both	add ; sltu ; sw ; add	5	3	0.0079	2
++ both	srli ; lw	3	2	0.0078	2
++ both	lh ; addi ; add	4	2	0.0078	2
++ both	add ; sw ; addi ; addi	5	3	0.0078	1
++ both	addi ; addi ; lw	4	2	0.0077	2
++ both	sra ; add ; add ; lbu	5	3	0.0073	8
++ both	sb ; add ; addi	4	2	0.0073	5
++ both	add ; sw ; addi	4	2	0.0070	5
++ both	andi ; add ; add ; lbu	5	3	0.0070	5
++ both	sw ; sw ; add ; addi	6	4	0.0070	3
++ both	sw ; sw ; addi ; addi	6	4	0.0070	1
++ both	add ; lw ; slli	4	2	0.0070	3
++ both	xor ; lw ; xor ; and	5	3	0.0068	3
++ both	addi ; sh	3	2	0.0067	3
++ both	slli ; add ; lh	4	2	0.0067	1
++ both	add ; sw ; slli ; srli	5	3	0.0066	2
++ both	xor ; add ; lw ; add	5	3	0.0066	2
++ both	xor ; lw ; slli	4	2	0.0066	2
++ both	slli ; or ; lw	4	2	0.0066	8
++ both	sh ; addi ; addi	4	2	0.0065	2
++ both	lw ; xor ; srli ; xor	5	3	0.0064	2
++ both	add ; add ; lw ; xor	5	3	0.0064	2
++ both	add ; lw ; xor ; and	5	3	0.0064	2
++ both	lw ; slt	3	2	0.0058	1
++ both	lw ; slli ; add ; srai	5	2	0.0058	1
++ both	lbu ; add ; addi	4	2	0.0055	7
++ both	srli ; srli ; sb ; sb	6	4	0.0054	5
++ both	add ; add ; sw ; sw	6	4	0.0052	6
++ both	slli ; add ; lhu ; add	5	2	0.0051	2
++ both	addi ; srai ; add ; sh	5	4	0.0051	1
++ both	sb ; sb ; add ; add	6	4	0.0050	2
++ both	sw ; auipc	3	2	0.0050	13
++ both	slli ; add ; slli ; lw	5	2	0.0049	1
++ both	sub ; sw	3	2	0.0046	1
++ both	andi ; lbu ; add	4	2	0.0045	4
++ both	xor ; add ; add ; lw	5	3	0.0045	2
++ both	and ; add ; xor ; lw	5	3	0.0045	2
++ both	add ; sb	3	2	0.0045	6
++ both	sw ; slli	3	2	0.0045	3
++ both	lhu ; slli	3	2	0.0045	1
++ both	addi ; add ; add ; sw	5	3	0.0045	1
++ both	sub ; sw ; add ; addi	5	3	0.0045	1
++ both	lw ; srli ; add	4	2	0.0045	3
++ both	srai ; sw	3	2	0.0044	3
++ both	addi ; addi ; sw	4	2	0.0043	41
++ both	sb ; addi ; or	4	2	0.0043	1
++ both	add ; add ; addi ; sw	5	3	0.0043	1
++ both	add ; addi ; sw	4	2	0.0043	7
++ both	sb ; addi ; addi ; addi	5	3	0.0043	1
++ both	add ; or ; lbu	4	2	0.0043	4
++ both	sh ; add	3	2	0.0040	2
++ both	lw ; add ; srli	4	2	0.0040	3
++ both	slli ; sb	3	2	0.0040	2
++ both	slli ; srai ; srai ; sw	5	3	0.0040	2
++ both	addi ; slli ; srai ; sw	5	3	0.0040	2
++ both	srli ; lw ; add	4	2	0.0039	1
++ both	slli ; andi ; lw	4	2	0.0039	1
++ both	lui ; add ; sw	4	2	0.0039	1
++ both	add ; addi ; lw	4	2	0.0039	1
++ both	lbu ; slli ; or	4	2	0.0039	4
++ both	lbu ; addi ; add	4	2	0.0038	6
++ both	add ; sw ; srai ; sub	5	3	0.0038	1
++ both	slli ; add ; srai ; sb	5	3	0.0038	1
++ both	lw ; addi ; slli	4	2	0.0038	1
++ both	sb ; sw ; addi ; addi	6	4	0.0037	1
++ both	sw ; sb ; addi ; addi	6	4	0.0037	1
++ both	sw ; sw ; slt ; add	6	4	0.0036	1
++ both	addi ; add ; lbu	4	3	0.0036	1
++ both	lbu ; srli ; srli	4	2	0.0036	3
++ both	slli ; lbu	3	2	0.0035	2
++ both	lw ; add ; c.addi16sp	4	2	0.0035	3
++ both	lw ; xor ; srli ; andi	5	3	0.0035	1
++ both	add ; add ; xor ; lw	5	3	0.0035	1
++ both	add ; add ; sw	4	3	0.0035	2
++ both	lw ; addi ; c.addi16sp	4	2	0.0034	5
++ both	addi ; add ; lbu ; addi	5	3	0.0034	1
++ both	xor ; add ; lw ; lw	6	4	0.0034	1
++ both	add ; lw ; xor ; srli	5	3	0.0034	1
++ both	lw ; and ; xor ; add	5	3	0.0034	1
++ both	srli ; lw ; xor	4	2	0.0034	1
++ both	lw ; xor ; slli	4	2	0.0034	1
++ both	lw ; add ; add ; srli	5	3	0.0034	1
++ both	lw ; add ; add ; slli	5	3	0.0034	1
++ both	srli ; xor ; add ; lw	5	3	0.0034	1
++ both	lw ; xor ; add ; add	5	3	0.0034	1
++ both	add ; srai ; sw ; addi	5	3	0.0034	1
++ both	lh ; add ; add	4	2	0.0034	1
++ both	sw ; addi ; addi ; addi	5	3	0.0034	1
++ both	andi ; add ; lbu	4	2	0.0033	5
++ both	lw ; srli ; c.addi16sp	4	2	0.0033	2
++ both	addi ; lhu ; add	4	2	0.0033	1
++ both	addi ; sub ; lw	4	2	0.0033	1
++ both	add ; lw ; addi ; addi	5	2	0.0033	2
++ both	sw ; addi ; auipc	4	2	0.0033	6
++ both	xor ; srli ; slli ; sw	5	3	0.0032	1
++ both	add ; lw ; xor ; slli	5	3	0.0032	1
++ both	xor ; lw ; add ; xor	5	3	0.0032	1
++ both	xor ; lw ; srli	4	2	0.0032	1
++ both	add ; slli ; sw ; add	5	3	0.0032	1
++ both	lw ; lw ; xor ; and	6	4	0.0032	1
++ both	add ; lui ; sw	4	2	0.0031	1
++ both	c.addi4spn ; addi ; sw	4	2	0.0031	1
++ both	lw ; sw ; add ; addi	6	4	0.0031	1
++ both	addi ; addi ; add ; sw	5	3	0.0031	1
++ both	add ; sw ; c.addi4spn	4	2	0.0031	1
++ both	or ; or ; lw ; lw	6	4	0.0026	4
++ both	addi ; lbu	3	2	0.0025	3
++ both	or ; lw ; addi	4	2	0.0025	4
++ both	add ; add ; lbu ; lbu	6	4	0.0024	2
++ both	c.addi4spn ; sw	3	2	0.0022	4
++ both	sh ; lhu ; add ; add	6	4	0.0022	2
++ both	slli ; lbu ; slli	4	2	0.0021	2
++ both	or ; or ; lw ; lbu	6	4	0.0021	2
++ both	slli ; xor ; lbu	4	2	0.0021	2
++ both	slli ; lbu ; or	4	2	0.0021	2
++ both	xor ; lbu	3	2	0.0021	4
++ both	add ; lbu ; slli	4	2	0.0021	2
++ both	lbu ; add ; slli	4	2	0.0021	2
++ both	or ; lbu ; slli	4	2	0.0021	2
++ both	add ; xor ; add ; lbu	5	3	0.0021	2
++ both	sb ; sb ; slli ; or	6	4	0.0021	2
++ both	lw ; sb ; xor ; srli	6	4	0.0021	2
++ both	sub ; add ; sw	4	3	0.0021	1
++ both	lw ; slli ; or	4	2	0.0021	2
++ both	lw ; add ; andi ; sub	5	3	0.0020	1
++ both	sub ; srai ; sw ; sw	6	4	0.0020	1
++ both	lw ; addi ; srai	4	2	0.0020	1
++ both	slli ; add ; srai ; sw	5	3	0.0020	1
++ both	sw ; sub ; addi ; srli	5	3	0.0020	1
++ both	add ; add ; lw	4	3	0.0020	1
++ both	slli ; lw	3	2	0.0020	3
++ both	lw ; srai	3	2	0.0019	2
++ both	sw ; c.addi4spn	3	2	0.0019	2
++ both	c.addi16sp ; lh	3	2	0.0019	1
++ both	lw ; sub ; sra ; slli	5	3	0.0019	1
++ both	slli ; add ; lhu	4	2	0.0019	1
++ both	add ; lbu ; andi ; addi	5	2	0.0018	1
++ both	add ; lui ; add ; lw	5	4	0.0018	1
++ both	addi ; sll ; sub ; sh	5	3	0.0018	1
++ both	sw ; slli ; add	4	2	0.0017	1
++ both	addi ; slli ; sw ; sw	6	4	0.0017	1
++ both	sw ; add ; addi ; add	5	3	0.0017	1
++ both	add ; add ; lw ; add	5	3	0.0017	1
++ both	lbu ; slli ; add	4	2	0.0017	1
++ both	sb ; addi ; add	4	2	0.0017	5
++ both	srai ; lh	3	2	0.0017	1
++ both	lh ; add	3	2	0.0017	3
++ both	lw ; lw ; sub ; or	6	4	0.0017	1
++ both	sll ; sh ; srli ; c.addi16sp	5	3	0.0017	1
++ both	sra ; lw	3	2	0.0017	1
++ both	slli ; slli ; add ; add	4	2	0.0017	5
++ both	lw ; xori	3	2	0.0016	1
++ both	add ; srai ; lw	4	2	0.0016	1
++ both	sw ; auipc ; addi	4	2	0.0016	2
++ both	c.addi4spn ; addi ; sw	4	3	0.0015	1
++ both	add ; sh ; addi ; andi	5	3	0.0015	1
++ both	andi ; slli ; add ; sh	5	3	0.0014	1
++ both	lw ; lui	3	2	0.0014	2
++ both	sw ; sw ; addi ; add	6	4	0.0013	3
++ both	lw ; addi ; andi	4	2	0.0013	4
++ both	addi ; lw ; sub	4	2	0.0012	2
++ both	lbu ; srli ; andi	4	2	0.0012	2
++ both	lbu ; slli ; srli	4	2	0.0012	1
++ both	lbu ; andi ; or	4	2	0.0012	1
++ both	lbu ; add ; andi	4	2	0.0012	1
++ both	add ; lbu ; srli	4	2	0.0012	1
++ both	add ; slli ; lbu	4	2	0.0012	1
++ both	or ; lbu ; srli	4	2	0.0012	1
++ both	lbu ; srli ; add	4	2	0.0012	1
++ both	andi ; lw ; add	4	2	0.0012	1
++ both	lbu ; srli ; or	4	2	0.0012	1
++ both	lw ; or ; slli	4	2	0.0012	1
++ both	c.addi4spn ; c.addi4spn ; sw	4	2	0.0012	1
++ both	lw ; lw ; add ; sltu	6	4	0.0012	1
++ both	lw ; sub ; c.addi16sp	4	2	0.0012	1
++ both	lw ; xori ; addi	4	2	0.0012	1
++ both	lb ; addi ; slli	4	2	0.0011	1
++ both	sw ; add ; add ; c.addi4spn	5	3	0.0011	1
++ both	add ; add ; lw ; sw	6	4	0.0011	1
++ both	sh ; sra ; add ; sh	6	4	0.0011	1
++ both	slli ; srli ; add ; sh	5	3	0.0011	1
++ both	sw ; add ; add ; slli	5	3	0.0011	1
++ both	sh ; lh ; add ; add	6	4	0.0011	1
++ both	lh ; slli ; srli	4	2	0.0011	1
++ both	add ; sra ; add ; sh	5	4	0.0011	2
++ both	lh ; add ; slli ; srai	5	3	0.0011	1
++ both	slli ; srai ; sw ; sw	6	4	0.0011	1
++ both	sw ; c.addi16sp ; addi	4	2	0.0011	2
++ both	lw ; addi ; c.addi4spn	4	2	0.0011	2
++ both	addi ; add ; sw ; lw	6	4	0.0011	1
++ both	addi ; or ; lbu	4	2	0.0011	1
++ both	sll ; sb	3	2	0.0011	2
++ both	lw ; or ; addi	4	2	0.0011	1
++ both	sb ; sh ; add ; c.addi16sp	6	4	0.0011	1
++ both	lbu ; or ; slli	4	2	0.0011	1
++ both	add ; lhu ; addi	4	2	0.0010	1
++ both	add ; add ; lhu ; sh	6	4	0.0010	1
++ both	auipc ; addi ; lw	4	2	0.0010	1
++ both	lw ; andi ; add	4	2	0.0010	1
++ both	lbu ; sub ; addi	4	2	0.0010	1
++ both	slli ; addi ; slli ; add	4	3	0.0010	1
++ both	sll ; sub ; sb	4	3	0.0009	1
++ both	andi ; sh	3	2	0.0009	1
++ both	add ; sh	3	2	0.0009	2
++ both	lbu ; slli ; addi	4	2	0.0009	1
++ both	sw ; add ; add	4	2	0.0009	2
++ both	c.addi4spn ; add ; lw	4	2	0.0009	2
++ both	lhu ; or ; sub	4	3	0.0009	1
++ both	srli ; andi ; lbu	4	2	0.0009	1
++ both	add ; addi ; sw ; addi	5	3	0.0009	1
++ both	lbu ; andi ; srli	4	2	0.0009	2
++ both	sh ; sra	3	2	0.0009	2
++ both	addi ; lhu	3	2	0.0008	1
++ both	sll ; sw	3	2	0.0008	1
++ both	slli ; addi ; add ; lhu	5	3	0.0008	1
++ both	slli ; addi ; addi ; add	4	3	0.0008	1
++ both	add ; addi ; lbu	4	2	0.0007	2
++ both	slli ; slli ; sw ; sw	6	4	0.0007	1
++ both	lb ; addi	3	2	0.0007	1
++ both	sub ; sw ; add ; add	5	3	0.0007	1
++ both	or ; lw	3	2	0.0007	3
++ both	sub ; lw	3	2	0.0007	2
++ both	lbu ; sub	3	2	0.0007	4
++ both	sh ; addi ; srai ; add	5	3	0.0007	1
++ both	lbu ; slli	3	2	0.0007	4
++ both	sll ; add ; sw ; sw	6	4	0.0006	1
++ both	lw ; lw ; or ; sub	6	4	0.0006	1
++ both	add ; add ; sw ; addi	5	3	0.0006	1
++ both	sub ; sub ; sw ; sw	6	4	0.0006	3
++ both	slt ; slt ; sw ; sw	6	4	0.0006	2
++ both	add ; sub ; lw	4	2	0.0006	1
++ both	sh ; srli	3	2	0.0006	2
++ both	sh ; auipc ; addi	4	2	0.0006	1
++ both	add ; add ; sw	4	2	0.0006	1
++ both	srai ; sra ; add ; sh	5	4	0.0006	1
++ both	lhu ; add	3	2	0.0005	1
++ both	addi ; add ; sw	4	3	0.0005	2
++ both	sw ; c.addi16sp	3	2	0.0005	1
++ both	sb ; slli ; or ; srli	5	3	0.0005	1
++ both	srli ; sb ; slli ; srli	5	3	0.0005	1
++ both	sh ; add ; auipc	4	2	0.0005	1
++ both	addi ; slli ; or ; sw	5	4	0.0005	1
++ both	sub ; add ; slli ; sh	5	3	0.0005	1
++ both	sw ; c.addi4spn ; add	4	2	0.0005	1
++ both	addi ; lbu ; addi	4	2	0.0005	1
++ both	add ; lw ; add	4	2	0.0005	1
++ both	lw ; sub	3	2	0.0005	1
++ both	addi ; andi ; sw	4	3	0.0005	1
++ both	lbu ; sltu	3	2	0.0005	1
++ both	addi ; add ; add ; lw	5	3	0.0005	1
++ both	sw ; add ; sub ; addi	5	3	0.0004	1
++ both	addi ; sw ; addi	4	2	0.0004	4
++ both	add ; add ; sw ; lw	6	4	0.0004	1
++ both	addi ; sub ; sw	4	3	0.0004	2
++ both	sw ; c.addi4spn ; c.addi4spn	4	2	0.0004	1
++ both	lw ; c.addi4spn ; c.addi4spn	4	2	0.0004	1
++ both	add ; and ; lw ; addi	5	3	0.0004	1
++ both	sltu ; xor ; lw	4	2	0.0004	1
++ both	slli ; addi ; add	3	2	0.0004	1
++ both	sb ; add ; slli ; addi	5	3	0.0004	1
++ both	sh ; sb ; c.addi4spn ; slli	6	4	0.0004	1
++ both	sw ; add ; auipc	4	2	0.0004	6
++ both	lui ; sw ; and	4	2	0.0003	2
++ both	add ; add ; slli ; sw	5	4	0.0003	1
++ both	add ; sw ; add	4	2	0.0003	2
++ both	sub ; add ; lw	4	2	0.0003	1
++ both	sb ; andi ; add	4	2	0.0003	1
++ both	sh ; sb ; addi ; slli	6	4	0.0003	1
++ both	add ; c.addi16sp ; lw	4	3	0.0003	1
++ both	srli ; sb	3	2	0.0003	2
++ both	sb ; slli	3	2	0.0003	1
++ both	sw ; lui ; addi	4	2	0.0003	4
++ both	addi ; sw ; c.addi4spn	4	2	0.0002	1
++ both	addi ; add ; addi ; lw	5	4	0.0002	1
++ both	addi ; lbu ; add	4	2	0.0002	4
++ both	slli ; slli ; add	3	2	0.0002	2
++ both	lw ; c.addi4spn	3	2	0.0002	1
++ both	addi ; addi ; sw ; sw	6	4	0.0002	5
++ both	srli ; slli ; sw ; andi	5	3	0.0002	2
++ both	sw ; sw ; srli ; slli	6	4	0.0002	2
++ both	slli ; sw ; srli ; andi	5	3	0.0002	2
++ both	slli ; srli ; sw ; srli	5	3	0.0002	2
++ both	srli ; or ; sw ; sw	6	4	0.0002	2
++ both	andi ; slli ; lw	4	2	0.0002	2
++ both	sb ; andi ; addi	4	2	0.0002	1
++ both	lbu ; srai	3	2	0.0002	5
++ both	lw ; xori ; slli	4	2	0.0002	1
++ both	lw ; add ; add ; addi	5	3	0.0001	1
++ both	sltiu ; add ; lw	4	2	0.0001	1
++ both	lw ; lui ; add	4	2	0.0001	1
++ both	lhu ; c.addi16sp	3	2	0.0001	1
++ both	addi ; addi ; sh	4	3	0.0001	1
++ both	lw ; sub ; sltiu ; add	5	3	0.0001	1
++ both	add ; addi ; sb ; andi	5	3	0.0001	1
++ both	sb ; add	3	2	0.0001	7
++ both	lw ; add ; add ; lbu	6	4	0.0001	1
++ both	slli ; slli ; add ; sw	5	2	0.0001	1
++ both	add ; lbu ; sra	4	2	0.0001	2
++ both	add ; add ; sw ; auipc	5	3	0.0001	2
++ both	sw ; add ; add ; auipc	5	3	0.0001	1
++ both	addi ; addi ; sb ; srli	5	3	0.0001	1
++ both	srli ; srli ; sw	4	2	0.0001	1
++ both	addi ; c.addi4spn ; sw	4	2	0.0001	2
++ both	sw ; andi ; lui	4	2	0.0001	1
++ both	sb ; slli ; addi	4	2	0.0001	1
++ both	c.addi4spn ; add ; sw	4	2	0.0001	1
++ both	sw ; or	3	2	0.0001	2
++ both	xori ; lw	3	2	0.0001	1
++ both	slli ; add ; lw ; c.addi16sp	5	2	0.0001	1
++ both	slli ; sw	3	2	0.0001	2
++ both	add ; slli ; add ; sw	5	3	0.0001	1
++ both	sub ; add ; sw ; sw	6	4	0.0001	1
++ both	lw ; andi ; addi	4	2	0.0001	1
++ both	sh ; sw ; addi ; addi	6	4	0.0001	1
++ both	addi ; srli ; sb	4	3	0.0001	1
++ both	slli ; xori ; add	3	2	0.0001	1
++ both	addi ; sll ; andi ; sw	5	3	0.0001	1
++ both	lbu ; addi ; or	4	2	0.0001	1
++ both	slli ; lw ; srli	4	2	0.0001	1
++ both	lbu ; andi ; addi	4	2	0.0001	3
++ both	lbu ; sub ; add	4	2	0.0001	1
++ both	lw ; addi ; slli ; add	5	2	0.0001	1
++ both	andi ; add ; sb ; add	5	3	0.0001	1
++ both	lbu ; addi ; sub	4	2	0.0001	2
++ both	lw ; sra ; addi	4	2	0.0001	1
++ both	slli ; add ; lw ; andi	5	2	0.0001	1
++ both	addi ; add ; sll ; sh	5	3	0.0001	1
++ both	lhu ; lw ; sub ; or	6	4	0.0001	1
++ both	slli ; add ; lbu	4	2	0.0000	2
++ both	lw ; addi ; srli	4	2	0.0000	1
++ both	lw ; or ; srai ; or	5	3	0.0000	1
++ both	lw ; srai ; srai	4	2	0.0000	1
++ both	lw ; auipc ; addi	4	2	0.0000	1
++ both	addi ; sw ; slli ; srli	5	3	0.0000	3
++ both	andi ; sb	3	2	0.0000	2
++ both	lw ; addi ; sub	4	2	0.0000	1
++ both	lw ; add ; add ; sb	6	4	0.0000	1
++ both	sw ; addi ; sub	4	2	0.0000	1
++ both	sw ; andi	3	2	0.0000	2
++ both	sra ; add ; lbu	4	2	0.0000	1
++ both	addi ; addi ; add ; sb	5	3	0.0000	1
++ both	sw ; sb ; addi ; add	6	4	0.0000	1
++ both	lw ; sll	3	2	0.0000	1
++ both	lw ; or	3	2	0.0000	1
++ both	srai ; or ; sb	4	3	0.0000	2
++ both	andi ; lw ; addi	4	2	0.0000	1
++ both	addi ; or ; sb	4	3	0.0000	1
++ both	sb ; andi	3	2	0.0000	3
++ both	add ; addi ; add ; lbu	5	3	0.0000	1
++ both	sub ; sra ; add ; lbu	5	3	0.0000	1
++ both	andi ; or ; sb	4	3	0.0000	1
++ both	lbu ; slli ; auipc	4	2	0.0000	1
++ both	lw ; sll ; or ; addi	5	3	0.0000	1
++ both	lbu ; addi ; srai	4	2	0.0000	1
++ both	andi ; sra ; add ; lw	5	3	0.0000	1
++ both	addi ; add ; sb	4	3	0.0000	1
++ both	addi ; or ; sb ; addi	5	3	0.0000	1
++ both	addi ; lw ; addi	4	2	0.0000	1
++ both	srai ; add ; lw	4	2	0.0000	1
++ both	or ; sb ; add ; add	5	3	0.0000	1
++ both	lui ; addi ; sw	4	2	0.0000	1
++ both	add ; add ; add ; sw	5	3	0.0000	1
++ both	lw ; addi ; lui	4	2	0.0000	1
++ both	sb ; lui ; addi	4	2	0.0000	1
++ both	add ; andi ; sb ; addi	5	3	0.0000	1
++ both	addi ; sw ; sub	4	2	0.0000	1
++ both	auipc ; addi ; add ; sw	5	3	0.0000	1
++ both	lw ; sra	3	2	0.0000	1
++ both	lbu ; c.addi16sp ; addi	4	2	0.0000	2
++ both	lw ; c.addi16sp ; add	4	2	0.0000	2
++ both	sb ; srli ; add ; addi	5	3	0.0000	1
++ both	lw ; addi ; addi	4	3	0.0000	1
++ both	lbu ; sll	3	2	0.0000	1
++ both	sh ; addi ; slli	4	2	0.0000	2
++ both	andi ; sw	3	2	0.0000	1
++ both	slli ; lui ; add	3	2	0.0000	1
++ both	slli ; srli ; lbu	4	2	0.0000	1
++ both	addi ; andi ; sw ; add	5	3	0.0000	1
++ both	add ; sw ; addi ; andi	5	3	0.0000	1
++ both	srai ; addi ; addi ; sw	5	3	0.0000	1
++ both	sw ; sw ; andi ; sra	6	4	0.0000	1
++ both	addi ; addi ; add ; lbu	5	3	0.0000	1
++ both	andi ; addi ; sw	4	2	0.0000	1
++ both	addi ; addi ; srai ; sw	5	3	0.0000	1
++ both	lw ; sw ; addi ; addi	6	4	0.0000	1
++ both	sb ; slli ; auipc	4	2	0.0000	1
++ both	lbu ; sb ; add ; add	6	4	0.0000	1
++ both	slli ; auipc ; addi ; add	4	3	0.0000	2
++ both	sb ; sb ; add ; c.addi16sp	6	4	0.0000	1
++ both	srli ; sh ; lui	4	2	0.0000	1
++ both	addi ; slli ; srli ; sh	5	3	0.0000	1
++ both	lhu ; addi ; sltu	4	2	0.0000	1
++ both	slli ; srli ; sb	4	2	0.0000	1
++ both	addi ; addi ; lhu	4	2	0.0000	1
++ both	lbu ; srai ; addi	4	2	0.0000	1
++ both	lw ; sw ; add ; add	6	4	0.0000	1
++ both	or ; sb ; addi ; addi	5	3	0.0000	1
++ both	addi ; addi ; lbu	4	2	0.0000	1
++ both	addi ; sw ; slli ; addi	5	3	0.0000	1
++ both	sb ; sb ; addi ; srai	6	4	0.0000	1
++ both	slli ; sw ; add	4	2	0.0000	1
++ both	lw ; sltiu ; c.addi16sp	4	2	0.0000	2
++ both	sb ; andi ; slli	4	2	0.0000	1
++ both	sb ; addi ; slli ; srli	5	3	0.0000	1
++ both	addi ; lui ; sw	4	2	0.0000	2
++ both	ori ; or ; sb	4	3	0.0000	1
++ both	srai ; c.addi16sp ; sw	4	3	0.0000	1
++ both	lw ; xor ; c.addi16sp	4	2	0.0000	2
++ both	lui ; sw	3	2	0.0000	1
++ both	xori ; slli ; lw	4	2	0.0000	1
++ both	sltu ; lui ; sw	4	2	0.0000	1
++ both	xor ; or ; lw ; lw	6	4	0.0000	1
++ both	lw ; add ; and ; addi	5	3	0.0000	1
++ both	sltu ; or ; lw	4	2	0.0000	1
++ both	addi ; addi ; lw	4	3	0.0000	1
++ both	lw ; sltu	3	2	0.0000	1
+as built, one 32-bit encoding	lw ; addi	3	2	0.7110	78
+as built, one 32-bit encoding	slli ; add	2	1	0.6049	76
+as built, one 32-bit encoding	add ; lbu	3	2	0.4632	118
+as built, one 32-bit encoding	lw ; srli ; addi ; xor	5	3	0.3339	2
+as built, one 32-bit encoding	slli ; add ; lw	4	2	0.2700	20
+as built, one 32-bit encoding	add ; lw	3	2	0.2023	30
+as built, one 32-bit encoding	sw ; addi	3	2	0.1984	62
+as built, one 32-bit encoding	add ; sb ; addi	4	2	0.1909	2
+as built, one 32-bit encoding	lh ; addi	3	2	0.1899	8
+as built, one 32-bit encoding	lbu ; addi	3	2	0.1817	32
+as built, one 32-bit encoding	lb ; addi	3	2	0.1502	3
+as built, one 32-bit encoding	sw ; srli	3	2	0.1208	3
+as built, one 32-bit encoding	sb ; addi ; addi	4	2	0.1176	7
+as built, one 32-bit encoding	lbu ; addi ; addi ; sb	6	4	0.0867	14
+as built, one 32-bit encoding	addi ; sb ; addi	4	2	0.0830	2
+as built, one 32-bit encoding	sb ; addi	3	2	0.0739	27
+as built, one 32-bit encoding	addi ; sw	3	2	0.0685	59
+as built, one 32-bit encoding	add ; sw	3	2	0.0684	14
+as built, one 32-bit encoding	lw ; slli	3	2	0.0651	18
+as built, one 32-bit encoding	lbu ; andi	3	2	0.0565	24
+as built, one 32-bit encoding	slli ; lw	3	2	0.0524	9
+as built, one 32-bit encoding	sw ; add ; addi	4	2	0.0524	1
+as built, one 32-bit encoding	sh ; addi	3	2	0.0406	6
+as built, one 32-bit encoding	lhu ; addi	3	2	0.0326	2
+as built, one 32-bit encoding	andi ; sra ; andi ; lw	5	3	0.0292	1
+as built, one 32-bit encoding	sw ; add	3	2	0.0248	26
+as built, one 32-bit encoding	lw ; srli	3	2	0.0243	5
+as built, one 32-bit encoding	sw ; addi ; addi	4	2	0.0234	4
+as built, one 32-bit encoding	lhu ; addi ; addi ; sb	6	4	0.0215	1
+as built, one 32-bit encoding	sb ; addi ; srli	4	2	0.0215	1
+as built, one 32-bit encoding	add ; lhu	3	2	0.0212	12
+as built, one 32-bit encoding	lbu ; xori ; andi ; sra	5	3	0.0198	9
+as built, one 32-bit encoding	andi ; lw	3	2	0.0164	1
+as built, one 32-bit encoding	srai ; lbu	3	2	0.0151	1
+as built, one 32-bit encoding	srli ; lw	3	2	0.0149	2
+as built, one 32-bit encoding	lbu ; xori	3	2	0.0146	1
+as built, one 32-bit encoding	sw ; sub	3	2	0.0130	14
+as built, one 32-bit encoding	slli ; add ; add	3	2	0.0128	3
+as built, one 32-bit encoding	lw ; add	3	2	0.0111	3
+as built, one 32-bit encoding	lbu ; add	3	2	0.0108	3
+as built, one 32-bit encoding	addi ; addi ; sb	4	3	0.0088	1
+as built, one 32-bit encoding	or ; lbu ; or	4	3	0.0086	1
+as built, one 32-bit encoding	add ; lh	3	2	0.0084	2
+as built, one 32-bit encoding	addi ; sb	3	2	0.0079	10
+as built, one 32-bit encoding	addi ; sh	3	2	0.0067	1
+as built, one 32-bit encoding	lw ; c.addi16sp	3	2	0.0064	7
+as built, one 32-bit encoding	lbu ; slli	3	2	0.0053	11
+as built, one 32-bit encoding	slli ; or ; lbu	4	3	0.0048	9
+as built, one 32-bit encoding	sltu ; sw	3	2	0.0039	2
+as built, one 32-bit encoding	sw ; c.addi4spn	3	2	0.0036	4
+as built, one 32-bit encoding	srai ; sw	3	2	0.0034	2
+as built, one 32-bit encoding	slli ; slli ; add ; add	4	2	0.0034	2
+as built, one 32-bit encoding	slli ; add ; lhu	4	2	0.0034	2
+as built, one 32-bit encoding	or ; lw ; xor	4	3	0.0032	6
+as built, one 32-bit encoding	add ; sw ; addi	4	2	0.0031	1
+as built, one 32-bit encoding	andi ; lbu	3	2	0.0023	4
+as built, one 32-bit encoding	sb ; add	3	2	0.0021	5
+as built, one 32-bit encoding	addi ; lw	3	2	0.0019	2
+as built, one 32-bit encoding	srai ; sb	3	2	0.0019	1
+as built, one 32-bit encoding	lbu ; add ; lbu ; slli	6	4	0.0019	2
+as built, one 32-bit encoding	add ; lw ; add	4	3	0.0017	1
+as built, one 32-bit encoding	srli ; add ; lw	4	3	0.0016	1
+as built, one 32-bit encoding	srli ; xor ; lw	4	3	0.0016	1
+as built, one 32-bit encoding	slli ; lbu	3	2	0.0011	2
+as built, one 32-bit encoding	lbu ; srli	3	2	0.0011	2
+as built, one 32-bit encoding	srai ; lw	3	2	0.0008	1
+as built, one 32-bit encoding	add ; lbu ; lbu	5	4	0.0006	1
+as built, one 32-bit encoding	sb ; sb ; addi ; add	6	4	0.0006	1
+as built, one 32-bit encoding	lbu ; addi ; slli	4	3	0.0005	1
+as built, one 32-bit encoding	or ; lbu ; xor	4	3	0.0005	1
+as built, one 32-bit encoding	addi ; slt ; sw	4	3	0.0003	1
+as built, one 32-bit encoding	slli ; sh	3	2	0.0003	1
+as built, one 32-bit encoding	sb ; c.addi4spn	3	2	0.0002	1
+as built, one 32-bit encoding	slli ; slli ; add	3	2	0.0002	1
+as built, one 32-bit encoding	sb ; andi	3	2	0.0002	2
+as built, one 32-bit encoding	add ; lbu ; addi ; srli	5	3	0.0001	1
+as built, one 32-bit encoding	addi ; lbu	3	2	0.0001	2
+as built, one 32-bit encoding	lbu ; slli ; or	4	3	0.0001	1
+as built, one 32-bit encoding	add ; lw ; addi	4	3	0.0001	1
+as built, one 32-bit encoding	sw ; addi ; add	4	2	0.0001	1
+as built, one 32-bit encoding	slli ; add ; lbu	4	2	0.0000	2
+as built, one 32-bit encoding	sb ; slli	3	2	0.0000	1
+as built, one 32-bit encoding	add ; lw ; add ; lbu	6	4	0.0000	2
+as built, one 32-bit encoding	addi ; add ; lbu ; ori	5	3	0.0000	1
+as built, one 32-bit encoding	sh ; add	3	2	0.0000	1
+as built, one 32-bit encoding	addi ; add ; lbu ; sltu	5	3	0.0000	2
+as built, one 32-bit encoding	lw ; andi	3	2	0.0000	1
+as built, one 32-bit encoding	lw ; xori	3	2	0.0000	1

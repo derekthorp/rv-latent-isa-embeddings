@@ -1,0 +1,908 @@
+diff --git a/examples/simple_system/ibex_simple_system.core b/examples/simple_system/ibex_simple_system.core
+index 9a8f024..4c74c7d 100644
+--- a/examples/simple_system/ibex_simple_system.core
++++ b/examples/simple_system/ibex_simple_system.core
+@@ -37,6 +37,12 @@ parameters:
+     paramtype: vlogdefine
+     description: "Bitmanip implementation parameter enum. See the ibex_pkg::rv32b_e enum in ibex_pkg.sv for permitted values."
+ 
++  Xrvlat:
++    datatype: int
++    default: 0
++    paramtype: vlogparam
++    description: "rv-latent-isa extension mask: 1 Zba shift-add, 2 custom-0 lw.idx/lbu.idx, 4 decoder fusion"
++
+   RV32ZC:
+     datatype: str
+     default: ibex_pkg::RV32ZcaZcbZcmp
+@@ -149,6 +155,7 @@ targets:
+       - RV32M
+       - RV32B
+       - RV32ZC
++      - Xrvlat
+       - RegFile
+       - INSTR_CYCLE_DELAY
+       - ICache
+diff --git a/examples/simple_system/rtl/ibex_simple_system.sv b/examples/simple_system/rtl/ibex_simple_system.sv
+index 11184df..0390f81 100644
+--- a/examples/simple_system/rtl/ibex_simple_system.sv
++++ b/examples/simple_system/rtl/ibex_simple_system.sv
+@@ -69,6 +69,7 @@ module ibex_simple_system (
+   parameter bit                 ICacheTweakInfection     = 1'b0;
+   parameter bit                 BranchPredictor          = 1'b0;
+   parameter                     SRAMInitFile             = "";
++  parameter int unsigned        Xrvlat                   = 0;    // rv-latent-isa extension mask
+ 
+   logic clk_sys, rst_sys_n;
+ 
+@@ -227,6 +228,7 @@ module ibex_simple_system (
+       .WritebackStage       ( WritebackStage       ),
+       .BranchPredictor      ( BranchPredictor      ),
+       .DbgTriggerEn         ( DbgTriggerEn         ),
++      .Xrvlat               ( Xrvlat               ),
+       .DmBaseAddr           ( 32'h00100000         ),
+       .DmAddrMask           ( 32'h00000003         ),
+       .DmHaltAddr           ( 32'h00100000         ),
+diff --git a/rtl/ibex_alu.sv b/rtl/ibex_alu.sv
+index 635506c..7309bdf 100644
+--- a/rtl/ibex_alu.sv
++++ b/rtl/ibex_alu.sv
+@@ -7,7 +7,8 @@
+  * Arithmetic logic unit
+  */
+ module ibex_alu #(
+-  parameter ibex_pkg::rv32b_e RV32B = ibex_pkg::RV32BNone
++  parameter ibex_pkg::rv32b_e RV32B = ibex_pkg::RV32BNone,
++  parameter int unsigned Xrvlat     = 0    // rv-latent-isa extension mask (ibex_pkg::Xrvlat*)
+ ) (
+   input  ibex_pkg::alu_op_e operator_i,
+   input  logic [31:0]       operand_a_i,
+@@ -25,6 +26,10 @@ module ibex_alu #(
+   output logic              comparison_result_o,
+   output logic              is_equal_result_o
+ );
++
++  // rv-latent-isa: shift-add datapath for Zba alone, for fused slli;add (docs/isa_ext.md A1) and for the
++  // scaled indexed loads' address (A4)
++  localparam bit XZbaHw = (Xrvlat & (ibex_pkg::XrvlatZba | ibex_pkg::XrvlatIdx | ibex_pkg::XrvlatFuse)) != 0;
+   import ibex_pkg::*;
+ 
+   logic [31:0] operand_a_rev;
+@@ -66,9 +71,9 @@ module ibex_alu #(
+       ALU_MAX,  ALU_MAXU: adder_op_b_negate = 1'b1;
+ 
+       // Address Calculation OPs (RV32B Ops)
+-      ALU_SH1ADD: if (RV32B != RV32BNone) adder_op_a_shift1 = 1'b1;
+-      ALU_SH2ADD: if (RV32B != RV32BNone) adder_op_a_shift2 = 1'b1;
+-      ALU_SH3ADD: if (RV32B != RV32BNone) adder_op_a_shift3 = 1'b1;
++      ALU_SH1ADD: if (RV32B != RV32BNone || XZbaHw) adder_op_a_shift1 = 1'b1;
++      ALU_SH2ADD: if (RV32B != RV32BNone || XZbaHw) adder_op_a_shift2 = 1'b1;
++      ALU_SH3ADD: if (RV32B != RV32BNone || XZbaHw) adder_op_a_shift3 = 1'b1;
+ 
+       default:;
+     endcase
+diff --git a/rtl/ibex_core.sv b/rtl/ibex_core.sv
+index 04aac9d..9bcd9e2 100644
+--- a/rtl/ibex_core.sv
++++ b/rtl/ibex_core.sv
+@@ -56,7 +56,9 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   // mvendorid: encoding of manufacturer/provider
+   parameter logic [31:0]            CsrMvendorId                = 32'b0,
+   // marchid: encoding of base microarchitecture
+-  parameter logic [31:0]            CsrMimpId                   = 32'b0
++  parameter logic [31:0]            CsrMimpId                   = 32'b0,
++  // rv-latent-isa extensions (ibex_pkg::Xrvlat*: Zba=1, indexed loads=2, fusion=4)
++  parameter int unsigned            Xrvlat                      = 0
+ ) (
+   // Clock and Reset
+   input  logic                         clk_i,
+@@ -214,6 +216,7 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   logic        instr_fetch_cheriot_acc_vio;
+   logic        instr_fetch_cheriot_bound_vio;
+   logic        illegal_c_insn_id;              // Illegal compressed instruction sent to ID stage
++  logic        instr_fused_id;                 // rv-latent-isa: ID holds a fused pair
+   logic [31:0] pc_if;                          // Program counter in IF stage
+   logic [31:0] pc_id;                          // Program counter in ID stage
+   logic [31:0] pc_wb;                          // Program counter in WB stage
+@@ -525,6 +528,16 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   // IF stage //
+   //////////////
+ 
++  // rv-latent-isa: decoder fusion is built for the 2-stage, PMP-less prefetch-buffer pipeline
++  // (the "small" configuration): the fused-pair counter assumes no writeback stage and the IF stage
++  // checks PMP only for the first instruction of a pair.
++  if (((Xrvlat & XrvlatFuse) != 0) && (WritebackStage || PMPEnable || ICache || BranchPredictor ||
++                                       DummyInstructions || !(RV32ZC inside {RV32Zca, RV32ZcaZcb})))
++  begin : g_xrvlat_fuse_unsupported
++    initial $fatal(1, {"Xrvlat fusion needs WritebackStage=0, PMPEnable=0, ICache=0, ",
++                       "BranchPredictor=0, DummyInstructions=0 and no Zcmp"});
++  end
++
+   ibex_if_stage #(
+     .DmHaltAddr           (DmHaltAddr),
+     .DmExceptionAddr      (DmExceptionAddr),
+@@ -543,6 +556,7 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .BranchPredictor      (BranchPredictor),
+     .MemECC               (MemECC),
+     .MemDataWidth         (MemDataWidth),
++    .Xrvlat               (Xrvlat),
+     .BaseIsa              (BaseIsa),
+     .RV32E                (RV32E)
+   ) if_stage_i (
+@@ -592,6 +606,7 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .instr_fetch_cheriot_bound_vio_o (instr_fetch_cheriot_bound_vio),
+ 
+     .illegal_c_insn_id_o     (illegal_c_insn_id),
++    .instr_fused_id_o        (instr_fused_id),
+     .dummy_instr_id_o        (dummy_instr_id),
+     .pc_if_o                 (pc_if),
+     .pc_id_o                 (pc_id),
+@@ -670,7 +685,8 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .WritebackStage (WritebackStage),
+     .BranchPredictor(BranchPredictor),
+     .MemECC         (MemECC),
+-    .BaseIsa        (BaseIsa)
++    .BaseIsa        (BaseIsa),
++    .Xrvlat         (Xrvlat)
+   ) id_stage_i (
+     .clk_i (clk_i),
+     .rst_ni(rst_ni),
+@@ -714,6 +730,7 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .instr_fetch_cheriot_bound_vio_i (instr_fetch_cheriot_bound_vio),
+ 
+     .illegal_c_insn_i       (illegal_c_insn_id),
++    .instr_fused_i          (instr_fused_id),
+ 
+     .pc_id_i(pc_id),
+ 
+@@ -865,7 +882,8 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   ibex_ex_block #(
+     .RV32M          (RV32M),
+     .RV32B          (RV32B),
+-    .BranchTargetALU(BranchTargetALU)
++    .BranchTargetALU(BranchTargetALU),
++    .Xrvlat         (Xrvlat)
+   ) ex_block_i (
+     .clk_i (clk_i),
+     .rst_ni(rst_ni),
+@@ -1568,6 +1586,8 @@ module ibex_core import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .dside_wait_i               (perf_dside_wait),
+     .mul_wait_i                 (perf_mul_wait),
+     .div_wait_i                 (perf_div_wait),
++    // Without a writeback stage the retiring instruction is the one in ID (the only fusion config)
++    .fused_ret_i                (perf_instr_ret_wb & instr_fused_id & ~WritebackStage),
+ 
+     .cheriot_branch_req_i     (cheriot_branch_req),
+     .cheriot_branch_target_i  (branch_target_ex_cheriot),
+diff --git a/rtl/ibex_cs_registers.sv b/rtl/ibex_cs_registers.sv
+index b0322dc..df4c203 100644
+--- a/rtl/ibex_cs_registers.sv
++++ b/rtl/ibex_cs_registers.sv
+@@ -149,6 +149,7 @@ module ibex_cs_registers import ibex_pkg::*, ibex_cheriot_pkg::*; #(
+   input  logic                 dside_wait_i,                // core waiting for the dside
+   input  logic                 mul_wait_i,                  // core waiting for multiply
+   input  logic                 div_wait_i,                   // core waiting for divide
++  input  logic                 fused_ret_i,                  // rv-latent-isa: fused pair retired
+ 
+   input  logic                 cheriot_branch_req_i,
+   input  logic [31:0]          cheriot_branch_target_i,
+@@ -1594,6 +1595,7 @@ module ibex_cs_registers import ibex_pkg::*, ibex_cheriot_pkg::*; #(
+     mhpmcounter_incr[10] = instr_ret_compressed_i; // num of compressed instr
+     mhpmcounter_incr[11] = mul_wait_i;             // cycles waiting for multiply
+     mhpmcounter_incr[12] = div_wait_i;             // cycles waiting for divide
++    mhpmcounter_incr[13] = fused_ret_i;            // rv-latent-isa: fused pairs retired
+   end
+ 
+   // event selector (hardwired, 0 means no event)
+diff --git a/rtl/ibex_decoder.sv b/rtl/ibex_decoder.sv
+index e4c8177..e3e7254 100644
+--- a/rtl/ibex_decoder.sv
++++ b/rtl/ibex_decoder.sv
+@@ -14,7 +14,8 @@ module ibex_decoder import ibex_cheriot_pkg::*; #(
+   parameter ibex_pkg::rv32m_e RV32M = ibex_pkg::RV32MFast,
+   parameter ibex_pkg::rv32b_e RV32B = ibex_pkg::RV32BNone,
+   parameter bit BranchTargetALU     = 0,
+-  parameter ibex_pkg::base_isa_e BaseIsa        = ibex_pkg::BaseIsaRV32IorCHERIoT
++  parameter ibex_pkg::base_isa_e BaseIsa        = ibex_pkg::BaseIsaRV32IorCHERIoT,
++  parameter int unsigned Xrvlat     = 0    // rv-latent-isa extension mask (ibex_pkg::Xrvlat*)
+ ) (
+   input  ibex_pkg::ibex_mubi_t cheriot_enable_i,
+ 
+@@ -37,6 +38,7 @@ module ibex_decoder import ibex_cheriot_pkg::*; #(
+                                                       // replicated to ease fan-out)
+ 
+   input  logic                 illegal_c_insn_i,      // compressed instruction decode failed
++  input  logic                 instr_fused_i,         // rv-latent-isa: IF fused a pair into this
+ 
+   // immediates
+   output ibex_pkg::imm_a_sel_e  imm_a_mux_sel_o,       // immediate selection for operand a
+@@ -189,10 +191,24 @@ module ibex_decoder import ibex_cheriot_pkg::*; #(
+   // Register check //
+   ////////////////////
+ 
++  // rv-latent-isa (docs/isa_ext.md). The shift-add datapath and the indexed-load decode exist when
++  // the architectural extension is configured or when fusion may synthesise them; as instructions
++  // in the binary they are legal only with the architectural extension (instr_fused_i otherwise).
++  localparam bit XZbaHw = ((Xrvlat & ibex_pkg::XrvlatZba) != 0) || ((Xrvlat & ibex_pkg::XrvlatFuse) != 0);
++  localparam bit XIdxHw = ((Xrvlat & ibex_pkg::XrvlatIdx) != 0) || ((Xrvlat & ibex_pkg::XrvlatFuse) != 0);
++  logic x_zba_legal, x_idx_legal, x_is_idx;
++  assign x_zba_legal = ((Xrvlat & ibex_pkg::XrvlatZba) != 0) | (XZbaHw & instr_fused_i);
++  assign x_idx_legal = ((Xrvlat & ibex_pkg::XrvlatIdx) != 0) | (XIdxHw & instr_fused_i);
++  // l{b,h,w,bu,hu}.idx: funct3 = LOAD width (000 001 010 100 101), funct7 = 0000 k1 k0 0 with the
++  // scale k in inst[27:26] (address (rs1 << k) + rs2; k = 0 is the plain lw.idx / lbu.idx)
++  assign x_is_idx = (instr[6:0] == OPCODE_CUSTOM0) & (instr[31:28] == 4'b0) & ~instr[25] &
++                    ((instr[14:12] == 3'b000) | (instr[14:12] == 3'b001) | (instr[14:12] == 3'b010) |
++                     (instr[14:12] == 3'b100) | (instr[14:12] == 3'b101));
++
+   // rf_we from decoder doesn't cover memory load case (where regfile write signal
+   // comes from LSU response)
+   logic rf_we_or_load;
+-  assign rf_we_or_load = rf_we | (opcode == OPCODE_LOAD);
++  assign rf_we_or_load = rf_we | (opcode == OPCODE_LOAD) | (x_is_idx & x_idx_legal);
+ 
+   assign rf_we_or_load_o = rf_we_or_load;
+ 
+@@ -548,10 +564,11 @@ module ibex_decoder import ibex_cheriot_pkg::*; #(
+           {7'b000_0000, 3'b101},
+           {7'b010_0000, 3'b101}: illegal_insn = 1'b0;
+ 
+-          // RV32B zba
++          // RV32B zba (also rv-latent-isa XrvlatZba alone, or a fused slli;add)
+           {7'b001_0000, 3'b010}, // sh1add
+           {7'b001_0000, 3'b100}, // sh2add
+-          {7'b001_0000, 3'b110}, // sh3add
++          {7'b001_0000, 3'b110}: // sh3add
++            illegal_insn = ((RV32B != RV32BNone) || x_zba_legal) ? 1'b0 : 1'b1;
+           // RV32B zbb
+           {7'b010_0000, 3'b111}, // andn
+           {7'b010_0000, 3'b110}, // orn
+@@ -831,6 +848,24 @@ module ibex_decoder import ibex_cheriot_pkg::*; #(
+         end
+       end
+ 
++      // rv-latent-isa indexed loads: l{b,h,w,bu,hu}.idx rd,rs1,rs2[,k] (docs/isa_ext.md A2, A4).
++      // funct3 is the LOAD width code, so data_type / sign extension follow the LOAD case.
++      OPCODE_CUSTOM0: begin
++        if (XIdxHw && x_is_idx && x_idx_legal) begin
++          rf_ren_a_o            = 1'b1;
++          rf_ren_b_o            = 1'b1;
++          data_req_o            = 1'b1;
++          data_sign_extension_o = ~instr[14];
++          unique case (instr[13:12])
++            2'b00:   data_type_o = 2'b10; // byte
++            2'b01:   data_type_o = 2'b01; // half
++            default: data_type_o = 2'b00; // word (2'b11 is excluded by x_is_idx)
++          endcase
++        end else begin
++          illegal_insn = 1'b1;
++        end
++      end
++
+       default: begin
+         illegal_insn = 1'b1;
+       end
+@@ -1129,9 +1164,9 @@ module ibex_decoder import ibex_cheriot_pkg::*; #(
+           {7'b010_0000, 3'b111}: if (RV32B != RV32BNone) alu_operator_o = ALU_ANDN;
+ 
+           // RV32B zba
+-          {7'b001_0000, 3'b010}: if (RV32B != RV32BNone) alu_operator_o = ALU_SH1ADD;
+-          {7'b001_0000, 3'b100}: if (RV32B != RV32BNone) alu_operator_o = ALU_SH2ADD;
+-          {7'b001_0000, 3'b110}: if (RV32B != RV32BNone) alu_operator_o = ALU_SH3ADD;
++          {7'b001_0000, 3'b010}: if (RV32B != RV32BNone || XZbaHw) alu_operator_o = ALU_SH1ADD;
++          {7'b001_0000, 3'b100}: if (RV32B != RV32BNone || XZbaHw) alu_operator_o = ALU_SH2ADD;
++          {7'b001_0000, 3'b110}: if (RV32B != RV32BNone || XZbaHw) alu_operator_o = ALU_SH3ADD;
+ 
+           // RV32B zbs
+           {7'b010_0100, 3'b001}: if (RV32B != RV32BNone) alu_operator_o = ALU_BCLR;
+@@ -1245,6 +1280,21 @@ module ibex_decoder import ibex_cheriot_pkg::*; #(
+         end
+ 
+       end
++
++      // rv-latent-isa indexed loads: address = (rs1 << k) + rs2 through the ALU adder (the Zba
++      // shift-add operand pre-shift for k = 1..3), as LOAD forms rs1 + imm
++      OPCODE_CUSTOM0: begin
++        if (XIdxHw) begin
++          alu_op_a_mux_sel_o = OP_A_REG_A;
++          alu_op_b_mux_sel_o = OP_B_REG_B;
++          unique case (instr[27:26])
++            2'b01:   alu_operator_o = ALU_SH1ADD;
++            2'b10:   alu_operator_o = ALU_SH2ADD;
++            2'b11:   alu_operator_o = ALU_SH3ADD;
++            default: alu_operator_o = ALU_ADD;
++          endcase
++        end
++      end
+       default: ;
+     endcase
+   end
+diff --git a/rtl/ibex_ex_block.sv b/rtl/ibex_ex_block.sv
+index e954fcf..ede647d 100644
+--- a/rtl/ibex_ex_block.sv
++++ b/rtl/ibex_ex_block.sv
+@@ -11,7 +11,8 @@
+ module ibex_ex_block #(
+   parameter ibex_pkg::rv32m_e RV32M           = ibex_pkg::RV32MFast,
+   parameter ibex_pkg::rv32b_e RV32B           = ibex_pkg::RV32BNone,
+-  parameter bit               BranchTargetALU = 0
++  parameter bit               BranchTargetALU = 0,
++  parameter int unsigned      Xrvlat          = 0
+ ) (
+   input  logic                  clk_i,
+   input  logic                  rst_ni,
+@@ -108,7 +109,8 @@ module ibex_ex_block #(
+   /////////
+ 
+   ibex_alu #(
+-    .RV32B(RV32B)
++    .RV32B(RV32B),
++    .Xrvlat(Xrvlat)
+   ) alu_i (
+     .operator_i         (alu_operator_i),
+     .operand_a_i        (alu_operand_a_i),
+diff --git a/rtl/ibex_fetch_fifo.sv b/rtl/ibex_fetch_fifo.sv
+index 0fcf36c..4b74bb6 100644
+--- a/rtl/ibex_fetch_fifo.sv
++++ b/rtl/ibex_fetch_fifo.sv
+@@ -14,7 +14,8 @@
+ 
+ module ibex_fetch_fifo #(
+   parameter int unsigned NUM_REQS = 2,
+-  parameter bit          ResetAll = 1'b0
++  parameter bit          ResetAll = 1'b0,
++  parameter bit          Fusion   = 1'b0   // rv-latent-isa: lookahead port and double pop
+ ) (
+   input  logic                clk_i,
+   input  logic                rst_ni,
+@@ -38,7 +39,14 @@ module ibex_fetch_fifo #(
+   output logic [31:0]         out_addr_o,
+   output logic [31:0]         out_rdata_o,
+   output logic                out_err_o,
+-  output logic                out_err_plus2_o
++  output logic                out_err_plus2_o,
++
++  // rv-latent-isa fusion. out_next_* is the instruction after the head (raw, 16 or 32 bits; the
++  // upper half is junk when compressed), valid only when every halfword of both instructions is
++  // held in the FIFO or arriving this cycle, without error. out_fuse_i with out_ready_i consumes both at once.
++  output logic                out_next_valid_o,
++  output logic [31:0]         out_next_rdata_o,
++  input  logic                out_fuse_i
+ );
+ 
+   localparam int unsigned DEPTH = NUM_REQS+1;
+@@ -177,8 +185,9 @@ module ibex_fetch_fifo #(
+                             // Increment address by 4 or 2
+                             {29'd0,~addr_incr_two,addr_incr_two});
+ 
+-  assign instr_addr_d = clear_i ? in_addr_i[31:1] :
+-                                  instr_addr_next;
++  assign instr_addr_d = clear_i  ? in_addr_i[31:1] :
++                        fuse_pop ? (instr_addr_q[31:1] + {29'd0, f_len} + 31'd2) :
++                                   instr_addr_next;
+ 
+   if (ResetAll) begin : g_instr_addr_ra
+     always_ff @(posedge clk_i or negedge rst_ni) begin
+@@ -216,7 +225,60 @@ module ibex_fetch_fifo #(
+   /////////////////////
+ 
+   // Since an entry can contain unaligned instructions, popping an entry can leave the entry valid
+-  assign pop_fifo = out_ready_i & out_valid_o & (~aligned_is_compressed | out_addr_o[1]);
++  // rv-latent-isa fusion lookahead. Halfwords of the queue: hw[2k] = word k [15:0],
++  // hw[2k+1] = word k [31:16]; the head starts at hw[a], a = instr_addr_q[1].
++  logic                      fuse_pop, pop2;
++  logic [1:0]                f_len;         // (l1 - 1) + (l2 - 1), lengths in halfwords
++
++  if (Fusion) begin : g_fuse
++    logic [DEPTH*2-1:0][15:0]  fhw;
++    logic [DEPTH*2-1:0]        fhv;
++    logic [2:0]                f_s, f_h;    // start of the next instruction, end of the pair
++    logic                      f_c1, f_c2, f_v1;
++    // Each word is the stored entry or, at the lowest free entry, the word arriving this cycle (the
++    // same bypass the head instruction already uses), so a pair can fuse straight off the bus.
++    for (genvar k = 0; k < DEPTH; k++) begin : g_hw
++      logic [31:0] w;
++      logic        wv;
++      assign w  = valid_q[k] ? rdata_q[k] : in_rdata_i;
++      assign wv = valid_q[k] ? ~err_q[k] : (in_valid_i & lowest_free_entry[k] & ~in_err_i);
++      assign fhw[2*k]   = w[15:0];
++      assign fhw[2*k+1] = w[31:16];
++      assign fhv[2*k]   = wv;
++      assign fhv[2*k+1] = wv;
++    end
++    logic [15:0] f_lo2, f_hi2;
++    logic [2:0]  f_a, f_a1, f_s1;
++    logic [1:0]  unused_f_h;
++    assign f_a    = {2'b0, instr_addr_q[1]};
++    assign f_a1   = f_a + 3'd1;
++    assign f_c1   = fhw[f_a][1:0] != 2'b11;
++    assign f_v1   = fhv[f_a] & (f_c1 | fhv[f_a1]);
++    assign f_s    = f_a + (f_c1 ? 3'd1 : 3'd2);                               // 1..3
++    assign f_s1   = f_s + 3'd1;                                               // <= 4
++    assign f_lo2  = fhw[f_s];
++    assign f_hi2  = fhw[f_s1];
++    assign f_c2   = f_lo2[1:0] != 2'b11;
++    assign f_h    = f_s + (f_c2 ? 3'd1 : 3'd2);                               // 2..5
++    assign unused_f_h = f_h[1:0];
++    assign f_len  = {1'b0, ~f_c1} + {1'b0, ~f_c2};
++    assign out_next_rdata_o = {f_hi2, f_lo2};
++    assign out_next_valid_o = f_v1 & fhv[f_s] & (f_c2 | fhv[f_s1]) & ~cheriot_force_uc_i;
++    assign fuse_pop = out_fuse_i & out_ready_i & out_valid_o & out_next_valid_o;
++    assign pop2     = fuse_pop & f_h[2];                                      // pair ends in word 2
++  end else begin : g_no_fuse
++    assign f_len = '0;
++    assign out_next_rdata_o = '0;
++    assign out_next_valid_o = 1'b0;
++    assign fuse_pop = 1'b0;
++    assign pop2     = 1'b0;
++    logic unused_fuse;
++    assign unused_fuse = out_fuse_i;
++  end
++
++  // A fused pair (fuse_pop) always ends at or beyond the end of the head word, so it pops >= 1.
++  assign pop_fifo = (out_ready_i & out_valid_o & (~aligned_is_compressed | out_addr_o[1])) |
++                    fuse_pop;
+ 
+   for (genvar i = 0; i < (DEPTH - 1); i++) begin : g_fifo_next
+     // Calculate lowest free entry (write pointer)
+@@ -230,18 +292,30 @@ module ibex_fetch_fifo #(
+     assign valid_pushed[i] = (in_valid_i & lowest_free_entry[i]) |
+                              valid_q[i];
+     // Popping the FIFO shifts all entries down
+-    assign valid_popped[i] = pop_fifo ? valid_pushed[i+1] : valid_pushed[i];
++    // rv-latent-isa: pop2 (a fused pair ending in word 2) shifts by two; constant 0 without Fusion
++    if (i + 2 < DEPTH) begin : g_pop2
++      assign valid_popped[i] = pop2     ? valid_pushed[i+2] :
++                               pop_fifo ? valid_pushed[i+1] : valid_pushed[i];
++      assign entry_en[i] = (valid_pushed[i+1] & pop_fifo & ~pop2) |
++                           (valid_pushed[i+2] & pop2) |
++                           (in_valid_i & lowest_free_entry[i] & ~pop_fifo);
++      assign rdata_d[i]  = pop2 ? (valid_q[i+2] ? rdata_q[i+2] : in_rdata_i) :
++                                  (valid_q[i+1] ? rdata_q[i+1] : in_rdata_i);
++      assign err_d  [i]  = pop2 ? (valid_q[i+2] ? err_q  [i+2] : in_err_i) :
++                                  (valid_q[i+1] ? err_q  [i+1] : in_err_i);
++    end else begin : g_pop1
++      assign valid_popped[i] = pop2     ? 1'b0 :
++                               pop_fifo ? valid_pushed[i+1] : valid_pushed[i];
++      // data flops are enabled if there is new data to shift into it, or
++      assign entry_en[i] = (valid_pushed[i+1] & pop_fifo & ~pop2) |
++                           // a new request is incoming and this is the lowest free entry
++                           (in_valid_i & lowest_free_entry[i] & ~pop_fifo);
++      // take the next entry or the incoming data
++      assign rdata_d[i]  = valid_q[i+1] ? rdata_q[i+1] : in_rdata_i;
++      assign err_d  [i]  = valid_q[i+1] ? err_q  [i+1] : in_err_i;
++    end
+     // All entries are wiped out on a clear
+     assign valid_d[i] = valid_popped[i] & ~clear_i;
+-
+-    // data flops are enabled if there is new data to shift into it, or
+-    assign entry_en[i] = (valid_pushed[i+1] & pop_fifo) |
+-                         // a new request is incoming and this is the lowest free entry
+-                         (in_valid_i & lowest_free_entry[i] & ~pop_fifo);
+-
+-    // take the next entry or the incoming data
+-    assign rdata_d[i]  = valid_q[i+1] ? rdata_q[i+1] : in_rdata_i;
+-    assign err_d  [i]  = valid_q[i+1] ? err_q  [i+1] : in_err_i;
+   end
+   // The top entry is similar but with simpler muxing
+   assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];
+diff --git a/rtl/ibex_id_stage.sv b/rtl/ibex_id_stage.sv
+index e685bfe..65acf51 100644
+--- a/rtl/ibex_id_stage.sv
++++ b/rtl/ibex_id_stage.sv
+@@ -27,7 +27,8 @@ module ibex_id_stage import ibex_cheriot_pkg::*; #(
+   parameter bit               WritebackStage  = 0,
+   parameter bit               BranchPredictor = 0,
+   parameter bit               MemECC          = 1'b0,
+-  parameter ibex_pkg::base_isa_e BaseIsa      = ibex_pkg::BaseIsaRV32IorCHERIoT
++  parameter ibex_pkg::base_isa_e BaseIsa      = ibex_pkg::BaseIsaRV32IorCHERIoT,
++  parameter int unsigned      Xrvlat          = 0
+ ) (
+   input  logic                      clk_i,
+   input  logic                      rst_ni,
+@@ -64,6 +65,7 @@ module ibex_id_stage import ibex_cheriot_pkg::*; #(
+   output ibex_pkg::exc_cause_t      exc_cause_o,
+ 
+   input  logic                      illegal_c_insn_i,
++  input  logic                      instr_fused_i,    // rv-latent-isa: IF fused two instructions
+   input  logic                      instr_fetch_err_i,
+   input  logic                      instr_fetch_err_plus2_i,
+   input  logic                      instr_fetch_cheriot_acc_vio_i,
+@@ -479,7 +481,8 @@ module ibex_id_stage import ibex_cheriot_pkg::*; #(
+     .RV32M          (RV32M),
+     .RV32B          (RV32B),
+     .BranchTargetALU(BranchTargetALU),
+-    .BaseIsa        (BaseIsa)
++    .BaseIsa        (BaseIsa),
++    .Xrvlat         (Xrvlat)
+   ) decoder_i (
+     .cheriot_enable_i(cheriot_enable_i),
+ 
+@@ -499,6 +502,7 @@ module ibex_id_stage import ibex_cheriot_pkg::*; #(
+     .instr_rdata_i      (instr_rdata_i),
+     .instr_rdata_alu_i  (instr_rdata_alu_i),
+     .illegal_c_insn_i   (illegal_c_insn_i),
++    .instr_fused_i      (instr_fused_i),
+ 
+     // immediates
+     .imm_a_mux_sel_o(imm_a_mux_sel),
+@@ -745,7 +749,9 @@ module ibex_id_stage import ibex_cheriot_pkg::*; #(
+                        (((BaseIsa == BaseIsaRV32IorCHERIoT) & (cheriot_enable_i == IbexMuBiOn)) ?
+                         instr_first_cycle : instr_id_done_o);
+ 
+-  assign alu_operator_ex_o           = alu_operator;
++  // rv-latent-isa: the second half of a split (misaligned) access is addr_last + 4, a plain add. Without
++  // this a scaled indexed load (ALU_SH{k}ADD) would shift addr_last again. A no-op for every other access.
++  assign alu_operator_ex_o           = lsu_addr_incr_req_i ? ALU_ADD : alu_operator;
+   assign alu_operand_a_ex_o          = alu_operand_a;
+   assign alu_operand_b_ex_o          = alu_operand_b;
+ 
+diff --git a/rtl/ibex_if_stage.sv b/rtl/ibex_if_stage.sv
+index 1da4c22..39c9fc3 100644
+--- a/rtl/ibex_if_stage.sv
++++ b/rtl/ibex_if_stage.sv
+@@ -33,7 +33,8 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   parameter bit          BranchPredictor      = 1'b0,
+   parameter bit          MemECC               = 1'b0,
+   parameter int unsigned MemDataWidth         = MemECC ? 32 + 7 : 32,
+-  parameter bit          RV32E                = 1'b0
++  parameter bit          RV32E                = 1'b0,
++  parameter int unsigned Xrvlat               = 0     // rv-latent-isa (ibex_pkg::Xrvlat*)
+ ) (
+   input  logic                         clk_i,
+   input  logic                         rst_ni,
+@@ -88,6 +89,7 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   output logic                        instr_fetch_err_plus2_o,  // bus error misaligned
+   output logic                        illegal_c_insn_id_o,      // compressed decoder thinks this
+                                                                 // is an invalid instr
++  output logic                        instr_fused_id_o,         // rv-latent-isa: ID holds a pair
+   output logic                        instr_fetch_cheriot_acc_vio_o,
+   output logic                        instr_fetch_cheriot_bound_vio_o,
+   output logic                        dummy_instr_id_o,         // Instruction is a dummy
+@@ -181,6 +183,15 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   logic              illegal_c_instr_out;
+   logic              instr_err_out;
+ 
++  // rv-latent-isa decoder fusion (docs/isa_ext.md, "Fusion route"). Supported on the prefetch
++  // buffer path only: no ICache, no branch predictor, no dummy instructions, no Zcmp.
++  localparam bit Fusion = ((Xrvlat & XrvlatFuse) != 0) && !ICache && !BranchPredictor &&
++                          !DummyInstructions && (RV32ZC inside {RV32Zca, RV32ZcaZcb});
++  logic              fetch_next_valid;
++  logic       [31:0] fetch_next_rdata;
++  logic              fuse_now;
++  logic       [31:0] instr_fused;
++
+   logic              predict_branch_taken;
+   logic       [31:0] predict_branch_pc;
+ 
+@@ -298,6 +309,8 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+ 
+   if (ICache) begin : gen_icache
+     // Full I-Cache option
++    assign fetch_next_valid = 1'b0;   // rv-latent-isa: no fusion lookahead with the ICache
++    assign fetch_next_rdata = '0;
+     ibex_icache #(
+       .ICacheECC       (ICacheECC),
+       .ResetAll        (ResetAll),
+@@ -349,7 +362,8 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   end else begin : gen_prefetch_buffer
+     // prefetch buffer, caches a fixed number of instructions
+     ibex_prefetch_buffer #(
+-      .ResetAll        (ResetAll)
++      .ResetAll        (ResetAll),
++      .Fusion          (Fusion)
+     ) prefetch_buffer_i (
+         .clk_i               ( clk_i                      ),
+         .rst_ni              ( rst_ni                     ),
+@@ -366,6 +380,10 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+         .err_o               ( fetch_err                  ),
+         .err_plus2_o         ( fetch_err_plus2            ),
+ 
++        .next_valid_o        ( fetch_next_valid           ),
++        .next_rdata_o        ( fetch_next_rdata           ),
++        .fuse_i              ( fuse_now                   ),
++
+         .cheriot_force_uc_i  ( cheriot_force_uc           ),
+ 
+         .instr_req_o         ( instr_req_o                ),
+@@ -501,6 +519,76 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .illegal_instr_o  (illegal_c_insn)
+   );
+ 
++  ////////////////////////////////////////
++  // rv-latent-isa decoder fusion       //
++  ////////////////////////////////////////
++  // The head instruction (instr_decompressed) and the one after it (from the FIFO lookahead,
++  // expanded by a second compressed decoder) are matched against the two frozen pattern families of
++  // docs/isa_ext.md. On a match the IF stage hands ID one instruction that does the work of both,
++  // in the internal encoding of the equivalent new instruction, and the FIFO pops both:
++  //   slli X,A,k ; add X,X,B  (or add X,B,X), k in 1..3, X != 0, B != X, B != 0  ->  sh{k}add X,A,B
++  //   add X,A,B ; lw/lbu X,0(X), X != 0, A != 0, B != 0                           ->  l{w,bu}.idx X,A,B
++  // The pair is atomic: an interrupt or a load fault is taken at the first instruction's PC with
++  // neither instruction's result written, so re-executing from mepc is equivalent.
++  if (Fusion) begin : g_fusion
++    logic [31:0] i1, i2;
++    logic        illegal_c2;
++    logic        i1_slli, i1_add, i2_add, i2_ld;
++    logic [4:0]  x, b;
++    logic        m_shadd, m_idx;
++
++    ibex_compressed_decoder #(
++      .RV32ZC   (RV32ZC),
++      .ResetAll (ResetAll),
++      .BaseIsa  (BaseIsa)
++    ) fuse_c_decoder_i (
++      .clk_i            (clk_i),
++      .rst_ni           (rst_ni),
++      .valid_i          (1'b0),
++      .id_in_ready_i    (1'b0),
++      .instr_i          (fetch_next_rdata),
++      .cheriot_enable_i (cheriot_enable_i),
++      .instr_o          (i2),
++      .is_compressed_o  (),
++      .gets_expanded_o  (),
++      .flush_expanded_i (1'b0),
++      .illegal_instr_o  (illegal_c2)
++    );
++
++    assign i1 = instr_decompressed;
++    assign x  = i1[11:7];
++    assign i1_slli = (i1[6:0] == OPCODE_OP_IMM) & (i1[14:12] == 3'b001) & (i1[31:25] == 7'b0) &
++                     (i1[24:22] == 3'b0) & (i1[21:20] != 2'b00);                  // shamt 1..3
++    // An add with an x0 operand is a move (c.mv expands to add rd,x0,rs2); the rewriter sees it as
++    // `mv` and leaves it alone, so fusion excludes it too and both routes cover the same sites.
++    assign i1_add  = (i1[6:0] == OPCODE_OP) & (i1[14:12] == 3'b000) & (i1[31:25] == 7'b0) &
++                     (i1[19:15] != 5'b0) & (i1[24:20] != 5'b0);
++    assign i2_add  = (i2[6:0] == OPCODE_OP) & (i2[14:12] == 3'b000) & (i2[31:25] == 7'b0) &
++                     (i2[19:15] != 5'b0) & (i2[24:20] != 5'b0);
++    assign i2_ld   = (i2[6:0] == OPCODE_LOAD) & ((i2[14:12] == 3'b010) | (i2[14:12] == 3'b100)) &
++                     (i2[31:20] == 12'b0);                                       // offset 0
++    // add X,X,B or add X,B,X with B != X
++    assign b       = (i2[19:15] == x) ? i2[24:20] : i2[19:15];
++    assign m_shadd = i1_slli & i2_add & (i2[11:7] == x) & (b != x) &
++                     ((i2[19:15] == x) | (i2[24:20] == x));
++    assign m_idx   = i1_add & i2_ld & (i2[11:7] == x) & (i2[19:15] == x);
++
++    assign fuse_now = (m_shadd | m_idx) & (x != 5'b0) & fetch_valid & fetch_next_valid &
++                      ~if_instr_err & ~illegal_c_insn & ~illegal_c2 &
++                      (instr_gets_expanded == INSTR_NOT_EXPANDED);
++    //                 funct7       rs2       rs1        funct3            rd  opcode
++    assign instr_fused = m_shadd ?
++        {7'b001_0000, b,         i1[19:15], i1[21:20], 1'b0, x, OPCODE_OP} :     // sh{k}add
++        {7'b000_0000, i1[24:20], i1[19:15], i2[14:12],       x, OPCODE_CUSTOM0}; // l{w,bu}.idx
++  end else begin : g_no_fusion
++    logic        unused_fetch_next_valid;
++    logic [31:0] unused_fetch_next_rdata;
++    assign unused_fetch_next_valid = fetch_next_valid;
++    assign unused_fetch_next_rdata = fetch_next_rdata;
++    assign fuse_now    = 1'b0;
++    assign instr_fused = '0;
++  end
++
+   // Debug entry must not split a Zcmp sequence, nor an interrupt its committing micro-ops: the
+   // handler returns to the start of the instruction.
+   `ASSERT(NoDebugEntryInZcmpSequence,
+@@ -595,8 +683,8 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     assign unused_dummy_mask       = dummy_instr_mask_i;
+     assign unused_dummy_seed_en    = dummy_instr_seed_en_i;
+     assign unused_dummy_seed       = dummy_instr_seed_i;
+-    assign instr_out               = instr_decompressed;
+-    assign instr_is_compressed_out = instr_is_compressed;
++    assign instr_out               = fuse_now ? instr_fused : instr_decompressed;
++    assign instr_is_compressed_out = instr_is_compressed & ~fuse_now;
+     assign instr_gets_expanded_out = instr_gets_expanded;
+     assign illegal_c_instr_out     = illegal_c_insn;
+     assign instr_err_out           = if_instr_err;
+@@ -640,6 +728,7 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+         instr_gets_expanded_id_o        <= INSTR_NOT_EXPANDED;
+         instr_expanded_id_o             <= '0;
+         illegal_c_insn_id_o             <= '0;
++        instr_fused_id_o                <= '0;
+         pc_id_o                         <= '0;
+       end else if (if_id_pipe_reg_we) begin
+         instr_rdata_id_o                <= instr_out;
+@@ -652,6 +741,7 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+         instr_gets_expanded_id_o        <= instr_gets_expanded_out;
+         instr_expanded_id_o             <= if_instr_rdata[15:0];
+         illegal_c_insn_id_o             <= illegal_c_instr_out;
++        instr_fused_id_o                <= fuse_now;
+         pc_id_o                         <= pc_if_o;
+       end
+     end
+@@ -668,6 +758,7 @@ module ibex_if_stage import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+         instr_gets_expanded_id_o        <= instr_gets_expanded_out;
+         instr_expanded_id_o             <= if_instr_rdata[15:0];
+         illegal_c_insn_id_o             <= illegal_c_instr_out;
++        instr_fused_id_o                <= fuse_now;
+         pc_id_o                         <= pc_if_o;
+       end
+     end
+diff --git a/rtl/ibex_lockstep.sv b/rtl/ibex_lockstep.sv
+index 4bfd2cf..b64428a 100644
+--- a/rtl/ibex_lockstep.sv
++++ b/rtl/ibex_lockstep.sv
+@@ -53,7 +53,8 @@ module ibex_lockstep import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   // mvendorid: encoding of manufacturer/provider
+   parameter logic [31:0]            CsrMvendorId                = 32'b0,
+   // marchid: encoding of base microarchitecture
+-  parameter logic [31:0]            CsrMimpId                   = 32'b0
++  parameter logic [31:0]            CsrMimpId                   = 32'b0,
++  parameter int unsigned            Xrvlat                      = 0
+ ) (
+   input  logic                         clk_i,
+   input  logic                         rst_ni,
+@@ -484,7 +485,8 @@ module ibex_lockstep import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .DmExceptionAddr      ( DmExceptionAddr      ),
+     .CsrMvendorId         ( CsrMvendorId         ),
+     .CsrMimpId            ( CsrMimpId            ),
+-    .BaseIsa              ( BaseIsa              )
++    .BaseIsa              ( BaseIsa              ),
++    .Xrvlat               ( Xrvlat               )
+   ) u_shadow_core (
+     .clk_i               (clk_i),
+     .rst_ni              (rst_shadow_n),
+diff --git a/rtl/ibex_pkg.sv b/rtl/ibex_pkg.sv
+index 5fa205f..519fc94 100644
+--- a/rtl/ibex_pkg.sv
++++ b/rtl/ibex_pkg.sv
+@@ -81,9 +81,20 @@ package ibex_pkg;
+     OPCODE_JAL      = 7'h6f,
+     OPCODE_SYSTEM   = 7'h73,
+     OPCODE_CHERI    = 7'h5b,
+-    OPCODE_AUICGP   = 7'h7b
++    OPCODE_AUICGP   = 7'h7b,
++    OPCODE_CUSTOM0  = 7'h0b   // rv-latent-isa: l{b,h,w,bu,hu}.idx (docs/isa_ext.md)
+   } opcode_e;
+ 
++  // rv-latent-isa extensions (docs/isa_ext.md), a bit mask passed as parameter Xrvlat:
++  //   XrvlatZba  Zba sh1add/sh2add/sh3add only (the shift-add datapath without the rest of RV32B)
++  //   XrvlatIdx  custom-0 indexed loads l{b,h,w,bu,hu}.idx, address (rs1 << k) + rs2, k = inst[27:26]
++  //   XrvlatFuse decoder fusion of slli;add -> sh{k}add and add;l{w,bu} 0(x) -> l{w,bu}.idx in the
++  //              IF stage. Binaries are unchanged; the fused forms are internal and stay illegal as
++  //              architectural instructions unless XrvlatZba / XrvlatIdx are also set.
++  localparam int unsigned XrvlatZba  = 32'd1;
++  localparam int unsigned XrvlatIdx  = 32'd2;
++  localparam int unsigned XrvlatFuse = 32'd4;
++
+ 
+   ////////////////////
+   // ALU operations //
+diff --git a/rtl/ibex_prefetch_buffer.sv b/rtl/ibex_prefetch_buffer.sv
+index 716f9d2..922bb2a 100644
+--- a/rtl/ibex_prefetch_buffer.sv
++++ b/rtl/ibex_prefetch_buffer.sv
+@@ -10,7 +10,8 @@
+  * paths to the instruction cache.
+  */
+ module ibex_prefetch_buffer #(
+-  parameter bit ResetAll        = 1'b0
++  parameter bit ResetAll        = 1'b0,
++  parameter bit Fusion          = 1'b0    // rv-latent-isa
+ ) (
+   input  logic        clk_i,
+   input  logic        rst_ni,
+@@ -27,6 +28,11 @@ module ibex_prefetch_buffer #(
+   output logic        err_o,
+   output logic        err_plus2_o,
+ 
++  // rv-latent-isa fusion: the instruction after the head, and consume both
++  output logic        next_valid_o,
++  output logic [31:0] next_rdata_o,
++  input  logic        fuse_i,
++
+   input  logic        cheriot_force_uc_i,
+ 
+   // goes to instruction memory / instruction cache
+@@ -89,7 +95,8 @@ module ibex_prefetch_buffer #(
+ 
+   ibex_fetch_fifo #(
+     .NUM_REQS (NUM_REQS),
+-    .ResetAll (ResetAll)
++    .ResetAll (ResetAll),
++    .Fusion   (Fusion)
+   ) fifo_i (
+       .clk_i                 ( clk_i              ),
+       .rst_ni                ( rst_ni             ),
+@@ -108,7 +115,10 @@ module ibex_prefetch_buffer #(
+       .out_rdata_o           ( rdata_o            ),
+       .out_addr_o            ( addr_o             ),
+       .out_err_o             ( err_o              ),
+-      .out_err_plus2_o       ( err_plus2_o        )
++      .out_err_plus2_o       ( err_plus2_o        ),
++      .out_next_valid_o      ( next_valid_o       ),
++      .out_next_rdata_o      ( next_rdata_o       ),
++      .out_fuse_i            ( fuse_i             )
+   );
+ 
+   //////////////
+diff --git a/rtl/ibex_top.sv b/rtl/ibex_top.sv
+index a1d9b43..fd08f00 100644
+--- a/rtl/ibex_top.sv
++++ b/rtl/ibex_top.sv
+@@ -60,7 +60,8 @@ module ibex_top import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   // 0 indicates this field is not implemented. Ibex implementers may wish to indicate an
+   // RTL/netlist version here using their own unique encoding (e.g. 32 bits of the git hash of the
+   // implemented commit).
+-  parameter logic [31:0]            CsrMimpId                    = 32'b0
++  parameter logic [31:0]            CsrMimpId                    = 32'b0,
++  parameter int unsigned            Xrvlat                       = 0    // rv-latent-isa
+ ) (
+   // Clock and Reset
+   input  logic                                                         clk_i,
+@@ -406,7 +407,8 @@ module ibex_top import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .DmExceptionAddr      (DmExceptionAddr),
+     .CsrMvendorId         (CsrMvendorId),
+     .CsrMimpId            (CsrMimpId),
+-    .BaseIsa              (BaseIsa)
++    .BaseIsa              (BaseIsa),
++    .Xrvlat               (Xrvlat)
+   ) u_ibex_core (
+     .clk_i(clk),
+     .rst_ni,
+@@ -1154,7 +1156,8 @@ module ibex_top import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+       .DmExceptionAddr      (DmExceptionAddr),
+       .CsrMvendorId         (CsrMvendorId),
+       .CsrMimpId            (CsrMimpId),
+-      .BaseIsa              (BaseIsa)
++      .BaseIsa              (BaseIsa),
++      .Xrvlat               (Xrvlat)
+     ) u_ibex_lockstep (
+       .clk_i                    (clk),
+       .rst_ni                   (rst_ni),
+diff --git a/rtl/ibex_top_tracing.sv b/rtl/ibex_top_tracing.sv
+index df76cba..40d62a2 100644
+--- a/rtl/ibex_top_tracing.sv
++++ b/rtl/ibex_top_tracing.sv
+@@ -39,7 +39,8 @@ module ibex_top_tracing import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+   parameter int unsigned DmHaltAddr                = 32'h1A110800,
+   parameter int unsigned DmExceptionAddr           = 32'h1A110808,
+   parameter int unsigned CheriotRevBitmapAddrWidth = 32'd11,
+-  parameter int unsigned CheriotRevBitmapBaseAddr  = 32'h0
++  parameter int unsigned CheriotRevBitmapBaseAddr  = 32'h0,
++  parameter int unsigned Xrvlat                    = 0    // rv-latent-isa
+ ) (
+   // Clock and Reset
+   input  logic                                                         clk_i,
+@@ -252,7 +253,8 @@ module ibex_top_tracing import ibex_pkg::*; import ibex_cheriot_pkg::*; #(
+     .DmHaltAddr                ( DmHaltAddr                ),
+     .DmExceptionAddr           ( DmExceptionAddr           ),
+     .CheriotRevBitmapAddrWidth ( CheriotRevBitmapAddrWidth ),
+-    .CheriotRevBitmapBaseAddr  ( CheriotRevBitmapBaseAddr  )
++    .CheriotRevBitmapBaseAddr  ( CheriotRevBitmapBaseAddr  ),
++    .Xrvlat                    ( Xrvlat                    )
+   ) u_ibex_top (
+     .clk_i,
+     .rst_ni,
+diff --git a/rtl/ibex_tracer.sv b/rtl/ibex_tracer.sv
+index 998b78c..cb33aff 100644
+--- a/rtl/ibex_tracer.sv
++++ b/rtl/ibex_tracer.sv
+@@ -1323,6 +1323,12 @@ module ibex_tracer import ibex_cheriot_pkg::*; import ibex_pkg::*; (
+         INSN_SH1ADD:     decode_r_insn("sh1add");
+         INSN_SH2ADD:     decode_r_insn("sh2add");
+         INSN_SH3ADD:     decode_r_insn("sh3add");
++        // rv-latent-isa
++        INSN_LBIDX:      begin decode_r_insn("lb.idx");  data_accessed = RS1 | RS2 | RD | MEM; end
++        INSN_LHIDX:      begin decode_r_insn("lh.idx");  data_accessed = RS1 | RS2 | RD | MEM; end
++        INSN_LWIDX:      begin decode_r_insn("lw.idx");  data_accessed = RS1 | RS2 | RD | MEM; end
++        INSN_LBUIDX:     begin decode_r_insn("lbu.idx"); data_accessed = RS1 | RS2 | RD | MEM; end
++        INSN_LHUIDX:     begin decode_r_insn("lhu.idx"); data_accessed = RS1 | RS2 | RD | MEM; end
+         // RV32B - ZBB
+         INSN_RORI:       decode_i_shift_insn("rori");
+         INSN_ROL:        decode_r_insn("rol");
+diff --git a/rtl/ibex_tracer_pkg.sv b/rtl/ibex_tracer_pkg.sv
+index e4069e2..278ab13 100644
+--- a/rtl/ibex_tracer_pkg.sv
++++ b/rtl/ibex_tracer_pkg.sv
+@@ -76,6 +76,12 @@ package ibex_tracer_pkg;
+   parameter logic [31:0] INSN_SH1ADD = { 7'b0010000, 10'h?, 3'b010, 5'h?, {OPCODE_OP} };
+   parameter logic [31:0] INSN_SH2ADD = { 7'b0010000, 10'h?, 3'b100, 5'h?, {OPCODE_OP} };
+   parameter logic [31:0] INSN_SH3ADD = { 7'b0010000, 10'h?, 3'b110, 5'h?, {OPCODE_OP} };
++  // rv-latent-isa custom-0 indexed loads (docs/isa_ext.md), any scale (funct7 = 0000 k1 k0 0)
++  parameter logic [31:0] INSN_LBIDX  = { 7'b0000??0, 10'h?, 3'b000, 5'h?, {OPCODE_CUSTOM0} };
++  parameter logic [31:0] INSN_LHIDX  = { 7'b0000??0, 10'h?, 3'b001, 5'h?, {OPCODE_CUSTOM0} };
++  parameter logic [31:0] INSN_LWIDX  = { 7'b0000??0, 10'h?, 3'b010, 5'h?, {OPCODE_CUSTOM0} };
++  parameter logic [31:0] INSN_LBUIDX = { 7'b0000??0, 10'h?, 3'b100, 5'h?, {OPCODE_CUSTOM0} };
++  parameter logic [31:0] INSN_LHUIDX = { 7'b0000??0, 10'h?, 3'b101, 5'h?, {OPCODE_CUSTOM0} };
+ 
+   // ZBB
+   // Only log2(XLEN) bits of the immediate are used. For RV32, this means only the bits in

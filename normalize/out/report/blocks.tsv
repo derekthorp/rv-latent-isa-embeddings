@@ -1,0 +1,10 @@
+stat	value
+blocks	3090809.0
+executed_blocks	630511.0
+median_insns	3.0
+p90_insns	8.0
+frac_len1	0.19421775981628112
+frac_len2	0.2255516274218174
+frac_len3	0.15831389128218534
+frac_len4plus	0.42191672147971615
+raw_nonuniform_executed	1341.0

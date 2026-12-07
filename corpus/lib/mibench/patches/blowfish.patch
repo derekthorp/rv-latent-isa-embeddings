@@ -1,0 +1,33 @@
+--- a/security/blowfish/bf.c
++++ b/security/blowfish/bf.c
+@@ -1,11 +1,12 @@
+ #include <stdio.h>
++#include <string.h>  /* MiBench port: for memset */
+ #include "blowfish.h"
+ 
+ int
+ main(int argc, char *argv[])
+ {
+ 	BF_KEY key;
+-	unsigned char ukey[8];
++	unsigned char ukey[32];  /* MiBench port: was [8]; argv[4] holds up to 32 key bytes (stack overflow). BF_set_key still uses the first 8 */
+ 	unsigned char indata[40],outdata[40],ivec[8];
+ 	int num;
+ 	int by=0,i=0;
+@@ -51,6 +52,7 @@
+ }
+ 
+ BF_set_key(&key,8,ukey);
++memset(ivec,0,sizeof ivec); num=0;  /* MiBench port: were read uninitialized (output then depended on stack contents) */
+ 
+ if(*cp)
+ {
+@@ -90,7 +92,7 @@
+ close(fp);
+ close(fp2);
+ 
+-exit(1);
++exit(0);  /* MiBench port: was exit(1) on success */
+ }
+ 
+ 

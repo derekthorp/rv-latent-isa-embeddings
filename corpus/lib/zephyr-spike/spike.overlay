@@ -1,0 +1,5 @@
+/* Drop A/F/D from the advertised ISA so Zephyr's Kconfig derives rv32imc_zicsr_zifencei,
+ * matching the corpus target (rv32imc); kernel atomics then use the C fallback. */
+&{/cpus/cpu@0} {
+	riscv,isa-extensions = "i", "m", "c", "zicsr", "zifencei";
+};

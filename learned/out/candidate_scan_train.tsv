@@ -1,0 +1,18 @@
+pattern	lib_dyn_pct	trim_dyn_pct	libs_executed	top_lib	top_lib_frac	robust	static_sites	route
+A1 shift-add k1-3 (built)	1.055	0.763	10	zlib	0.28	1	45153	Zba, built
+A2 add;lw/lbu 0 (built)	0.611	0.458	10	littlefs	0.25	1	23755	custom-0, built
+scaled indexed load slli;add;lw/lbu 0	0.891	0.650	10	zlib	0.27	1	9004	custom-0 lw.sidx: one result, AGU shift
+indexed load, other widths add;lh/lhu/lb 0	0.105	0.017	6	zlib	0.84	0	1121	custom-0, free funct3 codes
+indexed load with offset add;l* off!=0	0.221	0.166	10	zlib	0.25	1	13407	custom-0 with imm in funct7 (7 bits)
+wide shift-add k4-31	0.126	0.077	9	mbedtls	0.38	1	11825	custom-0 shNadd with shamt field
+zext.h slli16;srli16	0.108	0.075	10	picolibc	0.31	1	11452	Zbb zext.h
+sext.h slli16;srai16	0.033	0.014	9	mibench	0.56	1	2648	Zbb sext.h
+sext.b slli24;srai24	0.021	0.006	7	sqlite	0.74	0	2434	Zbb sext.b
+andn/orn xori-1;and/or	0.065	0.026	10	mbedtls	0.60	0	1548	Zbb andn/orn/xnor
+lui;addi (32-bit constant)	0.214	0.165	10	zephyr	0.23	1	51675	fusion only (needs 32-bit imm)
+auipc;addi (pc-relative address)	0.382	0.309	10	lua	0.19	1	200124	fusion only
+lui;load/store (absolute address)	0.047	0.000	1	zephyr	1.00	0	82	fusion only
+load-op lw;add/xor/or/and/sub	0.265	0.206	10	sqlite	0.22	1	19023	multi-cycle on Ibex (2 cycles)
+post-increment load l*;addi base	0.888	0.575	10	littlefs	0.35	1	14724	two results (2nd write port or 2 cycles)
+store with post-increment s*;addi base	1.057	0.736	10	littlefs	0.30	1	9830	custom: one result, one adder; not built
+mv;mv	1.059	0.831	10	littlefs	0.22	1	320192	two results

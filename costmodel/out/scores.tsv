@@ -1,0 +1,18 @@
+candidate	ibex2_pct	ibex2_rank	ibex3_pct	ibex3_rank	rocket_pct	rocket_rank	p470_pct	p470_rank	nanhu_pct	nanhu_rank
+A1 shift-add	0.7737	1	0.8608	1	0.7061	1	1.1621	1	1.1235	1
+A2 indexed load	0.6948	2	0.7827	2	0.6806	2	0.9979	2	0.8294	3
+A4 scaled indexed load	0.5809	3	0.6439	3	0.3838	3	0.8604	3	0.8512	2
+lui;addi	0.5319	4	0.5956	4	0.1620	4	0.3606	4	0.0982	5
+post-increment load	0.4432		0.5282		0.4643					
+mv;mv	0.3746		0.4313							
+post-increment store	0.1583		0.1807		0.1605					
+indexed load + offset	0.1253	5	0.1423	5	0.1482	5	0.1472	6	0.0704	7
+zext.h	0.1011	6	0.1213	6	0.0644	7	0.2147	5	0.3010	4
+sext.b	0.0999	7	0.1130	7	0.1145	6	0.0025	12	0.0027	11
+auipc;addi	0.0434	8	0.0508	8	0.0263	10	0.0623	7	0.0262	10
+load-op	0.0365		0.0411							
+shift-add, shift 4-31	0.0358	9	0.0412	9	0.0342	8	0.0341	10	0.0336	8
+sext.h	0.0309	10	0.0367	10	0.0211	12	0.0588	8	0.0746	6
+andn/orn/xnor	0.0244	11	0.0270	11	0.0326	9	0.0237	11	0.0008	12
+indexed lh/lhu/lb	0.0221	12	0.0258	12	0.0238	11	0.0357	9	0.0312	9
+lui;load/store	0.0000		0.0000							

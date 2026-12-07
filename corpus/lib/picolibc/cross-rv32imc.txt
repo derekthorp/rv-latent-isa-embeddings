@@ -1,0 +1,21 @@
+# Meson cross file: picolibc for rv32imc/ilp32 only (no multilib), riscv64-unknown-elf-gcc.
+[binaries]
+c = ['riscv64-unknown-elf-gcc', '-nostdlib', '-march=rv32imc', '-mabi=ilp32']
+ar = 'riscv64-unknown-elf-ar'
+as = 'riscv64-unknown-elf-as'
+strip = 'riscv64-unknown-elf-strip'
+nm = 'riscv64-unknown-elf-nm'
+
+[host_machine]
+system = 'none'
+cpu_family = 'riscv32'
+cpu = 'riscv'
+endian = 'little'
+
+[properties]
+skip_sanity_check = true
+# Only used for picolibc.ld, which the corpus does not use (pk loads the ELF at 0x10000).
+default_flash_addr = '0x00010000'
+default_flash_size = '0x00400000'
+default_ram_addr   = '0x00410000'
+default_ram_size   = '0x00200000'

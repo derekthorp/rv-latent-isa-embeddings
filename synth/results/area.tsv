@@ -1,0 +1,15 @@
+config	what	area_ge_mean	delta_ge_mean	delta_ge_min	delta_ge_max	delta_pct	area_ge@2000	area_ge@3000
+orig	unmodified Ibex, config small	30984.7	146.9	73.7	220.0	0.476	31118.3	30851.0
+x0	patched, all off (reference)	30837.8	0.0	0.0	0.0	0.000	30898.3	30777.3
+a2x0	pre-A4 patch, all off	31165.2	327.4	297.7	357.0	1.062	31255.3	31075.0
+x1	A1: Zba sh{1,2,3}add	31199.7	361.9	269.4	454.4	1.174	31352.7	31046.7
+a2x2	A2: lw.idx, lbu.idx	31022.3	184.5	54.0	315.0	0.598	31213.3	30831.3
+x2	A2 + A4: all widths, scaled	31302.8	465.1	416.7	513.4	1.508	31315.0	31290.7
+x3	new-instruction route (A1+A2+A4)	31198.8	361.1	331.7	390.4	1.171	31230.0	31167.7
+x4	decoder fusion (A1, A2)	31926.2	1088.4	1082.0	1094.7	3.529	31993.0	31859.3
+x7	both routes	31932.0	1094.2	1033.7	1154.7	3.548	31932.0	31932.0
+b1	scale: RV32B balanced	33189.7	2351.9	2219.0	2484.7	7.627	33383.0	32996.3
+b2	scale: RV32B full	36131.0	5293.2	5232.7	5353.7	17.165	36131.0	36131.0
+zc3	scale: Zcb + Zcmp	31938.7	1100.9	1067.4	1134.4	3.570	31965.7	31911.7
+wb-x0	3-stage (writeback), all off	31990.5	1152.7	1077.4	1228.0	3.738	32126.3	31854.7
+wb-x3	3-stage, new instructions	32258.7	268.1	170.0	366.3	0.838	32296.3	32221.0

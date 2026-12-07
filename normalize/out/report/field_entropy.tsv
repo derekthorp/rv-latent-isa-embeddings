@@ -1,0 +1,25 @@
+fmt	field	encoded_bits	n	H_static	H_dynamic
+R	opcode/mnemonic	7.0	251322	1.402	2.173
+R	rd	5.0	251322	3.823	3.806
+R	rs1	5.0	251322	2.657	3.762
+R	rs2	5.0	251322	4.206	4.169
+I	opcode/mnemonic	7.0	669130	2.173	2.815
+I	rd	5.0	669130	4.01	4.088
+I	rs1	5.0	669130	3.761	4.115
+I	imm	12.0	669130	6.453	4.957
+S	opcode/mnemonic	7.0	199673	0.569	1.009
+S	rs1	5.0	199673	2.89	2.982
+S	rs2	5.0	199673	4.137	4.265
+S	imm	12.0	199673	5.375	5.055
+B	opcode/mnemonic	7.0	131921	2.058	2.381
+B	rs1	5.0	131921	3.613	3.683
+B	rs2	5.0	131921	2.704	3.445
+B	imm	13.0	131921	8.475	7.242
+U	opcode/mnemonic	7.0	56209	0.909	0.986
+U	rd	5.0	56209	3.256	3.299
+U	imm	20.0	56209	7.661	5.79
+J	opcode/mnemonic	7.0	136545	-0.0	-0.0
+J	rd	5.0	136545	0.962	0.965
+J	imm	21.0	136545	14.138	9.817
+ALL	whole instruction (unigram)	32.0	1446770	14.359	12.078
+ALL	whole instruction, bits actually encoded (RVC mix)	22.72	1446770		

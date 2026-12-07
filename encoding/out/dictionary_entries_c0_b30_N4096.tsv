@@ -1,0 +1,4097 @@
+key	width	n_roles	n_imm	codebytes	train_saving
+sw x0>[r0+#] ; sw x0>[r0+#]	6	1	2	4	4844
+slli r0,#>r1 ; add r1,r2>r1	3	3	1	4	3980
+slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1	4	2	2	4	3288
+add r0,r1>r2 ; lbu [r2+#]>r2	3	3	1	4	2868
+slli r0,#>r0 ; add r0,r1>r0 ; lw [r0+#]>r0	4	2	2	4	2762
+add r0,r1>r0 ; lbu [r0+#]>r0	8	2	1	4	2610
+addi x0,#>r0 ; addi x0,#>r1 ; addi x0,#>r2	1	3	3	4	2498
+sub r0,r1>r1 ; lbu [r1+#]>r1	1	2	1	4	2484
+slli r0,#>r1 ; add r0,r1>r1	5	2	1	4	2354
+sw r0>[r1+#] ; lw [r0+#]>r2	1	3	2	4	2318
+lw [r0+#]>r1 ; sw r1>[r2+#]	1	3	2	4	2256
+lw [r0+#]>r0 ; sw r0>[r1+#] ; lw [r2+#]>r0	1	3	3	4	1998
+sb x0>[r0+#] ; sb x0>[r0+#]	6	1	2	4	1944
+lw [r0+#]>r1 ; addi r1,#>r1 ; sw r1>[r0+#]	2	2	3	4	1898
+sb x0>[r0+#] ; sb x0>[r0+#] ; sb x0>[r0+#]	4	1	3	4	1800
+lbu [r0+#]>r1 ; addi r0,#>r0	4	2	2	4	1716
+sw r0>[r0+#] ; sw r0>[r0+#]	6	1	2	4	1712
+sw r0>[r1+#] ; sw r0>[r2+#]	1	3	2	4	1656
+sw r0>[r1+#] ; lw [r2+#]>r0	1	3	2	4	1582
+add r0,r1>r0 ; lw [r0+#]>r2	3	3	1	4	1544
+sltiu r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r0	4	2	2	4	1364
+add r0,r1>r0 ; lbu [r0+#]>r2	3	3	1	4	1362
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; add r1,r2>r1	1	3	1	4	1344
+sltiu r0,#>r0 ; sltiu r1,#>r1	4	2	2	4	1340
+addi r0,#>r1 ; sltu r1,r0>r0	8	2	1	4	1284
+slli r0,#>r1 ; add r1,r2>r2	3	3	1	4	1258
+add r0,r1>r0 ; lw [r0+#]>r0 ; add r0,r1>r0 ; jalr r0,#>x0	1	2	2	4	1168
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; sub r0,r2>r2 ; lbu [r2+#]>r2	1	3	2	4	1152
+sltu r0,r1>r1 ; add r1,r2>r1	0	3	0	4	1110
+sw r0>[r1+#] ; lw [r2+#]>r1	1	3	2	4	1040
+addi r0,#>r0 ; sw r0>[r1+#]	4	2	2	4	1038
+slli r0,#>r0 ; add r0,r1>r0 ; lw [r0+#]>r0 ; add r0,r1>r0	3	2	2	4	996
+addi r0,#>r1 ; sltu r1,r0>r2	3	3	1	4	968
+sw r0>[r1+#] ; lw [r2+#]>r2 ; sw r2>[r0+#]	1	3	3	4	916
+addi x0,#>x0 ; addi x0,#>x0 ; addi x0,#>x0 ; addi x0,#>x0	1	0	4	4	912
+addi x0,#>r0 ; mul r0,r1>r1	8	2	1	4	900
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; sub r0,r2>r2	1	3	1	4	872
+add r0,r1>r2 ; sltu r2,r0>r0	0	3	0	4	864
+lbu [r0+#]>r0 ; sub r1,r2>r2 ; lbu [r2+#]>r2	1	3	2	4	848
+sb x0>[r0+#] ; sw r0>[r0+#]	6	1	2	4	816
+add r0,r1>r0 ; sltu r0,r1>r1	0	2	0	4	812
+add r0,r1>r0 ; sb r2>[r0+#]	3	3	1	4	806
+addi x0,#>r0 ; mul r0,r1>r0	8	2	1	4	800
+addi r0,#>r1 ; sltu r1,r0>r0 ; add r0,r2>r0	3	3	1	4	786
+sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	0	2	0	4	780
+sltu x0,r0>r0 ; sltu x0,r1>r1	0	2	0	4	772
+add r0,r1>r0 ; lbu [r2+#]>r1	3	3	1	4	762
+lbu [r0+#]>r1 ; sub r2,r1>r1	3	3	1	4	756
+add r0,r1>r0 ; lw [r0+#]>r0 ; sw r0>[r2+#]	1	3	2	4	726
+andi r0,#>r0 ; csrrs mstatus,r0>x0	5	1	1	4	706
+add r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r2	3	3	1	4	698
+lbu [r0+#]>r0 ; andi r0,#>r0	6	1	2	4	688
+sb x0>[r0+#] ; sb x0>[r0+#] ; sb x0>[r0+#] ; sb x0>[r0+#]	3	1	4	4	684
+mul r0,r1>r0 ; add r0,r2>r0	0	3	0	4	662
+slli r0,#>r0 ; srli r0,#>r0	6	1	2	4	656
+lw [r0+#]>r0 ; sw r0>[r1+#] ; lw [r2+#]>r1	1	3	3	4	644
+mv r0>r1 ; sw r0>[r2+#]	3	3	1	4	630
+lbu [r0+#]>r0 ; sub r1,r2>r2	3	3	1	4	620
+add r0,r1>r0 ; lbu [r2+#]>r2	3	3	1	4	606
+addi x0,#>r0 ; lw [r1+#]>r2	1	3	2	4	600
+lw [r0+#]>r0 ; add r0,r1>r0 ; jalr r0,#>x0	1	2	2	4	594
+lbu [r0+#]>r0 ; add r0,r1>r0	8	2	1	4	594
+add r0,r1>r0 ; sw r2>[r0+#]	3	3	1	4	592
+addi r0,#>r1 ; sltu x0,r1>r1	8	2	1	4	592
+lbu [r0+#]>r0 ; lbu [r1+#]>r1	4	2	2	4	564
+add r0,r1>r0 ; lw [r0+#]>r0	8	2	1	4	560
+add r0,r1>r0 ; lw [r0+#]>r0 ; lw [r2+#]>r2	1	3	2	4	560
+sltiu r0,#>r0 ; or r0,r1>r1	5	2	1	4	558
+add r0,r1>r0 ; lbu [r0+#]>r1	8	2	1	4	556
+add r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r0	3	3	1	4	556
+sw r0>[r1+#] ; lw [r2+#]>r2	1	3	2	4	542
+addi x0,#>r0 ; addi x0,#>r1	4	2	2	4	540
+add r0,r1>r0 ; sb x0>[r0+#]	8	2	1	4	534
+sw r0>[r0+#] ; sw r0>[r1+#] ; sw r0>[r2+#]	1	3	3	4	530
+sub r0,r1>r2 ; sltu r0,r2>r0	0	3	0	4	520
+lbu [r0+#]>r0 ; sub r1,r0>r0 ; lbu [r0+#]>r0	4	2	2	4	520
+sw r0>[r0+#] ; sw r0>[r1+#]	4	2	2	4	518
+addi x0,#>r0 ; sll r0,r1>r0	8	2	1	4	508
+sw r0>[r0+#] ; sb x0>[r0+#]	6	1	2	4	494
+sub x0,r0>r0 ; andi r0,#>r0	12	1	1	4	492
+xor r0,r1>r0 ; add r0,r2>r0	0	3	0	4	490
+sltu x0,r0>r0 ; sub x0,r0>r0	0	1	0	4	476
+sltu x0,r0>r1 ; sub x0,r0>r0 ; sub x0,r2>r2 ; sub r2,r1>r2	0	3	0	4	476
+sltiu r0,#>r0 ; or r0,r1>r0	5	2	1	4	470
+addi x0,#>r0 ; bne r1,r0	4	2	2	4	468
+mv r0>r1 ; jal >x0	8	2	1	4	468
+xor r0,r1>r0 ; xor r0,r2>r0	0	3	0	4	458
+lw [r0+#]>r1 ; addi r1,#>r1	4	2	2	4	456
+lw [r0+#]>r1 ; addi r1,#>r2 ; sw r2>[r0+#]	1	3	3	4	456
+lw [r0+#]>r1 ; addi r0,#>r0	4	2	2	4	454
+slli r0,#>r0 ; add r0,r1>r2	3	3	1	4	448
+add r0,r1>r0 ; add r1,r2>r2 ; lw [r0+#]>r0 ; lw [r2+#]>r2	1	3	2	4	444
+add r0,r1>r0 ; srli r0,#>r1	6	2	1	4	442
+sltiu r0,#>r0 ; sltiu r1,#>r1 ; and r0,r1>r0	2	2	2	4	440
+sltiu r0,#>r0 ; and r0,r1>r0	6	2	1	4	438
+addi r0,#>r1 ; sltiu r1,#>r1	4	2	2	4	432
+addi x0,#>r0 ; sub r0,r1>r0	8	2	1	4	428
+addi x0,#>r0 ; mv r1>r2	3	3	1	4	426
+addi r0,#>r0 ; sltu x0,r0>r0	12	1	1	4	408
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1	0	3	0	4	404
+lw [r0+#]>r0 ; lw [r1+#]>r2	1	3	2	4	402
+sub r0,r1>r1 ; lbu [r1+#]>r2	1	3	1	4	400
+sltiu r0,#>r0 ; sub x0,r0>r0	8	1	1	4	396
+lw [r0+#]>r0 ; xor r1,r2>r1	1	3	1	4	392
+sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0 ; bne r0,x0	8	2	1	4	390
+lbu [r0+#]>r0 ; sub r1,r0>r0	5	2	1	4	388
+sub r0,r1>r1 ; sltu r0,r1>r0	0	2	0	4	384
+xori r0,#>r0 ; and r0,r1>r0	6	2	1	4	380
+srli r0,#>r1 ; sub x0,r0>r0 ; sub x0,r1>r1	2	2	1	4	376
+lbu [r0+#]>r1 ; mv r0>r2	3	3	1	4	374
+addi r0,#>r0 ; add r0,r1>r2	3	3	1	4	374
+ori r0,#>r0 ; sb r0>[r1+#]	4	2	2	4	372
+sb r0>[r1+#] ; sb r0>[r1+#]	4	2	2	4	372
+sb r0>[r1+#] ; addi r1,#>r1	4	2	2	4	372
+lbu [r0+#]>r0 ; sb r0>[r1+#]	4	2	2	4	372
+lbu [r0+#]>r0 ; lbu [r1+#]>r2	1	3	2	4	372
+addi r0,#>r1 ; sw r1>[r2+#]	1	3	2	4	366
+add r0,r1>r0 ; addi r2,#>r1	3	3	1	4	366
+lw [r0+#]>r0 ; sw r0>[r1+#]	4	2	2	4	364
+lbu [r0+#]>r1 ; add r1,r2>r1	3	3	1	4	364
+sltu x0,r0>r1 ; sub x0,r2>r2 ; sub r2,r1>r2	0	3	0	4	360
+addi x0,#>r0 ; sw r0>[r1+#]	4	2	2	4	358
+addi x0,#>r0 ; beq r1,r0	4	2	2	4	356
+slli r0,#>r1 ; add r0,r1>r0 ; slli r0,#>r0	4	2	2	4	356
+slli r0,#>r1 ; add r0,r1>r0	6	2	1	4	352
+add r0,r1>r0 ; sltu r0,r1>r2	0	3	0	4	348
+lbu [r0+#]>r1 ; add r1,r2>r1 ; lbu [r1+#]>r1	1	3	2	4	348
+add r0,r1>r0 ; lw [r0+#]>r0 ; jalr r0,#>x0	1	2	2	4	348
+add r0,r1>r0 ; sw r0>[r2+#]	3	3	1	4	342
+sltiu r0,#>r0 ; sltu x0,r1>r1	4	2	1	4	340
+or r0,r1>r0 ; or r0,r2>r0	0	3	0	4	340
+xor r0,r1>r0 ; sb r0>[r2+#]	2	3	1	4	340
+add r0,r1>r0 ; sw x0>[r0+#]	7	2	1	4	336
+sub r0,r1>r0 ; sub r0,r2>r0	0	3	0	4	332
+slli r0,#>r0 ; xor r1,r2>r1	3	3	1	4	330
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; add r1,r2>r2	1	3	1	4	330
+sltu x0,r0>r0 ; sltu x0,r1>r2 ; and r0,r2>r2	0	3	0	4	328
+sw r0>[r1+#] ; slli r0,#>r0	3	2	2	4	326
+addi x0,#>r0 ; sb r0>[r1+#]	4	2	2	4	324
+addi r0,#>r0 ; lbu [r1+#]>r1	4	2	2	4	324
+sltu x0,r0>r0 ; and r0,r1>r0	0	2	0	4	322
+add r0,r1>r0 ; add r0,r2>r1	0	3	0	4	322
+addi x0,#>r0 ; sw x0>[r1+#]	4	2	2	4	318
+addi r0,#>r0 ; sltiu r0,#>r0	6	1	2	4	318
+xor r0,r1>r0 ; xor r0,r2>r2	0	3	0	4	318
+sltu r0,r1>r0 ; sub r2,r0>r2	0	3	0	4	314
+sub x0,r0>r0 ; sub x0,r1>r1 ; or r0,r1>r0 ; srai r0,#>r0	6	2	1	4	314
+lw [r0+#]>r0 ; lw [r1+#]>r1	4	2	2	4	312
+mv r0>r1 ; sw x0>[r0+#]	8	2	1	4	312
+add r0,r1>r0 ; lw [r0+#]>r1	8	2	1	4	310
+addi r0,#>r0 ; slli r0,#>r1	4	2	2	4	308
+addi r0,#>r1 ; sltu r1,r0>r0 ; add r0,r2>r2	3	3	1	4	306
+sltu x0,r0>r0 ; sub x0,r0>r0 ; andi r0,#>r0	11	1	1	4	304
+sltu x0,r0>r1 ; sub x0,r2>r2	0	3	0	4	304
+lbu [r0+#]>r1 ; lbu [r0+#]>r0	4	2	2	4	304
+addi r0,#>r1 ; slli r1,#>r1	4	2	2	4	302
+sltiu r0,#>r0 ; and r0,r1>r1	3	2	1	4	300
+or r0,r1>r0 ; sb r0>[r2+#]	3	3	1	4	298
+sub r0,r1>r0 ; mul r0,r2>r0	0	3	0	4	298
+csrrs mstatus,r0>x0 ; lw [sp+#]>ra	12	1	1	4	298
+addi x0,#>r0 ; sw r1>[r2+#]	1	3	2	4	294
+sltu r0,r1>r1 ; add r1,r2>r2	0	3	0	4	290
+addi r0,#>r0 ; lbu [r1+#]>r2	1	3	2	4	288
+and r0,r1>r0 ; or r0,r2>r0	0	3	0	4	288
+lbu [r0+#]>r1 ; sub r2,r1>r1 ; lbu [r1+#]>r1	1	3	2	4	288
+sltu x0,r0>r0 ; and r0,r1>r1	0	2	0	4	284
+sub r0,r1>r1 ; sltu r0,r1>r2	0	3	0	4	284
+add r0,r1>r0 ; slli r2,#>r2 ; add r1,r2>r2	3	3	1	4	284
+lw [r0+#]>r1 ; addi r1,#>r2	1	3	2	4	282
+slli r0,#>r0 ; or r0,r1>r0	6	2	1	4	282
+slli r0,#>r1 ; srli r1,#>r1	4	2	2	4	280
+addi r0,#>r0 ; sb r1>[r0+#]	4	2	2	4	280
+sub r0,r1>r2 ; sltiu r2,#>r2	2	3	1	4	280
+add r0,r1>r2 ; sb x0>[r2+#]	2	3	1	4	280
+add r0,r1>r0 ; lw [r0+#]>r2 ; add r1,r2>r2 ; jalr r2,#>x0	1	3	2	4	278
+andi r0,#>r0 ; or r0,r1>r1	8	2	1	4	278
+sub r0,r1>r0 ; sltiu r0,#>r0	4	2	1	4	274
+sll r0,r1>r0 ; or r0,r2>r2	0	3	0	4	274
+andi r0,#>r0 ; or r0,r1>r0	8	2	1	4	274
+lw [r0+#]>r1 ; lw [r1+#]>r1 ; jalr r1,#>ra	1	2	3	4	274
+lw [r0+#]>r0 ; sw r1>[r2+#]	1	3	2	4	270
+sw r0>[r0+#] ; lw [r1+#]>r2	1	3	2	4	270
+slli r0,#>r1 ; sub r1,r0>r1	5	2	1	4	268
+sltu x0,r0>r0 ; or r0,r1>r1	0	2	0	4	266
+add r0,r1>r0 ; xor r0,r2>r2	0	3	0	4	266
+lbu [r0+#]>r1 ; bne r1,x0	4	2	2	4	262
+add r0,r1>r0 ; lhu [r0+#]>r1	6	2	1	4	258
+andi r0,#>r0 ; ori r0,#>r0	6	1	2	4	254
+sltu x0,r0>r1 ; or r1,r2>r1	0	3	0	4	254
+mul r0,r1>r0 ; add r0,r2>r2	0	3	0	4	252
+sltiu r0,#>r0 ; sltu x0,r1>r2	2	3	1	4	252
+lw [r0+#]>r1 ; lbu [r1+#]>r2	1	3	2	4	252
+addi r0,#>r1 ; mv r0>r2	3	3	1	4	250
+sltu x0,r0>r1 ; and r1,r2>r2	0	3	0	4	248
+slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1 ; add r0,r1>r1	4	2	2	4	246
+sll r0,r1>r0 ; xori r0,#>r0 ; and r0,r2>r0	1	3	1	4	246
+add r0,r1>r2 ; addi r1,#>r1	3	3	1	4	244
+srli r0,#>r1 ; sub x0,r0>r0 ; sub x0,r1>r1 ; or r0,r1>r1	2	2	1	4	242
+sub r0,r1>r1 ; sub r0,r2>r2	0	3	0	4	240
+slli r0,#>r1 ; addi r0,#>r0	4	2	2	4	240
+add r0,r1>r0 ; lhu [r0+#]>r0	8	2	1	4	240
+add r0,r1>r2 ; sub r0,r1>r0	0	3	0	4	240
+andi r0,#>r0 ; andi r1,#>r1 ; or r0,r1>r0	4	2	2	4	238
+and r0,r1>r0 ; bne r0,x0	8	2	1	4	236
+mv r0>r1 ; lw [r2+#]>r0	3	3	1	4	236
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	4	2	1	4	236
+addi r0,#>r1 ; add r1,r2>r1	3	3	1	4	236
+addi sp,#>sp ; sltu x0,r0>r0	12	1	1	4	234
+addi r0,#>r0 ; mv r1>r2	3	3	1	4	232
+add r0,r1>r2 ; lw [r2+#]>r2	1	3	1	4	232
+lw [r0+#]>r1 ; mv r0>r2	3	3	1	4	232
+addi r0,#>r1 ; sltu r1,r0>r0 ; add r0,r2>r2 ; mv r1>r0	2	3	1	4	232
+lw [r0+#]>r1 ; lw [r0+#]>r2	1	3	2	4	230
+mul r0,r1>r0 ; sub r2,r0>r0	0	3	0	4	228
+addi r0,#>r0 ; slli r0,#>r1 ; add r0,r1>r1	3	2	2	4	228
+lw [r0+#]>r1 ; lw [r2+#]>r0	1	3	2	4	226
+mv r0>r1 ; bne r0,x0	8	2	1	4	226
+srli r0,#>r1 ; sub x0,r0>r0 ; sub x0,r1>r1 ; or r0,r1>r0	2	2	1	4	226
+slli r0,#>r1 ; add r0,r1>r2	3	3	1	4	224
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sltu x0,r1>r1	0	3	0	4	224
+addi r0,#>r0 ; jalr r1,#>ra	2	2	2	4	224
+sub x0,r0>r0 ; sub x0,r1>r1	0	2	0	4	224
+srai r0,#>r0 ; mul r0,r0>r0 ; add r0,r1>r1	3	2	1	4	224
+sll r0,r1>r0 ; xori r0,#>r0	1	2	1	4	220
+add r0,r1>r0 ; add r1,r2>r2 ; lw [r0+#]>r0	1	3	1	4	220
+or r0,r1>r0 ; bne r0,x0	8	2	1	4	218
+mv r0>r1 ; sw x0>[r2+#]	3	3	1	4	218
+addi x0,#>r0 ; sub r0,r1>r1	8	2	1	4	214
+addi r0,#>r0 ; bne r0,r1	4	2	2	4	212
+sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0 ; beq r0,x0	8	2	1	4	212
+sltiu r0,#>r1 ; sub r2,r1>r2	2	3	1	4	212
+sltu x0,r0>r1 ; and r1,r2>r1	0	3	0	4	210
+sltiu r0,#>r0 ; sltu x0,r1>r2 ; and r0,r2>r0	2	3	1	4	210
+add r0,r1>r0 ; lbu [r0+#]>r0 ; lbu [r2+#]>r2	1	3	2	4	210
+slli r0,#>r0 ; srai r0,#>r0	6	1	2	4	208
+add r0,r1>r0 ; sh r2>[r0+#]	3	3	1	4	208
+lbu [r0+#]>r0 ; lbu [r1+#]>r1 ; lbu [r2+#]>r2	1	3	3	4	208
+sltu x0,r0>r1 ; sw r0>[r2+#]	1	3	1	4	206
+add r0,r1>r0 ; lw [r2+#]>r1 ; sw r1>[r0+#]	1	3	2	4	206
+mv r0>r1 ; blt r0,x0	8	2	1	4	204
+sub x0,r0>r0 ; andi r0,#>r0 ; addi r0,#>r0	6	1	2	4	204
+addi x0,#>r0 ; sll r0,r1>r0 ; xori r0,#>r0	4	2	2	4	204
+lbu [r0+#]>r1 ; andi r1,#>r1	4	2	2	4	202
+add r0,r1>r0 ; slli r0,#>r2	3	3	1	4	202
+andi r0,#>r0 ; add r0,r1>r0	8	2	1	4	200
+lbu [r0+#]>r0 ; beq r0,x0	6	1	2	4	200
+add r0,r1>r0 ; slli r0,#>r1	6	2	1	4	200
+lbu [r0+#]>r1 ; or r1,r2>r1 ; sb r1>[r0+#]	1	3	2	4	200
+add r0,r1>r0 ; slli r2,#>r1	3	3	1	4	198
+srli r0,#>r0 ; slli r0,#>r1 ; add r0,r1>r1	4	2	2	4	196
+and r0,r1>r0 ; beq r0,x0	8	2	1	4	196
+slli r0,#>r1 ; sub r1,r0>r0	6	2	1	4	196
+or r0,r1>r0 ; sw r0>[r2+#]	3	3	1	4	194
+addi r0,#>r0 ; addi r1,#>r1	4	2	2	4	192
+sw r0>[r1+#] ; sw x0>[r1+#]	4	2	2	4	192
+andi r0,#>r1 ; beq r1,x0	4	2	2	4	192
+addi r0,#>r1 ; sltu x0,r0>r0 ; sltu x0,r1>r1	8	2	1	4	192
+add r0,r1>r0 ; lh [r0+#]>r0	5	2	1	4	192
+or r0,r1>r0 ; xor r0,r2>r0	0	3	0	4	190
+add r0,r1>r0 ; lw [r2+#]>r1	3	3	1	4	188
+lbu [r0+#]>r1 ; ori r1,#>r1	4	2	2	4	188
+sltiu r0,#>r1 ; or r1,r2>r2	3	3	1	4	188
+lbu [r0+#]>r0 ; add r0,r1>r1	8	2	1	4	188
+sltu x0,r0>r0 ; and r0,r1>r1 ; bne r1,x0	8	2	1	4	186
+lbu [r0+#]>r1 ; beq r1,x0	4	2	2	4	186
+add r0,r1>r0 ; lw [r0+#]>r0 ; xor r0,r2>r2	1	3	1	4	186
+srli r0,#>r1 ; andi r0,#>r0 ; add r0,r1>r0	4	2	2	4	184
+lw [r0+#]>r1 ; beq r1,x0	4	2	2	4	184
+add r0,r1>r0 ; addi r0,#>r0	8	2	1	4	182
+and r0,r1>r0 ; xor r0,r2>r0	0	3	0	4	182
+lw [r0+#]>r0 ; mv r1>r2 ; jalr r0,#>ra	1	3	2	4	182
+sltiu r0,#>r0 ; sltu r1,r2>r1	3	3	1	4	180
+srli r0,#>r0 ; mul r0,r1>r0	6	2	1	4	180
+slli r0,#>r1 ; sub r1,r0>r1 ; slli r1,#>r1	4	2	2	4	180
+srli r0,#>r1 ; andi r1,#>r1	4	2	2	4	180
+sw x0>[r0+#] ; sb x0>[r0+#]	6	1	2	4	180
+mv r0>r1 ; jalr r2,#>ra	1	3	1	4	176
+addi x0,#>r0 ; sub r1,r2>r1	3	3	1	4	176
+addi x0,#>r0 ; ecall	12	1	1	4	176
+sb x0>[r0+#] ; sw x0>[r0+#]	6	1	2	4	176
+slt x0,r0>r0 ; sub x0,r0>r0 ; xor r0,r1>r2	0	3	0	4	176
+mv r0>r1 ; beq r0,x0	8	2	1	4	174
+add r0,r1>r0 ; srli r2,#>r1	3	3	1	4	174
+addi r0,#>r1 ; mv r1>r2	3	3	1	4	172
+xor r0,r1>r0 ; srli r0,#>r1	6	2	1	4	172
+srl r0,r1>r0 ; sub r2,r1>r2	0	3	0	4	172
+slli r0,#>r1 ; srli r1,#>r0	2	2	2	4	172
+srai r0,#>r0 ; sub r0,r1>r0	5	2	1	4	172
+sll r0,r1>r0 ; add r0,r2>r2	0	3	0	4	172
+add r0,r1>r0 ; lw [r2+#]>r2	1	3	1	4	170
+addi r0,#>r1 ; addi x0,#>r2	1	3	2	4	170
+addi r0,#>r0 ; add r0,r1>r0	8	2	1	4	170
+addi r0,#>r1 ; andi r1,#>r1	4	2	2	4	170
+sltiu r0,#>r0 ; slli r0,#>r0	6	1	2	4	168
+sub r0,r1>r0 ; sub x0,r2>r2	0	3	0	4	168
+srli r0,#>r0 ; slli r0,#>r1	4	2	2	4	164
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r1	2	2	1	4	164
+andi r0,#>r0 ; slli r0,#>r0	6	1	2	4	164
+and r0,r1>r0 ; or r0,r2>r2	0	3	0	4	164
+mul r0,r1>r0 ; mul r1,r2>r2	0	3	0	4	164
+slt x0,r0>r0 ; sub x0,r0>r0	0	1	0	4	164
+addi r0,#>r0 ; sltu x0,r1>r1	8	2	1	4	160
+sltiu r0,#>r0 ; add r0,r1>r1	5	2	1	4	160
+addi x0,#>r0 ; beq r1,x0	4	2	2	4	158
+lw [r0+#]>r1 ; add r1,r2>r1 ; jalr r1,#>x0	1	3	2	4	158
+sltu x0,r0>r0 ; sltu x0,r1>r2 ; and r0,r2>r0	0	3	0	4	158
+slli r0,#>r0 ; or r0,r1>r1	6	2	1	4	158
+lbu [r0+#]>r0 ; jal >x0	6	1	2	4	158
+addi x0,#>r0 ; sll r0,r1>r0 ; xori r0,#>r0 ; and r0,r2>r0	1	3	2	4	158
+lw [r0+#]>r1 ; sw r2>[r0+#]	1	3	2	4	156
+addi x0,#>r0 ; mul r1,r2>r1	3	3	1	4	156
+sub r0,r1>r0 ; add r0,r2>r0	0	3	0	4	156
+sltu r0,r1>r2 ; sltiu r2,#>r2	2	3	1	4	156
+ori r0,#>r0 ; sw r0>[r1+#]	4	2	2	4	156
+lbu [r0+#]>r0 ; mv r1>r2	3	3	1	4	156
+add r0,r1>r0 ; add r0,r2>r0 ; lbu [r0+#]>r0	1	3	1	4	156
+or r0,r1>r0 ; beq r0,x0	8	2	1	4	154
+sltu x0,r0>r0 ; and r0,r1>r0 ; bne r0,x0	8	2	1	4	154
+mv r0>r1 ; sb x0>[r2+#]	3	3	1	4	154
+mv r0>r1 ; bgeu r2,r0	3	3	1	4	154
+addi r0,#>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0	12	1	1	4	154
+andi r0,#>r0 ; bne r0,x0	6	1	2	4	152
+slli r0,#>r0 ; add r0,r1>r1 ; lw [r1+#]>r1	4	2	2	4	152
+csrrs mcause,x0>r0 ; csrrs mepc,x0>r1 ; sw sp>[r2+#]	1	3	1	4	152
+lbu [r0+#]>r1 ; sltu x0,r1>r1	8	2	1	4	152
+lbu [r0+#]>r0 ; bne r0,x0	6	1	2	4	152
+addi r0,#>r0 ; mul r1,r2>r1	3	3	1	4	152
+addi r0,#>r1 ; slli r0,#>r0	4	2	2	4	152
+add r0,r1>r0 ; lbu [r0+#]>r0 ; andi r0,#>r0	4	2	2	4	152
+sltu r0,r1>r1 ; add r1,r2>r2 ; mv r0>r1	0	3	0	4	152
+sb r0>[r1+#] ; sb x0>[r1+#]	4	2	2	4	152
+addi r0,#>r1 ; sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	8	2	1	4	152
+mul r0,r0>r0 ; add r0,r1>r1	0	2	0	4	152
+andi r0,#>r1 ; csrrs mstatus,r1>x0	5	2	1	4	152
+andi r0,#>r0 ; sb r0>[r1+#]	4	2	2	4	150
+addi x0,#>r0 ; mv r1>r2 ; addi x0,#>r1	1	3	2	4	150
+slli r0,#>r0 ; sub r1,r0>r0	4	2	1	4	150
+lw [r0+#]>r1 ; sltu x0,r1>r1	8	2	1	4	150
+lw [r0+#]>r1 ; lbu [r1+#]>r1	4	2	2	4	150
+add r0,r1>r0 ; lbu [r0+#]>r0 ; sb r0>[r2+#]	1	3	2	4	150
+sw r0>[r1+#] ; addi x0,#>r0	4	2	2	4	148
+addi r0,#>r0 ; andi r0,#>r0	6	1	2	4	148
+lw [r0+#]>r1 ; lw [r0+#]>r0	4	2	2	4	148
+ori r0,#>r0 ; jal >x0	6	1	2	4	148
+addi r0,#>r0 ; sll r1,r2>r1	3	3	1	4	148
+addi x0,#>r0 ; addi x0,#>r1 ; ecall	4	2	2	4	148
+xori r0,#>r1 ; or r1,r2>r1	2	3	1	4	148
+addi x0,#>r0 ; lbu [r1+#]>r2	1	3	2	4	146
+andi r0,#>r0 ; bne r0,r1	4	2	2	4	146
+lw [r0+#]>r1 ; mv r1>r2	3	3	1	4	146
+sltiu r0,#>r0 ; jalr ra,#>x0	6	1	2	4	144
+mv r0>r1 ; lbu [r2+#]>r0	3	3	1	4	144
+sb x0>[r0+#] ; sb x0>[r1+#]	4	2	2	4	144
+lbu [r0+#]>r0 ; add r0,r1>r0 ; lbu [r2+#]>r1	1	3	2	4	144
+addi r0,#>r0 ; mul r0,r1>r0	6	2	1	4	142
+addi r0,#>r0 ; sw x0>[r1+#]	4	2	2	4	140
+sub r0,r1>r2 ; sltu x0,r2>r2	0	3	0	4	140
+xori r0,#>r0 ; and r0,r1>r1	2	2	1	4	140
+addi x0,#>r0 ; mv r0>r1 ; jalr ra,#>x0	4	2	2	4	140
+add r0,r1>r0 ; lh [r0+#]>r2	1	3	1	4	140
+sltiu r0,#>r0 ; sub x0,r0>r0 ; andi r0,#>r0	6	1	2	4	140
+srli r0,#>r1 ; andi r0,#>r0	4	2	2	4	138
+sw x0>[r0+#] ; sw r1>[r0+#]	4	2	2	4	138
+add r0,r1>r0 ; sub r0,r2>r0	0	3	0	4	138
+andi r0,#>r0 ; andi r1,#>r1	4	2	2	4	138
+addi x0,#>r0 ; lbu [r1+#]>r1	4	2	2	4	138
+add r0,r1>r0 ; sltiu r2,#>r2	2	3	1	4	138
+sw r0>[r1+#] ; sw r0>[r1+#]	4	2	2	4	136
+sb r0>[r1+#] ; addi x0,#>r1	4	2	2	4	136
+addi x0,#>r0 ; bgeu r0,r1	4	2	2	4	136
+and r0,r1>r2 ; add r1,r2>r2 ; or r0,r2>r2 ; or r1,r2>r2	0	3	0	4	136
+add r0,r1>r0 ; addi x0,#>r1	8	2	1	4	136
+slli r0,#>r1 ; xor r0,r1>r1	5	2	1	4	136
+srl r0,r1>r0 ; andi r0,#>r0	4	2	1	4	136
+andi r0,#>r0 ; sltu x0,r0>r0	12	1	1	4	136
+sltu r0,r1>r1 ; add r0,r2>r0	0	3	0	4	136
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r0,r2>r0	0	3	0	4	136
+add r0,r1>r0 ; mul r2,r2>r2	0	3	0	4	136
+lw [r0+#]>r0 ; jal >x0	6	1	2	4	134
+addi r0,#>r0 ; sw r1>[r2+#]	1	3	2	4	134
+sub r0,r1>r0 ; sub r2,r0>r0 ; sltu r2,r0>r1	0	3	0	4	134
+xor r0,r1>r2 ; sub r2,r0>r2	0	3	0	4	134
+or r0,r1>r0 ; lbu [r2+#]>r1	3	3	1	4	134
+addi x0,#>r0 ; bltu r0,r1	4	2	2	4	132
+sub x0,r0>r0 ; andi r0,#>r1	8	2	1	4	132
+lw [r0+#]>r1 ; add r1,r2>r2	3	3	1	4	132
+sub r0,r1>r0 ; sltu x0,r0>r0	0	2	0	4	132
+add r0,r1>r0 ; lhu [r0+#]>r2	3	3	1	4	132
+addi r0,#>r0 ; sb x0>[r1+#]	4	2	2	4	130
+sltu x0,r0>r0 ; jal >x0	12	1	1	4	130
+sub r0,r1>r0 ; sub r2,r0>r0	0	3	0	4	130
+or r0,r1>r0 ; sltu x0,r0>r0	0	2	0	4	130
+sub r0,r1>r0 ; slli r0,#>r2	3	3	1	4	130
+addi r0,#>r0 ; sub r1,r2>r1	3	3	1	4	128
+mv r0>r1 ; ori r2,#>r2	3	3	1	4	128
+or r0,r1>r2 ; sltu x0,r2>r2	0	3	0	4	128
+sltu x0,r0>r1 ; sub x0,r1>r1	0	2	0	4	128
+sw x0>[r0+#] ; sw x0>[r1+#]	1	2	2	4	128
+mv r0>r1 ; addi x0,#>r0	8	2	1	4	126
+lw [r0+#]>r1 ; bne r1,x0	4	2	2	4	126
+lw [r0+#]>r1 ; add r1,r2>r1	1	3	1	4	126
+lw [r0+#]>r1 ; add r1,r2>r1 ; sw r1>[r0+#]	1	3	2	4	126
+add r0,r1>r0 ; mul r0,r2>r0	0	3	0	4	126
+sw x0>[r0+#] ; jal >x0	6	1	2	4	124
+lbu [r0+#]>r0 ; beq r0,r1	4	2	2	4	124
+sub x0,r0>r0 ; and r0,r1>r1	0	2	0	4	124
+andi r0,#>r0 ; add r0,r1>r1	8	2	1	4	124
+lhu [r0+#]>r0 ; andi r0,#>r0	6	1	2	4	124
+srai r0,#>r1 ; xor r0,r1>r0 ; sub r0,r1>r0	6	2	1	4	124
+slli r0,#>r0 ; add r0,r1>r0 ; add r0,r2>r1	2	3	1	4	124
+sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0 ; sltu x0,r2>r2	0	3	0	4	122
+sub r0,r1>r0 ; slli r0,#>r1	6	2	1	4	122
+addi r0,#>r1 ; mv r1>r0	7	2	1	4	122
+srai r0,#>r0 ; mul r0,r1>r0	6	2	1	4	122
+add r0,r1>r0 ; xor r0,r2>r0	0	3	0	4	122
+sub r0,r1>r1 ; addi r1,#>r1	8	2	1	4	120
+sltu x0,r0>r0 ; and r0,r1>r1 ; beq r1,x0	8	2	1	4	120
+lw [r0+#]>r0 ; lw [r0+#]>r1	4	2	2	4	120
+addi r0,#>r0 ; sb r1>[r2+#]	1	3	2	4	120
+sub r0,r1>r1 ; sw r1>[r2+#]	3	3	1	4	120
+sltu r0,r1>r1 ; sltiu r1,#>r1	2	2	1	4	120
+addi r0,#>r0 ; or r1,r2>r1	3	3	1	4	120
+sub r0,r1>r0 ; slli r0,#>r0	6	2	1	4	120
+add r0,r1>r0 ; jal >x0	8	2	1	4	120
+srli r0,#>r1 ; add r1,r2>r1	3	3	1	4	120
+sb x0>[r0+#] ; sb r1>[r0+#]	4	2	2	4	120
+mul r0,r1>r1 ; add r1,r2>r1	0	3	0	4	120
+addi r0,#>r0 ; sltu x0,r1>r1 ; or r1,r2>r2	3	3	1	4	120
+sb r0>[r1+#] ; sh x0>[r1+#]	4	2	2	4	120
+lbu [r0+#]>r0 ; sll r0,r1>r0 ; add r0,r2>r2	1	3	1	4	120
+sub r0,r1>r0 ; addi r0,#>r0	8	2	1	4	118
+lw [r0+#]>r1 ; lw [r1+#]>r1	4	2	2	4	118
+addi x0,#>r0 ; mv sp>r1	8	2	1	4	118
+xori r0,#>r0 ; and r0,r1>r0 ; sw r0>[r2+#]	1	3	2	4	118
+andi r0,#>r0 ; sw x0>[r1+#]	4	2	2	4	118
+sltiu r0,#>r0 ; sub x0,r0>r0 ; and r0,r1>r1	2	2	1	4	118
+lbu [r0+#]>r1 ; add r1,r2>r2	3	3	1	4	118
+addi x0,#>r0 ; andi r1,#>r1 ; sll r0,r1>r0	4	2	2	4	118
+sub r0,r1>r0 ; sw r0>[r2+#]	3	3	1	4	116
+add r0,r1>r2 ; slli r2,#>r2	3	3	1	4	116
+andi r0,#>r1 ; bne r1,x0	4	2	2	4	116
+sub r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r0	3	3	1	4	116
+sltiu r0,#>r1 ; sub x0,r1>r1	3	2	1	4	116
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r2	0	3	0	4	116
+lbu [r0+#]>r0 ; slli r0,#>r0 ; add r0,r1>r0	3	2	2	4	116
+slli r0,#>r1 ; xor r0,r1>r1 ; srli r1,#>r0	4	2	2	4	114
+addi x0,#>r0 ; sub r1,r2>r2	3	3	1	4	114
+lh [r0+#]>r1 ; addi r0,#>r0	4	2	2	4	114
+mul r0,r0>r0 ; srai r1,#>r1	3	2	1	4	114
+andi r0,#>r0 ; beq r0,x0	6	1	2	4	112
+addi x0,#>r0 ; sll r1,r2>r1	3	3	1	4	112
+sub r0,r1>r0 ; jal >x0	8	2	1	4	112
+srli r0,#>r1 ; add r0,r1>r1	6	2	1	4	112
+sub x0,r0>r0 ; jal >x0	10	1	1	4	112
+sub r0,r1>r0 ; bge r2,r0	3	3	1	4	112
+xori r0,#>r0 ; xori r1,#>r1	2	2	2	4	112
+srai r0,#>r0 ; blt r0,x0	6	1	2	4	112
+lw [r0+#]>r0 ; lbu [r0+#]>r0	6	1	2	4	112
+sltiu r0,#>r0 ; or r0,r1>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0	2	2	2	4	112
+sltu x0,r0>r0 ; addi r0,#>r0	10	1	1	4	110
+addi x0,#>r0 ; sll r0,r1>r0 ; or r0,r2>r2	2	3	1	4	110
+sub r0,r1>r1 ; add r1,r2>r1	0	3	0	4	110
+srl r0,r1>r0 ; xor r0,r2>r2	0	3	0	4	110
+srli r0,#>r0 ; andi r0,#>r0	6	1	2	4	108
+addi r0,#>r1 ; sub r1,r2>r1	3	3	1	4	108
+mv r0>r1 ; bge r0,r2	3	3	1	4	108
+mv r0>r1 ; mv r2>r0 ; mv r1>r2	0	3	0	4	108
+mv r0>r1 ; bge r2,r0	3	3	1	4	108
+addi x0,#>r0 ; sll r0,r1>r2	3	3	1	4	108
+addi r0,#>r0 ; sw r1>[r0+#]	4	2	2	4	104
+sub r0,r1>r1 ; sltiu r1,#>r1	2	2	1	4	104
+addi x0,#>r0 ; sb x0>[r1+#]	4	2	2	4	104
+addi r0,#>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1	8	2	1	4	104
+sub r0,r1>r0 ; sub r2,r1>r2	0	3	0	4	104
+add r0,r1>r1 ; sub r2,r0>r2	0	3	0	4	104
+addi r0,#>r1 ; addi r0,#>r0	4	2	2	4	104
+lbu [r0+#]>r1 ; sb r1>[r2+#]	1	3	2	4	104
+slli r0,#>r0 ; add r0,r1>r1 ; lw [r1+#]>r0	4	2	2	4	104
+sltu r0,r1>r1 ; sltu r2,r0>r0	0	3	0	4	104
+sb r0>[r1+#] ; jalr ra,#>x0	4	2	2	4	104
+sb r0>[r1+#] ; lbu [r2+#]>r0	1	3	2	4	104
+mv r0>r1 ; lbu [r1+#]>r2	2	3	1	4	104
+add r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r1	3	3	1	4	104
+sltiu r0,#>r1 ; sub r2,r1>r1	2	3	1	4	104
+addi r0,#>r1 ; sltiu r0,#>r0	3	2	2	4	104
+srai r0,#>r1 ; mul r1,r2>r1	3	3	1	4	104
+lw [r0+#]>r0 ; beq r0,x0	6	1	2	4	102
+or r0,r1>r0 ; jal >x0	8	2	1	4	102
+xori r0,#>r1 ; and r1,r2>r1	2	3	1	4	102
+addi r0,#>r0 ; slli r0,#>r0 ; add r0,r1>r0	4	2	2	4	102
+mv r0>r1 ; bge r0,x0	8	2	1	4	102
+addi r0,#>r0 ; sltu x0,r0>r0 ; sltu x0,r1>r1	8	2	1	4	102
+sltiu r0,#>r1 ; or r1,r2>r1	3	3	1	4	102
+csrrs mstatus,r0>x0 ; jalr ra,#>x0	1	1	1	4	100
+sw r0>[r1+#] ; bne r0,x0	4	2	2	4	100
+sub r0,r1>r1 ; sltu x0,r1>r1	0	2	0	4	100
+andi r0,#>r0 ; lw [r0+#]>r1	4	2	2	4	100
+andi r0,#>r0 ; add r0,r1>r0 ; sub r2,r0>r2	3	3	1	4	100
+sltu x0,r0>r0 ; add r0,r1>r1	0	2	0	4	100
+add r0,r1>r2 ; addi x0,#>r1	3	3	1	4	100
+sub x0,r0>r0 ; sub x0,r1>r2	0	3	0	4	100
+lw [r0+#]>r1 ; lbu [r1+#]>r1 ; add r1,r2>r1 ; lbu [r1+#]>r1	1	3	3	4	100
+lw [r0+#]>r1 ; sw r2>[r2+#]	1	3	2	4	100
+mulhu r0,r1>r2 ; mul r0,r1>r0	0	3	0	4	100
+sltu r0,r1>r1 ; sltiu r1,#>r1 ; sltu r0,r2>r0 ; and r0,r1>r1	2	3	1	4	100
+lbu [r0+#]>r0 ; sll r0,r1>r0	1	2	1	4	100
+addi r0,#>r1 ; add r0,r2>r0	3	3	1	4	98
+lbu [r0+#]>r0 ; slli r0,#>r0	5	1	2	4	98
+add r0,r1>r0 ; lw [r2+#]>r1 ; add r0,r1>r0	1	3	1	4	98
+xori r0,#>r0 ; and r0,r1>r0 ; xori r2,#>r2	1	3	2	4	98
+add r0,r1>r0 ; lw [r0+#]>r0 ; lw [r0+#]>r2	1	3	2	4	98
+addi r0,#>r0 ; andi r0,#>r1	4	2	2	4	96
+sltu x0,r0>r0 ; sub r1,r2>r1	0	3	0	4	96
+addi x0,#>r0 ; blt r1,x0	4	2	2	4	96
+srli r0,#>r0 ; add r0,r1>r0	6	2	1	4	96
+addi r0,#>r1 ; sltu r1,r0>r2 ; mv r1>r0	2	3	1	4	96
+slli r0,#>r0 ; xor r0,r1>r1	6	2	1	4	96
+mv r0>r1 ; sltu x0,r2>r0 ; add r0,r1>r0 ; addi r0,#>r0	2	3	1	4	96
+sb x0>[r0+#] ; sb x0>[r1+#] ; sb x0>[r2+#]	1	3	3	4	96
+lw [r0+#]>r0 ; bne r0,x0	6	1	2	4	94
+or r0,r1>r0 ; or r0,r2>r2	0	3	0	4	94
+or r0,r1>r0 ; sltiu r0,#>r0	2	2	1	4	94
+sltu x0,r0>r0 ; sub x0,r0>r0 ; and r0,r1>r1	0	2	0	4	94
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sltu x0,r1>r1 ; or r0,r1>r0	0	3	0	4	94
+addi r0,#>r0 ; bne r1,r0	4	2	2	4	92
+sub r0,r1>r1 ; slli r1,#>r1	6	2	1	4	92
+sltiu r0,#>r1 ; sltu x0,r2>r2	3	3	1	4	92
+xor r0,r1>r0 ; lw [r2+#]>r1	3	3	1	4	92
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sltu x0,r1>r1 ; and r0,r1>r1	0	3	0	4	92
+addi x0,#>r0 ; mul r1,r2>r2	3	3	1	4	92
+sltu r0,r1>r2 ; mv r0>r1	0	3	0	4	92
+sub r0,r1>r1 ; sub r2,r1>r2	0	3	0	4	92
+addi r0,#>r0 ; sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	8	2	1	4	92
+add r0,r1>r2 ; lh [r2+#]>r2	1	3	1	4	92
+srli r0,#>r0 ; andi r0,#>r0 ; xori r0,#>r0	4	1	3	4	92
+slli r0,#>r0 ; sub r1,r0>r1	4	2	1	4	90
+mv sp>r0 ; jal >ra	13	1	1	4	90
+addi sp,#>sp ; mret	12	0	1	4	90
+lw [r0+#]>r1 ; andi r1,#>r1	4	2	2	4	90
+mul r0,r1>r0 ; slli r2,#>r2	3	3	1	4	90
+or r0,r1>r0 ; sltiu r2,#>r2	2	3	1	4	90
+sltiu r0,#>r0 ; sltu r1,r2>r1 ; and r0,r1>r0	2	3	1	4	90
+lw [r0+#]>r0 ; lw [r1+#]>r1 ; xor r0,r2>r2	1	3	2	4	90
+sub r0,r1>r1 ; sltu r0,r1>r0 ; sub r2,r0>r2	0	3	0	4	90
+sltiu r0,#>r1 ; and r1,r2>r1	2	3	1	4	88
+addi x0,#>r0 ; or r1,r2>r1	3	3	1	4	88
+sltu r0,r1>r0 ; sub r2,r0>r0	0	3	0	4	88
+sltu x0,r0>r0 ; sub x0,r0>r0 ; andi r0,#>r0 ; addi r0,#>r0	6	1	2	4	88
+mv r0>r1 ; addi r2,#>r0	3	3	1	4	88
+sltu x0,r0>r0 ; jalr ra,#>x0	1	1	1	4	88
+mv r0>r1 ; sltiu r2,#>r2	3	3	1	4	88
+sltu x0,r0>r0 ; slli r0,#>r0	5	1	1	4	88
+mv r0>r1 ; mv r2>r0 ; addi x0,#>r2	3	3	1	4	88
+addi x0,#>r0 ; sub x0,r1>r1	8	2	1	4	88
+srai r0,#>r1 ; sltu r1,r2>r1	3	3	1	4	88
+lbu [r0+#]>r1 ; srli r1,#>r1	4	2	2	4	88
+lbu [r0+#]>r1 ; lbu [r2+#]>r0	1	3	2	4	88
+rem r0,r1>r0 ; rem r2,r1>r2	0	3	0	4	88
+sub x0,r0>r0 ; sb r0>[r1+#]	5	2	1	4	88
+lbu [r0+#]>r0 ; sub r1,r2>r1	3	3	1	4	88
+add r0,r1>r0 ; add r1,r2>r2 ; lw [r2+#]>r2	1	3	1	4	88
+mul r0,r1>r0 ; div r0,r2>r0	0	3	0	4	88
+or r0,r1>r1 ; or r1,r2>r1	0	3	0	4	88
+csrrsi mstatus,#>x0 ; jal >x0	9	0	2	4	86
+add r0,r1>r2 ; addi r2,#>r2	3	3	1	4	86
+addi r0,#>r0 ; sltu r1,r2>r2	2	3	1	4	86
+sltiu r0,#>r0 ; add r0,r1>r0	5	2	1	4	86
+sub r0,r1>r0 ; bgeu r2,r0	3	3	1	4	86
+addi r0,#>r0 ; ori r1,#>r1	4	2	2	4	86
+addi x0,#>r0 ; ori r1,#>r1	4	2	2	4	86
+add r0,r1>r0 ; lw [r0+#]>r0 ; lw [r0+#]>r0	4	2	2	4	86
+sub r0,r1>r0 ; lbu [r0+#]>r0	1	2	1	4	86
+addi r0,#>r0 ; add r0,r1>r1	8	2	1	4	84
+addi r0,#>r1 ; add r1,r2>r2	3	3	1	4	84
+sub r0,r1>r0 ; sltu x0,r0>r0 ; sub r2,r1>r2 ; sltu x0,r2>r2	0	3	0	4	84
+sltu x0,r0>r0 ; add r0,r1>r1 ; jal >x0	8	2	1	4	84
+addi r0,#>r1 ; sltu x0,r2>r2	2	3	1	4	84
+srai r0,#>r0 ; andi r0,#>r0	6	1	2	4	84
+sltiu r0,#>r0 ; sub r1,r0>r1	2	2	1	4	84
+sub r0,r1>r0 ; slli r0,#>r2 ; add r0,r2>r0	3	3	1	4	84
+addi x0,#>r0 ; csrrs mstatus,r1>x0	6	2	1	4	84
+add r0,r1>r0 ; slli r0,#>r0 ; sub r2,r0>r2	2	3	1	4	82
+add r0,r1>r0 ; slli r0,#>r0 ; add r0,r1>r0	4	2	1	4	82
+lw [r0+#]>r1 ; blt x0,r1	4	2	2	4	82
+sltiu r0,#>r1 ; and r1,r2>r2	3	3	1	4	82
+addi x0,#>r0 ; sltu x0,r1>r2	3	3	1	4	82
+add r0,r1>r1 ; addi r0,#>r2	3	3	1	4	82
+lbu [r0+#]>r1 ; or r1,r2>r1	1	3	1	4	82
+sub r0,r1>r0 ; sltiu r0,#>r0 ; and r0,r2>r0	2	3	1	4	82
+add r0,r1>r0 ; xori r2,#>r1	1	3	1	4	82
+add r0,r1>r2 ; lw [r2+#]>r1	1	3	1	4	82
+add r0,r1>r0 ; or r0,r2>r0	0	3	0	4	80
+addi x0,#>r0 ; sltiu r1,#>r1	4	2	2	4	80
+sub r0,r1>r1 ; bge r1,r2	3	3	1	4	80
+addi r0,#>r1 ; sltu x0,r1>r1 ; sltu x0,r2>r2	2	3	1	4	80
+addi r0,#>r1 ; sltu x0,r1>r1 ; sltu x0,r2>r2 ; and r1,r2>r2	2	3	1	4	80
+sltu x0,r0>r1 ; sub x0,r0>r2 ; sub x0,r1>r1	0	3	0	4	80
+srai r0,#>r1 ; xor r0,r1>r0	6	2	1	4	80
+sub r0,r1>r2 ; srai r2,#>r1	3	3	1	4	80
+mul r0,r1>r2 ; mulhu r0,r1>r0	0	3	0	4	80
+lbu [r0+#]>r0 ; add r0,r1>r2	1	3	1	4	80
+and r0,r1>r0 ; ori r0,#>r0	6	2	1	4	80
+div r0,r1>r2 ; rem r0,r1>r0 ; rem r2,r1>r2	0	3	0	4	80
+addi r0,#>r0 ; addi x0,#>r1	4	2	2	4	78
+addi x0,#>r0 ; sw r1>[r2+#] ; jalr ra,#>x0	1	3	3	4	78
+slli r0,#>r1 ; addi r1,#>r1	4	2	2	4	78
+addi x0,#>r0 ; sll r0,r1>r1	4	2	1	4	78
+lw [r0+#]>r0 ; sh r1>[r0+#]	4	2	2	4	78
+sub r0,r1>r2 ; slli r2,#>r2	3	3	1	4	78
+sb r0>[r1+#] ; addi x0,#>r0	4	2	2	4	78
+sub r0,r1>r1 ; srai r1,#>r1 ; mul r1,r2>r1	3	3	1	4	78
+sh r0>[r1+#] ; addi r1,#>r1	4	2	2	4	78
+add r0,r1>r0 ; blt r0,x0	8	2	1	4	78
+lbu [r0+#]>r0 ; add r0,r1>r0 ; lbu [r0+#]>r0	1	2	2	4	78
+and r0,r1>r0 ; xori r2,#>r2	1	3	1	4	78
+mv r0>r1 ; mv r2>r0	0	3	0	4	76
+add r0,r1>r0 ; sub r2,r0>r0	0	3	0	4	76
+addi r0,#>r0 ; lw [r1+#]>r2	1	3	2	4	76
+and r0,r1>r0 ; sltu x0,r2>r2 ; and r0,r2>r2	0	3	0	4	76
+sltu x0,r0>r0 ; or r0,r1>r0	0	2	0	4	76
+sub r0,r1>r0 ; sll r2,r0>r2	0	3	0	4	76
+sub r0,r1>r0 ; slli r0,#>r2 ; add r0,r2>r2	3	3	1	4	76
+add r0,r1>r0 ; blt x0,r0	8	2	1	4	76
+add r0,r1>r0 ; lbu [r0+#]>r0 ; add r0,r2>r2	1	3	1	4	76
+slli r0,#>r1 ; add r1,r2>r0	3	3	1	4	76
+srai r0,#>r0 ; srai r1,#>r1	4	2	2	4	76
+sub r0,r1>r1 ; sub r1,r2>r1	0	3	0	4	76
+slti r0,#>r0 ; sltiu r0,#>r0	6	1	2	4	76
+sltu r0,r1>r1 ; sub r0,r2>r0 ; sub r0,r1>r0	0	3	0	4	76
+sub x0,r0>r0 ; or r0,r1>r0	0	2	0	4	76
+add r0,r1>r0 ; sltu r0,r1>r2 ; mv r0>r1	0	3	0	4	76
+add r0,r1>r0 ; sltu x0,r0>r0 ; sltu x0,r2>r2 ; and r0,r2>r2	0	3	0	4	76
+addi r0,#>r0 ; bne r1,x0	4	2	2	4	74
+sw r0>[r1+#] ; addi r1,#>r1	4	2	2	4	74
+add r0,r1>r0 ; sub r2,r1>r2	0	3	0	4	74
+mul r0,r1>r0 ; sub r2,r0>r2	0	3	0	4	74
+sll r0,r1>r0 ; or r0,r2>r0	0	3	0	4	74
+mv r0>r1 ; slli r2,#>r0	3	3	1	4	74
+sltu x0,r0>r0 ; and r0,r1>r0 ; beq r0,x0	8	2	1	4	74
+add r0,r1>r0 ; sb r0>[r2+#]	3	3	1	4	74
+sltiu r0,#>r0 ; and r0,r1>r1 ; mul r1,r2>r1	2	3	1	4	74
+addi r0,#>r0 ; sb r0>[r1+#]	4	2	2	4	72
+sltiu r0,#>r0 ; sltiu r0,#>r0	5	1	2	4	72
+lw [r0+#]>r1 ; lw [r1+#]>r2	1	3	2	4	72
+addi x0,#>r0 ; sb r1>[r2+#]	1	3	2	4	72
+xor r0,r1>r0 ; slli r0,#>r1	6	2	1	4	72
+and r0,r1>r1 ; bne r1,x0	8	2	1	4	72
+or r0,r1>r2 ; andi r2,#>r2	3	3	1	4	72
+andi r0,#>r0 ; sltiu r0,#>r0	6	1	2	4	72
+sub r0,r1>r2 ; addi r2,#>r2	3	3	1	4	72
+add r0,r1>r2 ; sltu r2,r0>r1	0	3	0	4	72
+addi r0,#>r1 ; sb x0>[r0+#]	4	2	2	4	72
+mv r0>r1 ; lbu [r0+#]>r0	8	2	1	4	72
+sub r0,r1>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1	0	2	0	4	72
+add r0,r1>r0 ; add r0,r2>r2 ; sltu r0,r1>r1 ; sltu r2,r0>r0	0	3	0	4	72
+add r0,r1>r0 ; add r1,r2>r2 ; lbu [r0+#]>r0 ; lbu [r2+#]>r2	1	3	2	4	72
+sltu r0,r1>r1 ; add r0,r2>r0 ; sltu r0,r2>r2	0	3	0	4	72
+sltu r0,r1>r1 ; sltu r2,r0>r0 ; add r0,r1>r0	0	3	0	4	72
+add r0,r1>r0 ; xori r0,#>r1 ; or r1,r2>r1	1	3	1	4	72
+addi r0,#>r0 ; add r0,r1>r0 ; sub r0,r2>r0	2	3	1	4	72
+add r0,r1>r0 ; lw [r0+#]>r0 ; sw r2>[r0+#]	1	3	2	4	72
+sltu x0,r0>r1 ; sub x0,r1>r1 ; andi r1,#>r1	7	2	1	4	72
+add r0,r1>r0 ; lbu [r2+#]>r1 ; add r0,r1>r1	3	3	1	4	72
+andi r0,#>r0 ; xori r0,#>r0	2	1	2	4	72
+add r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0	0	2	0	4	72
+or r0,r1>r1 ; slli r1,#>r0	6	2	1	4	72
+andi r0,#>r0 ; sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	4	2	2	4	72
+srai r0,#>r0 ; sub r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r1	4	2	2	4	72
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; slli r1,#>r1	3	2	2	4	72
+addi x0,#>r0 ; jalr ra,#>x0	1	1	2	4	70
+sw x0>[r0+#] ; jalr ra,#>x0	6	1	2	4	70
+add r0,r1>r0 ; sub r0,r2>r2	0	3	0	4	70
+sub r0,r1>r0 ; sub r2,r0>r0 ; sltu r2,r0>r2	0	3	0	4	70
+sub r0,r1>r1 ; jal >x0	8	2	1	4	70
+or r0,r1>r0 ; sltu x0,r2>r2	0	3	0	4	70
+and r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r0	3	3	1	4	70
+addi x0,#>r0 ; add sp,r0>r1	6	2	1	4	70
+mul r0,r1>r0 ; addi r0,#>r0	8	2	1	4	70
+addi x0,#>r0 ; add r0,r1>r2	3	3	1	4	70
+srai r0,#>r0 ; bge r0,x0	6	1	2	4	70
+xor r0,r1>r0 ; add r0,r2>r2	0	3	0	4	70
+sltiu r0,#>r0 ; sltu x0,r1>r2 ; and r0,r2>r2	2	3	1	4	70
+slli r0,#>r0 ; srli r0,#>r0 ; add r0,r1>r1	4	2	2	4	70
+lw [r0+#]>r0 ; xor r0,r1>r1	1	2	1	4	70
+addi r0,#>r0 ; sltiu r1,#>r1	4	2	2	4	68
+lbu [r0+#]>r0 ; bne r0,r1	4	2	2	4	68
+add r0,r1>r1 ; mv r0>r2	0	3	0	4	68
+sltu r0,r1>r0 ; sltiu r0,#>r0	2	2	1	4	68
+lw [r0+#]>r0 ; slli r1,#>r1	3	2	2	4	68
+or r0,r1>r0 ; add r0,r2>r0	0	3	0	4	68
+slli r0,#>r1 ; sub r2,r0>r2	3	3	1	4	68
+lb [r0+#]>r1 ; blt r1,x0	4	2	2	4	68
+slli r0,#>r0 ; add r0,r1>r0 ; lw [r0+#]>r1	4	2	2	4	68
+lw [r0+#]>r1 ; slli r1,#>r1	4	2	2	4	68
+slt r0,r1>r0 ; sltiu r0,#>r0	2	2	1	4	68
+sltu x0,r0>r0 ; sb r0>[r1+#]	7	2	1	4	68
+addi x0,#>r0 ; sub r1,r2>r1 ; sll r0,r1>r0	2	3	1	4	68
+addi r0,#>r1 ; mul r1,r2>r1	3	3	1	4	68
+lh [r0+#]>r1 ; mul r1,r2>r1	3	3	1	4	68
+sub r0,r1>r0 ; xori r2,#>r2 ; and r0,r2>r0	1	3	1	4	68
+addi r0,#>r1 ; lbu [r0+#]>r0	3	2	2	4	68
+slli r0,#>r1 ; add r0,r1>r1 ; add r1,r2>r1	3	3	1	4	68
+sub r0,r1>r1 ; xori r1,#>r2	1	3	1	4	68
+add r0,r1>r0 ; lbu [r2+#]>r1 ; add r0,r1>r0	3	3	1	4	68
+slli r0,#>r1 ; sub r0,r1>r1	3	2	1	4	68
+sub r0,r1>r0 ; lbu [r0+#]>r0 ; add r0,r2>r0	1	3	1	4	68
+sub r0,r1>r1 ; add r1,r2>r0 ; mv r2>r1	0	3	0	4	68
+div r0,r1>r2 ; rem r0,r1>r0	0	3	0	4	68
+addi r0,#>r1 ; mv r2>r0	3	3	1	4	66
+mv r0>r1 ; jal >ra	8	2	1	4	66
+addi x0,#>r0 ; mv r0>r1	8	2	1	4	66
+add r0,r1>r0 ; addi x0,#>r2	2	3	1	4	66
+add r0,r1>r0 ; addi r0,#>r2	3	3	1	4	66
+sub r0,r1>r0 ; divu r0,r2>r1	0	3	0	4	66
+sltu r0,r1>r1 ; sub x0,r1>r1 ; andi r1,#>r1	7	2	1	4	66
+sltiu r0,#>r0 ; sub x0,r0>r0 ; andi r0,#>r0 ; addi r0,#>r0	4	1	3	4	66
+add r0,r1>r2 ; sub r1,r0>r1	0	3	0	4	66
+add r0,r1>r0 ; lbu [r0+#]>r0 ; sub r2,r0>r0	1	3	1	4	66
+sub r0,r1>r0 ; add r0,r2>r0 ; lbu [r0+#]>r0	1	3	1	4	66
+sw r0>[r1+#] ; lw [r1+#]>r0	4	2	2	4	64
+add r0,r1>r0 ; addi x0,#>r2 ; lbu [r0+#]>r0	1	3	2	4	64
+sltiu r0,#>r0 ; sltu r1,r2>r2	2	3	1	4	64
+slli r0,#>r1 ; blt r1,x0	4	2	2	4	64
+slli r0,#>r1 ; bge r1,x0	4	2	2	4	64
+srai r0,#>r0 ; jal >x0	6	1	2	4	64
+sub r0,r1>r2 ; srli r2,#>r2 ; add r1,r2>r1	2	3	1	4	64
+sltu x0,r0>r0 ; sub r1,r2>r2 ; sltu x0,r2>r2	0	3	0	4	64
+sh x0>[r0+#] ; sw x0>[r0+#]	6	1	2	4	64
+sub r0,r1>r1 ; sltu r0,r1>r0 ; sub r2,r0>r0	0	3	0	4	64
+sub r0,r1>r0 ; srai r0,#>r0	6	2	1	4	64
+add r0,r1>r0 ; srai r0,#>r0	6	2	1	4	64
+srai r0,#>r0 ; sub r0,r1>r0 ; slli r0,#>r1 ; sub r1,r0>r0	4	2	2	4	64
+lw [r0+#]>r1 ; lbu [r1+#]>r0	4	2	2	4	64
+addi x0,#>r0 ; srl r0,r1>r0	8	2	1	4	64
+sub r0,r1>r2 ; sltu r0,r2>r2	0	3	0	4	64
+add r0,r1>r0 ; add r1,r2>r2 ; lbu [r0+#]>r0	1	3	1	4	64
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r0,r2>r0 ; sltu r0,r2>r2	0	3	0	4	64
+lw [r0+#]>r1 ; lw [r2+#]>r0 ; add r0,r1>r1	1	3	2	4	64
+lbu [r0+#]>r1 ; add r1,r2>r0	1	3	1	4	64
+lbu [r0+#]>r1 ; slli r1,#>r0	3	2	2	4	64
+slli r0,#>r0 ; add r0,r1>r0 ; lhu [r0+#]>r0	4	2	2	4	64
+sltiu r0,#>r0 ; sub r1,r0>r0	2	2	1	4	64
+addi r0,#>r0 ; srli r0,#>r0 ; sub r0,r1>r0 ; mul r0,r0>r0	3	2	2	4	64
+add r0,r1>r1 ; jal >x0	8	2	1	4	64
+addi x0,#>r0 ; jal >x0	6	1	2	4	62
+sb x0>[r0+#] ; jal >x0	6	1	2	4	62
+andi r0,#>r1 ; mv r0>r2	3	3	1	4	62
+addi r0,#>r0 ; sh r0>[r1+#]	4	2	2	4	62
+addi r0,#>r0 ; sub x0,r1>r1	6	2	1	4	62
+add r0,r1>r0 ; sh r0>[r2+#]	3	3	1	4	62
+slli r0,#>r1 ; xor r0,r1>r0	5	2	1	4	62
+sb x0>[r0+#] ; addi r0,#>r0	6	1	2	4	62
+lw [r0+#]>r0 ; lhu [r0+#]>r1	4	2	2	4	62
+sub r0,r1>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1 ; andi r1,#>r1	7	2	1	4	62
+sh x0>[r0+#] ; sw r1>[r0+#]	4	2	2	4	62
+lhu [r0+#]>r1 ; addi r0,#>r0	4	2	2	4	62
+addi r0,#>r0 ; srli r0,#>r0 ; sub r0,r1>r0	3	2	2	4	62
+mv r0>r1 ; addi r0,#>r0	8	2	1	4	60
+addi x0,#>r0 ; bne r1,x0	4	2	2	4	60
+addi r0,#>r0 ; sub r0,r1>r0	7	2	1	4	60
+mul r0,r1>r0 ; addi x0,#>r1	8	2	1	4	60
+srai r0,#>r1 ; addi r1,#>r1	4	2	2	4	60
+andi r0,#>r1 ; sltu x0,r1>r1	8	2	1	4	60
+andi r0,#>r0 ; addi r0,#>r0 ; sltiu r0,#>r0	3	1	3	4	60
+addi r0,#>r0 ; sub r1,r2>r2	3	3	1	4	60
+srli r0,#>r0 ; or r0,r1>r0	6	2	1	4	60
+sub r0,r1>r1 ; add r1,r2>r2	0	3	0	4	60
+or r0,r1>r0 ; mv r2>r1	0	3	0	4	60
+sltu r0,r1>r0 ; sub x0,r0>r0	0	2	0	4	60
+sw r0>[r1+#] ; lbu [r0+#]>r2	1	3	2	4	60
+sub r0,r1>r0 ; xori r2,#>r2	2	3	1	4	60
+addi x0,#>r0 ; sh r0>[r1+#]	4	2	2	4	60
+addi x0,#>r0 ; sll r0,r1>r0 ; addi x0,#>r1	2	2	2	4	60
+sltiu r0,#>r0 ; slli r0,#>r1	4	2	2	4	60
+sltu x0,r0>r0 ; sub r1,r0>r1	0	2	0	4	60
+slli r0,#>r1 ; bge r0,x0	4	2	2	4	60
+sll r0,r1>r0 ; sltu x0,r0>r0 ; or r0,r2>r2	0	3	0	4	60
+add r0,r1>r0 ; sub r0,r2>r1 ; mv r2>r0	0	3	0	4	60
+sub r0,r1>r1 ; sw r1>[r2+#] ; lw [r2+#]>r0	1	3	2	4	60
+sltu r0,r1>r1 ; sltiu r1,#>r1 ; sltu r0,r2>r0 ; and r0,r1>r0	2	3	1	4	60
+lw [r0+#]>r1 ; addi x0,#>r0	4	2	2	4	58
+addi r0,#>r0 ; sub r0,r1>r2	2	3	1	4	58
+srli r0,#>r1 ; xor r0,r1>r0	6	2	1	4	58
+xori r0,#>r0 ; andi r0,#>r0	5	1	2	4	58
+addi x0,#>r0 ; div r1,r0>r0	8	2	1	4	58
+srl r0,r1>r1 ; andi r1,#>r1	2	2	1	4	58
+mv r0>r1 ; sltu x0,r2>r2	0	3	0	4	58
+add r0,r1>r0 ; lh [r0+#]>r1	6	2	1	4	58
+sra r0,r1>r0 ; andi r0,#>r0	2	2	1	4	58
+add r0,r1>r0 ; sltu x0,r0>r0	0	2	0	4	58
+sw x0>[r0+#] ; addi r0,#>r0	6	1	2	4	56
+addi r0,#>r0 ; lbu [r1+#]>r2 ; addi r1,#>r1	1	3	3	4	56
+add r0,r1>r0 ; addi r1,#>r1 ; slli r0,#>r0	3	2	2	4	56
+sltu r0,r1>r0 ; sltu r1,r2>r2	0	3	0	4	56
+lw [r0+#]>r0 ; sltu x0,r1>r1	8	2	1	4	56
+sub r0,r1>r1 ; add r1,r2>r0	0	3	0	4	56
+sltiu r0,#>r0 ; bne r0,x0	6	1	2	4	56
+sub x0,r0>r0 ; slli r0,#>r0 ; srai r0,#>r0	6	1	2	4	56
+sltiu r0,#>r1 ; sltiu r1,#>r1	4	2	2	4	56
+sll r0,r1>r1 ; or r1,r2>r2	0	3	0	4	56
+lbu [r0+#]>r1 ; mv r2>r0	2	3	1	4	56
+addi x0,#>r0 ; sw x0>[r1+#] ; jalr ra,#>x0	2	2	3	4	56
+sub r0,r1>r2 ; jalr ra,#>x0	1	3	1	4	56
+sb x0>[r0+#] ; sw r1>[r2+#]	1	3	2	4	56
+sub r0,r1>r0 ; addi r0,#>r2	3	3	1	4	56
+sltu x0,r0>r0 ; addi r0,#>r1	8	2	1	4	56
+sub r0,r1>r1 ; slli r1,#>r2	3	3	1	4	56
+lbu [r0+#]>r1 ; sw x0>[r0+#]	4	2	2	4	56
+lw [r0+#]>r0 ; lw [r1+#]>r1 ; lw [r2+#]>r2	1	3	3	4	56
+or r0,r1>r0 ; add r0,r2>r2	0	3	0	4	56
+sw x0>[r0+#] ; sh x0>[r0+#]	6	1	2	4	56
+add r0,r1>r0 ; sltu r1,r2>r2 ; sltu r0,r1>r1 ; add r1,r2>r1	0	3	0	4	56
+sb r0>[r1+#] ; lbu [r1+#]>r0	4	2	2	4	56
+lhu [r0+#]>r1 ; lhu [r0+#]>r0	4	2	2	4	56
+add r0,r1>r0 ; slli r2,#>r1 ; add r1,r2>r1	3	3	1	4	56
+slt x0,r0>r0 ; sub x0,r0>r0 ; xor r0,r1>r0	0	2	0	4	56
+slli r0,#>r0 ; div r0,r1>r0	5	2	1	4	56
+and r0,r1>r1 ; sltu x0,r1>r1	0	2	0	4	56
+addi r0,#>r0 ; sltu r1,r2>r2 ; add r0,r2>r2	1	3	1	4	56
+lhu [r0+#]>r0 ; mul r0,r1>r0	4	2	1	4	56
+srai r0,#>r1 ; mul r1,r2>r2	2	3	1	4	56
+mv r0>r0 ; mv r1>r1	0	2	0	4	56
+sw r0>[r1+#] ; mv r2>r0	3	3	1	4	54
+sw r0>[r1+#] ; sw r1>[r2+#]	1	3	2	4	54
+sw x0>[r0+#] ; lw [r1+#]>r2	1	3	2	4	54
+andi r0,#>r1 ; add r1,r2>r1	3	3	1	4	54
+and r0,r1>r0 ; sltu x0,r2>r2	0	3	0	4	54
+andi r0,#>r0 ; or r1,r2>r1	3	3	1	4	54
+add r0,r1>r0 ; sub r2,r0>r2	0	3	0	4	54
+srli r0,#>r0 ; add r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r0	3	2	2	4	54
+xori r0,#>r1 ; and r1,r2>r2	2	3	1	4	54
+addi x0,#>r0 ; srl r1,r2>r2	3	3	1	4	54
+sub r0,r1>r0 ; xori r0,#>r2	1	3	1	4	54
+sub r0,r1>r0 ; sra r2,r0>r0	0	3	0	4	54
+slli r0,#>r1 ; sub r0,r1>r0	4	2	1	4	54
+slt r0,r1>r0 ; sltiu r0,#>r0 ; and r0,r2>r0	2	3	1	4	54
+add sp,r0>r0 ; lbu [r0+#]>r0	6	1	1	4	54
+add r0,r1>r0 ; srai r0,#>r1	6	2	1	4	54
+addi r0,#>r0 ; lbu [r0+#]>r1	3	2	2	4	54
+addi x0,#>r0 ; div r1,r0>r1	8	2	1	4	54
+sub r0,r1>r0 ; slli r2,#>r1	3	3	1	4	54
+add r0,r1>r0 ; sub r0,r2>r2 ; lbu [r2+#]>r2	1	3	1	4	54
+addi r0,#>r0 ; sub r1,r2>r1 ; mul r1,r1>r1	2	3	1	4	54
+sb r0>[r1+#] ; mv r2>r0	3	3	1	4	52
+add r0,r1>r0 ; lw [r0+#]>r0 ; bne r0,x0	4	2	2	4	52
+add r0,r1>r0 ; xori r2,#>r2	2	3	1	4	52
+mv r0>r1 ; bltu r0,r2	3	3	1	4	52
+slli r0,#>r0 ; srli r0,#>r1	4	2	2	4	52
+addi r0,#>r0 ; xor r1,r2>r1	2	3	1	4	52
+sltu x0,r0>r0 ; and r0,r1>r2	0	3	0	4	52
+sltu x0,r0>r0 ; and r0,r1>r1 ; sltu x0,r2>r2 ; and r1,r2>r2	0	3	0	4	52
+sub r0,r1>r0 ; bge x0,r0	8	2	1	4	52
+sub x0,r0>r1 ; slli r1,#>r1	6	2	1	4	52
+sub r0,r1>r0 ; blt x0,r0	8	2	1	4	52
+sltiu r0,#>r0 ; or r0,r1>r0 ; beq r0,x0	4	2	2	4	52
+add r0,r1>r0 ; srai r2,#>r2	3	3	1	4	52
+srli r0,#>r1 ; add r1,r2>r2	3	3	1	4	52
+sub r0,r1>r0 ; sll r2,r0>r0	0	3	0	4	52
+or r0,r1>r0 ; sltu x0,r2>r2 ; or r0,r2>r0	0	3	0	4	52
+sltu r0,r1>r0 ; add r0,r2>r0	0	3	0	4	52
+sub r0,r1>r1 ; slli r1,#>r1 ; add r1,r2>r1	3	3	1	4	52
+addi x0,#>r0 ; addi x0,#>r1 ; jalr ra,#>x0	2	2	3	4	52
+slt r0,r1>r2 ; sltiu r2,#>r2	2	3	1	4	52
+xori r0,#>r0 ; and r0,r1>r2	1	3	1	4	52
+divu r0,r1>r2 ; remu r0,r1>r0	0	3	0	4	52
+add r0,r1>r0 ; lbu [r0+#]>r0 ; add r0,r2>r0	1	3	1	4	52
+add r0,r1>r2 ; lb [r2+#]>r2	1	3	1	4	52
+sltu x0,r0>r1 ; add r1,r2>r1	0	3	0	4	52
+sb x0>[r0+#] ; jalr ra,#>x0	5	1	2	4	52
+sll r0,r1>r1 ; xori r1,#>r1	1	2	1	4	52
+addi r0,#>r1 ; sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r1	8	2	1	4	52
+sub r0,r1>r0 ; srai r0,#>r1	6	2	1	4	52
+add r0,r1>r0 ; sltiu r0,#>r0	7	2	1	4	52
+add r0,r1>r2 ; sltu x0,r2>r2	0	3	0	4	52
+lw [r0+#]>r1 ; beq r1,r0	4	2	2	4	52
+add r0,r1>r0 ; srli r0,#>r0 ; slli r0,#>r1 ; sub r1,r0>r0	4	2	2	4	52
+addi x0,#>r0 ; addi x0,#>r1 ; sw r0>[r2+#]	1	3	3	4	50
+addi r0,#>r0 ; bne r0,x0	6	1	2	4	50
+addi x0,#>r0 ; andi r1,#>r1	4	2	2	4	50
+lw [r0+#]>r1 ; sw x0>[r2+#]	1	3	2	4	50
+sltiu r0,#>r0 ; or r0,r1>r1 ; bne r1,x0	4	2	2	4	50
+addi r0,#>r0 ; add r0,r1>r2 ; lbu [r2+#]>r2	1	3	2	4	50
+lbu [r0+#]>r0 ; addi r0,#>r0	6	1	2	4	50
+slli r0,#>r0 ; sltu x0,r1>r1	6	2	1	4	50
+lw [r0+#]>r1 ; mv r2>r0	3	3	1	4	50
+addi r0,#>r1 ; srli r1,#>r1	4	2	2	4	50
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sltiu r1,#>r1 ; and r0,r1>r1	2	3	1	4	50
+add r0,r1>r0 ; sltu x0,r2>r2	0	3	0	4	50
+or r0,r1>r0 ; sltu x0,r2>r2 ; or r0,r2>r2	0	3	0	4	50
+and r0,r1>r1 ; beq r1,x0	8	2	1	4	50
+mv r0>r1 ; slli r0,#>r2	3	3	1	4	50
+addi r0,#>r0 ; slli r0,#>r0 ; add r0,r1>r1	4	2	2	4	50
+sltiu r0,#>r1 ; sltu x0,r2>r2 ; and r1,r2>r1	2	3	1	4	50
+add r0,r1>r0 ; addi r1,#>r2	3	3	1	4	50
+lbu [r0+#]>r1 ; mv r1>r2	3	3	1	4	50
+sltu r0,r1>r2 ; add r0,r1>r0	0	3	0	4	50
+add r0,r1>r0 ; mul r2,r2>r1	0	3	0	4	50
+mulhu r0,r1>r1 ; sub r0,r1>r2 ; srli r2,#>r2 ; add r1,r2>r1	2	3	1	4	50
+lbu [r0+#]>r1 ; addi r1,#>r1	4	2	2	4	48
+addi x0,#>r0 ; bge r0,r1	4	2	2	4	48
+sb r0>[r1+#] ; sb r0>[r1+#] ; sb r0>[r1+#]	2	2	3	4	48
+addi x0,#>r0 ; blt r0,r1	4	2	2	4	48
+lbu [r0+#]>r1 ; lbu [r0+#]>r2	1	3	2	4	48
+lw [r0+#]>r1 ; sw x0>[r0+#]	4	2	2	4	48
+xor r0,r1>r0 ; sw r0>[r2+#]	3	3	1	4	48
+addi r0,#>r0 ; sltiu r0,#>r0 ; sltiu r1,#>r1	2	2	3	4	48
+addi x0,#>r0 ; addi x0,#>r1 ; mv r0>r2	1	3	2	4	48
+andi r0,#>r1 ; slli r1,#>r1	4	2	2	4	48
+lhu [r0+#]>r1 ; beq r1,x0	4	2	2	4	48
+sub r0,r1>r2 ; sub r1,r0>r1	0	3	0	4	48
+sub r0,r1>r1 ; bge x0,r1	8	2	1	4	48
+sub r0,r1>r1 ; sub r2,r1>r1	0	3	0	4	48
+addi r0,#>r1 ; sltiu r1,#>r1 ; sub x0,r1>r1	4	2	2	4	48
+add r0,r1>r0 ; lbu [r0+#]>r1 ; andi r1,#>r1	4	2	2	4	48
+sltiu r0,#>r0 ; or r0,r1>r1 ; beq r1,x0	4	2	2	4	48
+sll r0,r1>r0 ; addi r0,#>r0	3	2	1	4	48
+addi x0,#>r0 ; sll r0,r1>r0 ; addi r0,#>r0	2	2	2	4	48
+slli r0,#>r1 ; mv r1>r2	3	3	1	4	48
+slli r0,#>r1 ; sll r1,r2>r1	2	3	1	4	48
+lbu [r0+#]>r0 ; bltu r1,r0	4	2	2	4	48
+add r0,r1>r0 ; add r0,r2>r2 ; sltu r0,r1>r1	0	3	0	4	48
+sltiu r0,#>r1 ; sub x0,r1>r1 ; andi r1,#>r1	4	2	2	4	48
+srli r0,#>r0 ; sub x0,r1>r1	6	2	1	4	48
+add r0,r1>r2 ; addi x0,#>r1 ; sw r1>[r2+#]	1	3	2	4	48
+add r0,r1>r0 ; lw [r0+#]>r0 ; lw [r0+#]>r0 ; sh r2>[r0+#]	1	3	3	4	48
+add r0,r1>r0 ; lw [r0+#]>r0 ; lw [r0+#]>r0 ; sw r2>[r0+#]	1	3	3	4	48
+sltu x0,r0>r0 ; sw r0>[sp+#]	12	1	1	4	48
+add r0,r1>r0 ; lbu [r0+#]>r1 ; lbu [r2+#]>r2	1	3	2	4	48
+div r0,r1>r0 ; div r2,r1>r2	0	3	0	4	48
+lw [r0+#]>r1 ; add r0,r2>r0	1	3	1	4	48
+sh r0>[r1+#] ; lh [r2+#]>r2 ; sub r2,r0>r0	1	3	2	4	48
+srai r0,#>r0 ; mul r0,r0>r0 ; add r0,r1>r0 ; slli r0,#>r0	3	2	2	4	48
+add r0,r1>r0 ; slt x0,r0>r1 ; sub x0,r1>r1	0	2	0	4	48
+sb x0>[r0+#] ; sb r1>[r2+#]	1	3	2	4	48
+srli r0,#>r1 ; mul r1,r2>r1	2	3	1	4	48
+lbu [r0+#]>r1 ; add r1,r2>r0 ; lbu [r0+#]>r0	1	3	2	4	48
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; sub r0,r2>r0 ; lbu [r0+#]>r0	1	3	2	4	48
+and r0,r1>r2 ; slli r2,#>r2	3	3	1	4	48
+add r0,r1>r0 ; lh [r0+#]>r1 ; slli r1,#>r0 ; add r0,r1>r0	2	2	2	4	48
+sb x0>[r0+#] ; sb x0>[r1+#] ; jalr ra,#>x0	1	2	3	4	48
+csrrs mstatus,r0>x0 ; csrrci mstatus,#>r0	5	1	1	4	48
+andi r0,#>r0 ; csrrs mstatus,r0>x0 ; csrrci mstatus,#>r0	5	1	2	4	48
+sltu r0,r1>r0 ; xori r2,#>r2	1	3	1	4	48
+csrrs mstatus,r0>x0 ; sw x0>[r1+#] ; sw x0>[r1+#]	4	2	2	4	48
+srl r0,r1>r0 ; add r0,r2>r0 ; slli r0,#>r0	3	3	1	4	48
+xori r0,#>r0 ; and r0,r1>r0 ; add r0,r2>r0	1	3	1	4	48
+lw [r0+#]>r1 ; addi r1,#>r1 ; sw r1>[r0+#] ; lw [r0+#]>r1	2	2	4	4	46
+mv r0>r1 ; sub r2,r0>r2	0	3	0	4	46
+csrrs mstatus,x0>r0 ; sw r0>[sp+#]	12	1	1	4	46
+sub r0,r1>r0 ; addi x0,#>r1	8	2	1	4	46
+or r0,r1>r1 ; bne r1,x0	8	2	1	4	46
+or r0,r1>r0 ; sltu x0,r0>r0 ; or r0,r2>r2	0	3	0	4	46
+andi r0,#>r0 ; slli r1,#>r1 ; or r0,r1>r1	4	2	2	4	46
+add r0,r1>r0 ; lw [r0+#]>r0 ; add r0,r2>r2	1	3	1	4	46
+lbu [r0+#]>r0 ; and r0,r1>r0	8	2	1	4	46
+and r0,r1>r0 ; sb r0>[r2+#]	1	3	1	4	46
+addi r0,#>r0 ; div r0,r1>r0	7	2	1	4	46
+sub r0,r1>r0 ; bge r0,r2	3	3	1	4	46
+slli r0,#>r0 ; mul r0,r1>r0	3	2	1	4	46
+lbu [r0+#]>r1 ; or r1,r2>r2 ; sb r2>[r0+#]	1	3	2	4	46
+lw [r0+#]>r0 ; mv r1>r2	1	3	1	4	44
+lw [r0+#]>r1 ; xori r2,#>r2	1	3	2	4	44
+lw [r0+#]>r1 ; sw r2>[r1+#]	1	3	2	4	44
+add r0,r1>r0 ; mulhu r0,r2>r1	0	3	0	4	44
+xori r0,#>r0 ; slli r0,#>r0	5	1	2	4	44
+andi r0,#>r0 ; sltiu r1,#>r1	4	2	2	4	44
+slli r0,#>r1 ; or r1,r2>r1	3	3	1	4	44
+or r0,r1>r0 ; ori r0,#>r0	8	2	1	4	44
+add sp,r0>r1 ; addi x0,#>r2	3	3	1	4	44
+sltiu r0,#>r0 ; sub r1,r2>r1	2	3	1	4	44
+mv r0>r1 ; bge x0,r0	8	2	1	4	44
+lh [r0+#]>r1 ; sh r2>[r0+#]	1	3	2	4	44
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sltiu r1,#>r1	2	3	1	4	44
+slt r0,r1>r0 ; sltiu r2,#>r2	2	3	1	4	44
+srl r0,r1>r1 ; or r1,r2>r1	0	3	0	4	44
+or r0,r1>r2 ; sltiu r2,#>r2	2	3	1	4	44
+sll r0,r1>r0 ; addi x0,#>r1	8	2	1	4	44
+lw [r0+#]>r1 ; sw r1>[r0+#]	4	2	2	4	44
+sltiu r0,#>r0 ; or r0,r1>r0 ; bne r0,x0	4	2	2	4	44
+addi r0,#>r1 ; sub r2,r1>r2	3	3	1	4	44
+sltiu r0,#>r0 ; xori r1,#>r1	4	2	2	4	44
+sub r0,r1>r0 ; bge r0,x0	7	2	1	4	44
+or r0,r1>r1 ; beq r1,x0	8	2	1	4	44
+and r0,r1>r0 ; sub r0,r2>r0 ; sltiu r0,#>r0	2	3	1	4	44
+addi r0,#>r1 ; sw r1>[r2+#] ; sb x0>[r0+#]	1	3	3	4	44
+mulhu r0,r1>r2 ; mul r0,r1>r1	0	3	0	4	44
+srli r0,#>r0 ; slli r0,#>r1 ; sub r1,r0>r0	4	2	2	4	44
+lbu [r0+#]>r1 ; slli r1,#>r1	4	2	2	4	44
+or r0,r1>r0 ; and r0,r2>r0	0	3	0	4	44
+mul r0,r1>r2 ; mulhu r0,r1>r1	0	3	0	4	44
+addi x0,#>r0 ; sltu x0,r1>r1	8	2	1	4	44
+sub r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0	0	2	0	4	44
+add r0,r1>r0 ; bge r2,r0	3	3	1	4	44
+slli r0,#>r0 ; add r0,r1>r0 ; lh [r0+#]>r0	4	2	2	4	44
+lbu [r0+#]>r1 ; sra r1,r2>r1	2	3	1	4	44
+sub x0,r0>r0 ; sw r0>[gp+#]	12	1	1	4	44
+addi r0,#>r0 ; mul r0,r1>r0 ; add r0,r2>r0	1	3	1	4	44
+add r0,r1>r1 ; mv r0>r2 ; sb x0>[r1+#]	1	3	1	4	44
+sll r0,r1>r1 ; xori r1,#>r1 ; and r1,r2>r1	1	3	1	4	44
+mul r0,r1>r2 ; mulh r0,r1>r0	0	3	0	4	44
+sub r0,r1>r2 ; srai r2,#>r2	3	3	1	4	42
+andi r0,#>r1 ; addi r1,#>r1	4	2	2	4	42
+sub x0,r0>r0 ; andi r0,#>r1 ; addi r1,#>r1	4	2	2	4	42
+and r0,r1>r0 ; sw r0>[r2+#]	3	3	1	4	42
+slli r0,#>r0 ; sub r1,r2>r1	3	3	1	4	42
+lw [sp+#]>r0 ; csrrw mepc,r0>x0	12	1	1	4	42
+lw [sp+#]>r0 ; csrrw mstatus,r0>x0	12	1	1	4	42
+lbu [r0+#]>r1 ; addi x0,#>r0	4	2	2	4	42
+sub r0,r1>r2 ; srli r2,#>r2	2	3	1	4	42
+srli r0,#>r0 ; add r0,r1>r1	6	2	1	4	42
+addi x0,#>r0 ; sll r1,r2>r2	1	3	1	4	42
+slt x0,r0>r1 ; and r1,r2>r2	0	3	0	4	42
+mv r0>r1 ; blt x0,r0	8	2	1	4	42
+sw r0>[r1+#] ; lbu [r2+#]>r0	1	3	2	4	42
+sw r0>[r1+#] ; sw x0>[r2+#]	1	3	2	4	42
+sub x0,r0>r0 ; slli r0,#>r0	6	1	1	4	42
+srai r0,#>r0 ; and r0,r1>r0	6	2	1	4	42
+addi x0,#>r0 ; rem r1,r0>r1	8	2	1	4	42
+sltiu r0,#>r1 ; jalr ra,#>x0	4	2	2	4	42
+srli r0,#>r1 ; add r0,r1>r0	6	2	1	4	42
+sub r0,r1>r0 ; sra r2,r0>r1 ; sll r1,r0>r0	0	3	0	4	42
+addi sp,#>sp ; sub x0,r0>r0	12	1	1	4	42
+addi r0,#>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0	6	1	2	4	42
+addi x0,#>r0 ; mv r0>r1 ; mv r0>r2	3	3	1	4	42
+mul r0,r1>r0 ; sub r2,r0>r2 ; sltiu r2,#>r2	2	3	1	4	42
+addi r0,#>r0 ; sb x0>[r1+#] ; sb x0>[r1+#]	2	2	3	4	42
+sll r0,r1>r0 ; jal >x0	8	2	1	4	42
+sb x0>[r0+#] ; lw [r1+#]>r0	4	2	2	4	42
+sltu x0,r0>r0 ; sub r1,r2>r2 ; sltu x0,r2>r2 ; or r0,r2>r0	0	3	0	4	42
+sltiu r0,#>r0 ; sw r0>[r1+#]	4	2	2	4	42
+add r0,r1>r0 ; div r0,r2>r0	0	3	0	4	42
+slli r0,#>r1 ; sub r0,r1>r1 ; add r1,r2>r1	3	3	1	4	42
+andi r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r0	4	2	2	4	42
+sub r0,r1>r0 ; sltiu r0,#>r0 ; or r0,r2>r2	2	3	1	4	42
+addi r0,#>r0 ; sub r1,r2>r1 ; remu r1,r0>r1 ; add r1,r2>r1	3	3	1	4	42
+add r0,r1>r0 ; sb x0>[r0+#] ; sb x0>[r0+#]	2	2	2	4	42
+addi x0,#>r0 ; addi x0,#>r1 ; add r0,r1>r0	4	2	2	4	42
+addi r0,#>r1 ; jalr ra,#>x0	4	2	2	4	40
+sw r0>[r1+#] ; sw r1>[r0+#]	4	2	2	4	40
+sw r0>[r1+#] ; jalr ra,#>x0	4	2	2	4	40
+addi x0,#>r0 ; and r1,r2>r1	3	3	1	4	40
+addi r0,#>r1 ; jal >x0	4	2	2	4	40
+lbu [r0+#]>r1 ; ori r1,#>r1 ; sb r1>[r0+#]	2	2	3	4	40
+ori r0,#>r0 ; slli r0,#>r0	6	1	2	4	40
+andi r0,#>r0 ; mv r1>r2	3	3	1	4	40
+sub r0,r1>r0 ; addi r0,#>r1	6	2	1	4	40
+mul r0,r1>r0 ; lw [r2+#]>r1	1	3	1	4	40
+sub r0,r1>r0 ; add r0,r2>r2	0	3	0	4	40
+addi x0,#>r0 ; sll r0,r1>r0 ; or r0,r2>r0	2	3	1	4	40
+sw x0>[r0+#] ; addi x0,#>r0	6	1	2	4	40
+srli r0,#>r0 ; or r0,r1>r1	6	2	1	4	40
+sltu x0,r0>r0 ; srli r1,#>r2	3	3	1	4	40
+sltiu r0,#>r0 ; sb r0>[r1+#]	4	2	2	4	40
+and r0,r1>r0 ; jal >x0	8	2	1	4	40
+srli r0,#>r0 ; add r0,r1>r2	3	3	1	4	40
+addi x0,#>r0 ; sub x0,r1>r2	3	3	1	4	40
+addi r0,#>r1 ; srai r1,#>r1	4	2	2	4	40
+sltu r0,r1>r0 ; or r0,r2>r2	0	3	0	4	40
+sltu x0,r0>r0 ; jal >ra	13	1	1	4	40
+addi r0,#>r0 ; sltiu r0,#>r0 ; jalr ra,#>x0	3	1	3	4	40
+xor r0,r1>r0 ; slli r0,#>r1 ; xor r0,r1>r0	4	2	1	4	40
+slli r0,#>r1 ; sub r2,r1>r2	3	3	1	4	40
+lbu [r0+#]>r0 ; andi r0,#>r0 ; bne r0,x0	4	1	3	4	40
+addi r0,#>r1 ; add r0,sp>r0	2	2	1	4	40
+sb r0>[r1+#] ; lbu [r2+#]>r2	1	3	2	4	40
+slli r0,#>r0 ; add r0,r1>r0 ; lbu [r0+#]>r0	4	2	2	4	40
+slli r0,#>r1 ; add r0,r2>r0	3	3	1	4	40
+sub x0,r0>r0 ; sw r1>[r2+#]	1	3	1	4	40
+srli r0,#>r1 ; mv r1>r0	6	2	1	4	40
+addi r0,#>r0 ; slli r1,#>r1 ; blt x0,r1	2	2	3	4	40
+add r0,r1>r0 ; sub r0,r2>r1	0	3	0	4	40
+lhu [r0+#]>r1 ; sw x0>[r0+#]	4	2	2	4	40
+add r0,r1>r0 ; lbu [r0+#]>r0 ; beq r0,x0	4	2	2	4	40
+lw [r0+#]>r1 ; sw x0>[r1+#]	4	2	2	4	40
+slli r0,#>r1 ; slli r0,#>r0	4	2	2	4	40
+and r0,r1>r1 ; or r1,r2>r2	0	3	0	4	40
+mv r0>r1 ; srli r1,#>r2 ; sub x0,r1>r1 ; sub x0,r2>r2	2	3	1	4	40
+or r0,r1>r0 ; sltiu r2,#>r2 ; or r0,r2>r2	2	3	1	4	40
+add r0,r1>r0 ; add r1,r2>r1 ; sltu x0,r0>r0 ; sltu x0,r1>r1	0	3	0	4	40
+addi r0,#>r1 ; div r1,r2>r1	3	3	1	4	40
+sub r0,r1>r1 ; slli r1,#>r0	6	2	1	4	40
+add r0,r1>r0 ; sub r0,r2>r0 ; slli r0,#>r0	3	3	1	4	40
+lw [r0+#]>r1 ; bne r1,r0	4	2	2	4	40
+add r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; andi r0,#>r0	8	2	1	4	40
+rem r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r2	3	3	1	4	40
+addi r0,#>r1 ; mul r0,r2>r0	2	3	1	4	40
+sll r0,r1>r1 ; or r1,r2>r1	0	3	0	4	40
+sub r0,r1>r0 ; sltiu r0,#>r0 ; sub r2,r0>r2	2	3	1	4	40
+slli r0,#>r1 ; sub r1,r0>r0 ; sltu r1,r0>r1	5	2	1	4	40
+csrrs mcause,x0>r0 ; slli r0,#>r0 ; srli r0,#>r0	2	1	2	4	40
+add r0,r1>r1 ; bltu r1,r0	4	2	1	4	40
+add r0,r1>r2 ; addi x0,#>r0 ; sll r0,r2>r0 ; xori r0,#>r0	1	3	2	4	40
+sltu x0,r0>r0 ; srl r1,r2>r2	0	3	0	4	40
+addi r0,#>r0 ; srli r1,#>r1	4	2	2	4	38
+sltu r0,r1>r1 ; or r1,r2>r2	0	3	0	4	38
+addi r0,#>r0 ; sw r0>[r1+#] ; jalr ra,#>x0	2	2	3	4	38
+sw r0>[sp+#] ; csrrs mstatus,x0>r0	12	1	1	4	38
+csrrs mepc,x0>r0 ; sw r0>[sp+#]	12	1	1	4	38
+slli r0,#>r0 ; addi r0,#>r1	4	2	2	4	38
+srli r0,#>r0 ; srli r1,#>r1	4	2	2	4	38
+slli r0,#>r0 ; xor r0,r1>r0	6	2	1	4	38
+add r0,r1>r0 ; sub r2,r0>r1	0	3	0	4	38
+sub x0,r0>r0 ; sw r0>[r1+#]	7	2	1	4	38
+sub r0,r1>r0 ; lbu [r2+#]>r1	3	3	1	4	38
+srli r0,#>r0 ; sub r0,r1>r0	6	2	1	4	38
+sltu x0,r0>r0 ; srli r1,#>r1	6	2	1	4	38
+and r0,r1>r0 ; slli r0,#>r0	3	2	1	4	38
+add r0,r1>r0 ; addi x0,#>r2 ; lw [r0+#]>r0	1	3	2	4	38
+lw [r0+#]>r0 ; blt x0,r0	6	1	2	4	38
+mv r0>r1 ; sltu r0,r2>r2	0	3	0	4	38
+addi r0,#>r1 ; addi x0,#>r0	4	2	2	4	38
+lb [r0+#]>r1 ; addi r0,#>r0	2	2	2	4	38
+srai r0,#>r0 ; sh r0>[r1+#]	4	2	2	4	38
+sw x0>[r0+#] ; mv r1>r0	8	2	1	4	38
+andi r0,#>r0 ; add r0,r1>r1 ; sltu r1,r0>r0	8	2	1	4	38
+mv r0>r1 ; sltu x0,r0>r2	0	3	0	4	38
+lw [r0+#]>r1 ; mul r1,r2>r1	1	3	1	4	38
+mv r0>r1 ; xori r2,#>r2	3	3	1	4	38
+sub r0,r1>r0 ; add r0,r2>r1 ; sltu r1,r2>r2	0	3	0	4	38
+lw [r0+#]>r0 ; slli r0,#>r1	4	2	2	4	38
+addi x0,#>r0 ; sll r0,r1>r0 ; sub r2,r1>r2	2	3	1	4	38
+addi x0,#>r0 ; div r1,r2>r1	3	3	1	4	38
+sub r0,r1>r1 ; mv r1>r2	0	3	0	4	38
+srai r0,#>r0 ; mul r0,r0>r0 ; srai r1,#>r1	3	2	2	4	38
+sh x0>[r0+#] ; addi r0,#>r0	6	1	2	4	38
+lw [r0+#]>r1 ; sub x0,r2>r2	1	3	1	4	38
+addi x0,#>r0 ; csrrs mstatus,r0>x0	5	1	1	4	38
+csrrs mstatus,r0>x0 ; mv r1>r2	0	3	0	4	38
+mv r0>r1 ; lw [r0+#]>r0	7	2	1	4	36
+csrrsi mstatus,#>x0 ; jalr ra,#>x0	5	0	2	4	36
+addi r0,#>r0 ; sltu x0,r1>r2	2	3	1	4	36
+lw [x0+#]>r0 ; ebreak	7	1	1	4	36
+sub x0,r0>r1 ; andi r1,#>r1	8	2	1	4	36
+addi r0,#>r0 ; mul r0,r1>r2	2	3	1	4	36
+srli r0,#>r1 ; xor r1,r2>r2	3	3	1	4	36
+addi x0,#>r0 ; srli r1,#>r1	4	2	2	4	36
+mv r0>r1 ; sub x0,r2>r2	0	3	0	4	36
+slti r0,#>r1 ; sub x0,r1>r1	8	2	1	4	36
+slti r0,#>r1 ; sub x0,r1>r1 ; and r0,r1>r0	4	2	1	4	36
+sub r0,r1>r0 ; ori r0,#>r0	6	2	1	4	36
+and r0,r1>r0 ; add r0,r2>r0	0	3	0	4	36
+andi r0,#>r0 ; srli r1,#>r1	4	2	2	4	36
+xori r0,#>r0 ; srli r0,#>r0	6	1	2	4	36
+addi r0,#>r1 ; beq r1,x0	4	2	2	4	36
+sll r0,r1>r0 ; sub r2,r1>r2	0	3	0	4	36
+mul r0,r1>r1 ; mul r0,r2>r2	0	3	0	4	36
+mul r0,r1>r1 ; mul r0,r2>r0	0	3	0	4	36
+sltu x0,r0>r1 ; jal >x0	8	2	1	4	36
+add r0,r1>r0 ; sltu r1,r2>r2	0	3	0	4	36
+sltiu r0,#>r0 ; sltiu r0,#>r0 ; add r0,r1>r0	3	2	2	4	36
+or r0,r1>r0 ; sltu x0,r0>r0 ; and r0,r2>r0	0	3	0	4	36
+xor r0,r1>r0 ; and r0,r2>r0	0	3	0	4	36
+add r0,r1>r0 ; slli r2,#>r1 ; add r1,r2>r2	3	3	1	4	36
+add r0,r1>r0 ; slli r0,#>r2 ; add r0,r2>r2	3	3	1	4	36
+srl r0,r1>r2 ; andi r2,#>r2	2	3	1	4	36
+and r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r2	3	3	1	4	36
+sub x0,r0>r1 ; sub r1,r2>r1	0	3	0	4	36
+sub r0,r1>r1 ; addi x0,#>r0	5	2	1	4	36
+andi r0,#>r1 ; or r1,r2>r2	3	3	1	4	36
+addi x0,#>r0 ; blt x0,r1	4	2	2	4	36
+sra r0,r1>r2 ; sll r2,r1>r1	0	3	0	4	36
+and r0,r1>r0 ; mul r0,r2>r0	0	3	0	4	36
+add r0,r1>r0 ; lbu [r0+#]>r1 ; add r1,r2>r1	1	3	1	4	36
+slli r0,#>r1 ; sub r1,r0>r0 ; sub r2,r0>r2	3	3	1	4	36
+add r0,r1>r0 ; lbu [r0+#]>r0 ; and r0,r2>r0	1	3	1	4	36
+srai r0,#>r0 ; and r0,r1>r1	6	2	1	4	36
+add r0,r1>r0 ; lbu [r0+#]>r0 ; slli r0,#>r0	3	2	2	4	36
+and r0,r1>r0 ; and r1,r2>r2	0	3	0	4	36
+or r0,r1>r0 ; sltiu r2,#>r1	2	3	1	4	36
+sub r0,r1>r0 ; add r0,r2>r1	0	3	0	4	36
+add r0,r1>r0 ; addi r2,#>r2 ; sltu r0,r1>r1	2	3	1	4	36
+lw [r0+#]>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1	7	2	1	4	36
+add r0,r1>r0 ; add r1,r2>r2 ; sltiu r0,#>r0	2	3	1	4	36
+lw [r0+#]>r0 ; sltiu r1,#>r1	4	2	2	4	36
+mul r0,r1>r1 ; slli r2,#>r2	3	3	1	4	36
+slli r0,#>r0 ; sub r1,r2>r2	3	3	1	4	36
+add r0,r1>r0 ; add r0,r2>r1 ; sub r2,r0>r2	0	3	0	4	36
+slli r0,#>r1 ; sub r2,r1>r1	3	3	1	4	36
+mul r0,r0>r1 ; srai r2,#>r2	3	3	1	4	36
+add r0,r1>r2 ; mv r1>r0	0	3	0	4	36
+lbu [r0+#]>r1 ; sub r2,r1>r2	3	3	1	4	36
+lbu [r0+#]>r0 ; sltiu r0,#>r0	6	1	2	4	36
+addi x0,#>r0 ; div r1,r2>r1 ; mul r1,r1>r1	3	3	1	4	36
+sltu r0,r1>r1 ; add r1,r2>r1 ; slli r1,#>r1	3	3	1	4	36
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r2 ; mv r0>r1	0	3	0	4	36
+mv r0>r1 ; sltu x0,r2>r0	0	3	0	4	36
+sltiu r0,#>r0 ; sltu r1,r2>r2 ; and r0,r2>r0	2	3	1	4	36
+sub r0,r1>r2 ; mv r1>r0	0	3	0	4	36
+xori r0,#>r0 ; and r0,r1>r1 ; sb r1>[r2+#]	1	3	2	4	36
+lh [r0+#]>r1 ; slli r1,#>r0 ; add r0,r1>r0	2	2	2	4	36
+sub r0,r1>r1 ; sb r1>[r2+#]	1	3	1	4	36
+or r0,r1>r0 ; sltiu r2,#>r1 ; or r0,r1>r0	2	3	1	4	36
+sub r0,r1>r0 ; srai r0,#>r1 ; xor r0,r1>r0 ; sub r0,r1>r0	6	2	1	4	36
+addi x0,#>r0 ; sub r0,r1>r1 ; sltu r0,r1>r0	2	2	1	4	36
+lw [r0+#]>r0 ; sltu x0,r1>r1 ; sub x0,r1>r1	4	2	1	4	36
+lw [r0+#]>r1 ; beq r0,r1	4	2	2	4	34
+mv r0>r1 ; sw r2>[r0+#]	3	3	1	4	34
+sltu x0,r0>r0 ; sltu x0,r1>r2 ; and r0,r2>r0 ; bne r0,x0	3	3	1	4	34
+lw [r0+#]>r0 ; bne r0,r1	4	2	2	4	34
+lw [r0+#]>r1 ; sw r1>[r2+#] ; sw r2>[r0+#]	1	3	3	4	34
+mv r0>r1 ; srli r2,#>r2	3	3	1	4	34
+addi r0,#>r0 ; ori r0,#>r0	4	1	2	4	34
+sub r0,r1>r1 ; jalr ra,#>x0	1	2	1	4	34
+srl r0,r1>r0 ; or r0,r2>r2	0	3	0	4	34
+or r0,r1>r0 ; sub r2,r0>r2	0	3	0	4	34
+addi x0,#>r0 ; mv r1>r1	8	2	1	4	34
+rem r0,r1>r0 ; addi r0,#>r0	8	2	1	4	34
+add r0,r1>r0 ; lb [r0+#]>r0	8	2	1	4	34
+add r0,r1>r0 ; lw [r0+#]>r0 ; beq r0,x0	4	2	2	4	34
+mulhu r0,r1>r0 ; srli r0,#>r0	4	2	1	4	34
+sltiu r0,#>r0 ; sub x0,r0>r0 ; and r0,r1>r0	2	2	1	4	34
+andi r0,#>r0 ; sltu x0,r1>r1	5	2	1	4	34
+addi r0,#>r0 ; addi r0,#>r1	4	2	2	4	34
+mulhu r0,r1>r1 ; srli r1,#>r1	5	2	1	4	34
+srai r0,#>r0 ; sub r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r0	3	2	2	4	34
+and r0,r1>r0 ; sb x0>[r2+#]	3	3	1	4	34
+lw [r0+#]>r1 ; add r1,r2>r2 ; sw r2>[r0+#]	1	3	2	4	34
+sh r0>[r1+#] ; jalr ra,#>x0	4	2	2	4	34
+sra r0,r1>r2 ; andi r2,#>r2	2	3	1	4	34
+sub r0,r1>r0 ; div r0,r2>r0	0	3	0	4	34
+srai r0,#>r0 ; mul r0,r0>r0 ; srai r1,#>r1 ; mul r1,r1>r1	3	2	2	4	34
+and r0,r1>r0 ; sltu x0,r0>r0	0	2	0	4	34
+sub r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1	3	2	2	4	34
+and r0,r1>r1 ; sltu x0,r1>r1 ; or r1,r2>r2	0	3	0	4	34
+sltiu r0,#>r0 ; sub r1,r2>r2	2	3	1	4	32
+sltu x0,r0>r0 ; add r0,r1>r0	0	2	0	4	32
+sb r0>[r1+#] ; bne r0,x0	4	2	2	4	32
+remu r0,r1>r1 ; sub r0,r1>r0	0	2	0	4	32
+addi r0,#>r1 ; add r1,r2>r0	2	3	1	4	32
+addi x0,#>r0 ; bge r1,x0	4	2	2	4	32
+andi r0,#>r0 ; sub r0,r1>r2	3	3	1	4	32
+addi x0,#>r0 ; sll r0,r1>r1 ; or r1,r2>r2	2	3	1	4	32
+sltu r0,r1>r2 ; add r0,r2>r0	0	3	0	4	32
+sub r0,r1>r0 ; jalr r2,#>ra	1	3	1	4	32
+xori r0,#>r1 ; slli r1,#>r1	4	2	2	4	32
+mv r0>r1 ; blt r0,r2	3	3	1	4	32
+addi x0,#>r0 ; xori r1,#>r1	3	2	2	4	32
+addi r0,#>r0 ; xori r1,#>r1	3	2	2	4	32
+sub x0,r0>r0 ; sw r0>[r1+#] ; addi x0,#>r0	1	2	2	4	32
+sub x0,r0>r0 ; jalr ra,#>x0	1	1	1	4	32
+sltu r0,r1>r1 ; or r1,r2>r1	0	3	0	4	32
+addi r0,#>r0 ; sltiu r0,#>r0 ; or r0,r1>r1	3	2	2	4	32
+add r0,r1>r0 ; srai r0,#>r0 ; sub r0,r2>r0	3	3	1	4	32
+addi r0,#>r0 ; sb x0>[r1+#] ; addi r1,#>r1	2	2	3	4	32
+sltiu r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r0 ; jalr ra,#>x0	2	2	3	4	32
+addi r0,#>r0 ; sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r1	5	2	1	4	32
+slli r0,#>r0 ; add r0,r1>r1 ; lbu [r1+#]>r0	4	2	2	4	32
+lb [r0+#]>r0 ; blt r0,x0	6	1	2	4	32
+addi r0,#>r1 ; sub r2,r0>r2	3	3	1	4	32
+add r0,r1>r0 ; slli r2,#>r1 ; add r1,r2>r2 ; sltu r2,r1>r1	3	3	1	4	32
+sb r0>[r1+#] ; sb r0>[r2+#]	1	3	2	4	32
+addi r0,#>r1 ; and r1,r2>r1	2	3	1	4	32
+addi r0,#>r0 ; or r0,r1>r2	1	3	1	4	32
+addi x0,#>r0 ; sltu r1,r2>r2	2	3	1	4	32
+andi r0,#>r1 ; or r1,r2>r1	3	3	1	4	32
+addi x0,#>r0 ; andi r1,#>r1 ; sub r0,r1>r0	3	2	2	4	32
+slt x0,r0>r0 ; slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1	3	2	2	4	32
+slli r0,#>r0 ; add r0,r1>r0 ; add r0,r2>r0	3	3	1	4	32
+sltiu r0,#>r0 ; and r0,r1>r2	2	3	1	4	32
+lw [r0+#]>r0 ; mul r1,r2>r1	1	3	1	4	32
+add r0,r1>r2 ; lbu [r2+#]>r0	1	3	1	4	32
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1 ; sltu r1,r2>r2	0	3	0	4	32
+add r0,r1>r1 ; slli r2,#>r2 ; add r0,r2>r2	3	3	1	4	32
+slli r0,#>r0 ; add r0,r1>r0 ; addi x0,#>r1	4	2	2	4	32
+sll r0,r1>r0 ; addi r1,#>r1 ; or r0,r2>r2	3	3	1	4	32
+sltu x0,r0>r0 ; sw r0>[r1+#]	6	2	1	4	32
+sub x0,r0>r0 ; and r0,r1>r2	0	3	0	4	32
+lw [r0+#]>r0 ; sltiu r1,#>r1 ; and r0,r1>r1	2	2	2	4	32
+or r0,r1>r0 ; add r0,r2>r0 ; lbu [r0+#]>r0	1	3	1	4	32
+lh [r0+#]>r0 ; sh r0>[r1+#]	4	2	2	4	32
+sub r0,r1>r0 ; sltu x0,r0>r0 ; or r0,r2>r2	0	3	0	4	32
+add r0,r1>r0 ; lh [r2+#]>r1	3	3	1	4	32
+lw [r0+#]>r0 ; mul r1,r2>r1 ; add r0,r1>r1	1	3	1	4	32
+sh r0>[r1+#] ; lh [r2+#]>r2	1	3	2	4	32
+slli r0,#>r1 ; add r0,r1>r1 ; srai r1,#>r1	3	2	2	4	32
+slli r0,#>r1 ; sub r1,r0>r1 ; srai r1,#>r1	4	2	2	4	32
+andi r0,#>r0 ; or r1,r2>r1 ; or r0,r1>r1	2	3	1	4	32
+slli r0,#>r0 ; srai r1,#>r1 ; andi r1,#>r1 ; or r0,r1>r1	2	2	3	4	32
+add r0,r1>r0 ; mul r2,r2>r1 ; add r0,r1>r0	0	3	0	4	32
+lh [r0+#]>r0 ; lh [r1+#]>r2	1	3	2	4	32
+sub r0,r1>r1 ; mul r1,r2>r1	0	3	0	4	32
+sw r0>[r1+#] ; lw [r0+#]>r0 ; sw r0>[r2+#]	1	3	3	4	32
+div r0,r1>r0 ; sh r0>[r2+#]	3	3	1	4	32
+sub r0,r1>r0 ; sltiu r0,#>r0 ; and r0,r2>r2	2	3	1	4	32
+lbu [r0+#]>r1 ; mul r1,r2>r1	1	3	1	4	32
+lw [r0+#]>r0 ; and r0,r1>r2	1	3	1	4	32
+srli r0,#>r0 ; add r0,r1>r1 ; slli r1,#>r0	4	2	2	4	32
+addi r0,#>r0 ; sub r1,r2>r1 ; remu r1,r0>r1	3	3	1	4	32
+or r0,r1>r1 ; slli r1,#>r1	6	2	1	4	32
+ori r0,#>r0 ; ori r0,#>r0	5	1	2	4	32
+lh [r0+#]>r1 ; slli r1,#>r0	3	2	2	4	32
+addi r0,#>r0 ; slli r0,#>r1 ; add r0,r1>r0	3	2	2	4	32
+slti r0,#>r0 ; sltiu r0,#>r0 ; or r0,r1>r0	3	2	2	4	32
+lbu [r0+#]>r0 ; mul r0,r1>r0	6	2	1	4	32
+add r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; jalr ra,#>x0	1	2	1	4	32
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; mul r1,r2>r1	1	3	1	4	32
+add r0,r1>r1 ; mv r1>r2	0	3	0	4	32
+csrrs mstatus,r0>x0 ; jal >x0	9	1	1	4	32
+andi r0,#>r0 ; csrrs mstatus,r0>x0 ; jal >x0	6	1	2	4	32
+sll r0,r1>r0 ; xori r0,#>r0 ; and r0,r2>r1	1	3	1	4	32
+sltiu r0,#>r0 ; and r0,r1>r0 ; beq r0,x0	3	2	2	4	30
+addi r0,#>r0 ; beq r0,x0	6	1	2	4	30
+addi r0,#>r1 ; bne r1,x0	4	2	2	4	30
+sb r0>[r1+#] ; lw [r2+#]>r0	1	3	2	4	30
+addi r0,#>r0 ; mv r0>r1	8	2	1	4	30
+addi r0,#>r0 ; beq r1,r0	4	2	2	4	30
+addi r0,#>r1 ; add r1,r2>r2 ; remu r2,r0>r0	1	3	1	4	30
+addi r0,#>r0 ; sltiu r1,#>r1 ; sltu x0,r0>r0	3	2	2	4	30
+lw [r0+#]>r1 ; srli r1,#>r1	4	2	2	4	30
+srli r0,#>r0 ; jal >x0	6	1	2	4	30
+mv r0>r1 ; lw [r0+#]>r0 ; bne r0,x0	4	2	2	4	30
+add r0,r1>r2 ; mv r2>r1	0	3	0	4	30
+xori r0,#>r1 ; andi r1,#>r1	4	2	2	4	30
+or r0,r1>r0 ; or r0,r2>r0 ; sltu x0,r0>r0	0	3	0	4	30
+or r0,r1>r0 ; lw [r2+#]>r1	1	3	1	4	30
+srli r0,#>r0 ; slli r0,#>r1 ; add r0,r1>r0	4	2	2	4	30
+sltiu r0,#>r0 ; addi r0,#>r0	3	1	2	4	30
+srai r0,#>r1 ; andi r1,#>r1	4	2	2	4	30
+sll r0,r1>r0 ; addi r0,#>r0 ; ori r0,#>r0	2	2	2	4	30
+mul r0,r1>r1 ; add r1,r2>r2	0	3	0	4	30
+mulh r0,r1>r1 ; srai r0,#>r0	6	2	1	4	30
+addi x0,#>r0 ; sll r0,r1>r0 ; and r0,r2>r0	3	3	1	4	30
+sub x0,r0>r0 ; sub x0,r1>r2 ; sltu x0,r1>r1 ; sub r0,r1>r0	0	3	0	4	30
+xor r0,r1>r0 ; xori r0,#>r0	8	2	1	4	30
+sub r0,r1>r0 ; add r0,sp>r0 ; lbu [r0+#]>r1	6	2	1	4	30
+add r0,r1>r0 ; addi r0,#>r1	7	2	1	4	30
+add r0,r1>r0 ; xor r0,r2>r1	0	3	0	4	30
+srli r0,#>r0 ; addi r0,#>r1	4	2	2	4	30
+xori r0,#>r0 ; or r0,r1>r0	2	2	1	4	30
+addi r0,#>r0 ; bge r0,x0	6	1	2	4	30
+lbu [r0+#]>r1 ; or r1,r2>r2	3	3	1	4	30
+lw [r0+#]>r0 ; lw [r1+#]>r1 ; add r0,r1>r0	1	2	2	4	30
+sub r0,r1>r0 ; mul r0,r0>r0 ; add r0,r2>r2	0	3	0	4	30
+lbu [r0+#]>r1 ; add r1,r2>r2 ; lbu [r2+#]>r2	1	3	2	4	30
+add r0,r1>r0 ; slli r2,#>r1 ; sub r2,r1>r1	3	3	1	4	30
+sub r0,r1>r0 ; add r0,r2>r0 ; sb x0>[r0+#]	1	3	1	4	30
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1 ; addi x0,#>r2	2	3	1	4	30
+andi r0,#>r0 ; sltu x0,r0>r0 ; sub r1,r0>r1	8	2	1	4	30
+addi r0,#>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1 ; and r0,r1>r0	8	2	1	4	30
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r0 ; and r0,r2>r0	2	3	1	4	30
+sub r0,r1>r1 ; sw r2>[r1+#]	1	3	1	4	30
+divu r0,r1>r0 ; sub r2,r0>r0 ; sltiu r0,#>r0 ; add r0,r2>r0	2	3	1	4	30
+mul r0,r1>r1 ; mulhu r0,r2>r2 ; add r1,r2>r1	0	3	0	4	30
+lw [r0+#]>r0 ; and r0,r1>r0 ; sltu x0,r0>r0	8	2	1	4	30
+addi x0,#>r0 ; sll r0,r1>r0 ; xori r0,#>r0 ; and r0,r2>r1	1	3	2	4	30
+andi r0,#>r0 ; csrrs mstatus,r0>x0 ; jalr ra,#>x0	5	1	2	4	28
+add r0,r1>r0 ; slli r0,#>r0	2	2	1	4	28
+addi r0,#>r0 ; lw [r1+#]>r1	4	2	2	4	28
+addi r0,#>r0 ; sw r0>[r1+#] ; lw [r2+#]>r0	1	3	3	4	28
+lw [r0+#]>r1 ; sltu x0,r2>r2	1	3	1	4	28
+addi r0,#>r0 ; sltu x0,r0>r0 ; addi r0,#>r0	5	1	2	4	28
+addi x0,#>r0 ; addi x0,#>r1 ; sw x0>[r2+#]	1	3	3	4	28
+sltu x0,r0>r1 ; slli r1,#>r1	6	2	1	4	28
+slli r0,#>r0 ; ori r0,#>r0	6	1	2	4	28
+sltiu r0,#>r0 ; jal >x0	6	1	2	4	28
+mv r0>r1 ; bgeu r0,r2	3	3	1	4	28
+srli r0,#>r1 ; xor r0,r1>r1	6	2	1	4	28
+srli r0,#>r0 ; slli r0,#>r1 ; sub r1,r0>r1	4	2	2	4	28
+addi r0,#>r0 ; bge r1,x0	4	2	2	4	28
+sltiu r0,#>r0 ; and r0,r1>r0 ; bne r0,x0	4	2	2	4	28
+addi r0,#>r0 ; sltiu r0,#>r0 ; add r0,r1>r0	2	2	2	4	28
+remu r0,r1>r0 ; beq r0,x0	8	2	1	4	28
+sub r0,r1>r1 ; sub r1,r2>r0	0	3	0	4	28
+addi r0,#>r1 ; add r1,r2>r2 ; remu r2,r0>r0 ; sub r2,r0>r2	1	3	1	4	28
+sub r0,r1>r1 ; sub r1,r2>r2	0	3	0	4	28
+slli r0,#>r0 ; sltu x0,r1>r1 ; slli r1,#>r1	4	2	2	4	28
+addi x0,#>r0 ; or r1,r2>r2	3	3	1	4	28
+add r0,r1>r0 ; lbu [r0+#]>r0 ; bne r0,x0	4	2	2	4	28
+addi r0,#>r1 ; lw [r0+#]>r0	4	2	2	4	28
+add r0,r1>r2 ; xori r0,#>r0	1	3	1	4	28
+slti r0,#>r0 ; and r0,r1>r0	7	2	1	4	28
+add r0,r1>r0 ; bge x0,r0	8	2	1	4	28
+or r0,r1>r0 ; sltu x0,r0>r0 ; or r0,r2>r1	0	3	0	4	28
+srl r0,r1>r0 ; sw r0>[r2+#]	3	3	1	4	28
+sltu r0,r1>r0 ; sub x0,r0>r0 ; andi r0,#>r0	8	2	1	4	28
+srli r0,#>r1 ; addi r1,#>r1	4	2	2	4	28
+add r0,r1>r0 ; sub r2,r0>r0 ; slli r0,#>r0	3	3	1	4	28
+divu r0,r1>r0 ; addi r0,#>r0	5	2	1	4	28
+addi x0,#>r0 ; rem r1,r0>r0	8	2	1	4	28
+lbu [r0+#]>r0 ; andi r0,#>r0 ; beq r0,x0	4	1	3	4	28
+andi r0,#>r0 ; sltu x0,r0>r1	8	2	1	4	28
+lw [r0+#]>r1 ; bge x0,r1	4	2	2	4	28
+add r0,r1>r0 ; addi x0,#>r1 ; sb r1>[r0+#]	4	2	2	4	28
+andi r0,#>r0 ; slli r1,#>r1 ; or r0,r1>r0	4	2	2	4	28
+sb r0>[r1+#] ; lbu [r2+#]>r1	1	3	2	4	28
+addi r0,#>r0 ; addi x0,#>r1 ; sll r1,r0>r1	2	2	2	4	28
+andi r0,#>r0 ; add r0,r1>r0 ; srai r0,#>r0	4	2	2	4	28
+mv r0>r1 ; sb x0>[r0+#]	8	2	1	4	28
+sw r0>[r1+#] ; sb x0>[r2+#]	1	3	2	4	28
+slli r0,#>r1 ; add r1,sp>r1	3	2	1	4	28
+add r0,r1>r1 ; slli r0,#>r2	3	3	1	4	28
+sll r0,r1>r1 ; srl r0,r2>r2	0	3	0	4	28
+slli r0,#>r1 ; add sp,r1>r2	3	3	1	4	28
+sub r0,r1>r0 ; divu r0,r2>r1 ; remu r0,r2>r0	0	3	0	4	28
+sll r0,r1>r0 ; sll r2,r1>r2	0	3	0	4	28
+lhu [r0+#]>r1 ; or r1,r2>r1 ; sh r1>[r0+#]	1	3	2	4	28
+add r0,r1>r1 ; sltu r0,r2>r2	0	3	0	4	28
+sltu x0,r0>r1 ; sw x0>[r2+#]	1	3	1	4	28
+lbu [r0+#]>r0 ; slli r0,#>r1	3	2	2	4	28
+add r0,r1>r2 ; lbu [r2+#]>r1	3	3	1	4	28
+xor r0,r1>r0 ; xor r0,r2>r1	0	3	0	4	28
+sub r0,r1>r0 ; sra r2,r0>r2	0	3	0	4	28
+lb [r0+#]>r0 ; bge r0,x0	6	1	2	4	28
+srai r0,#>r1 ; add r1,r2>r1	3	3	1	4	28
+lw [sp+#]>r0 ; sltu x0,r0>r0	12	1	1	4	28
+add r0,r1>r0 ; add r1,r2>r1 ; sltiu r0,#>r0	2	3	1	4	28
+or r0,r1>r0 ; srli r2,#>r2 ; sub x0,r2>r2	2	3	1	4	28
+add r0,r1>r0 ; addi x0,#>r2 ; sltu r0,r1>r1	2	3	1	4	28
+sub r0,r1>r2 ; add r0,r1>r0	0	3	0	4	28
+mul r0,r1>r0 ; slli r0,#>r2	2	3	1	4	28
+add r0,r1>r2 ; addi x0,#>r0	3	3	1	4	28
+andi r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r1	4	2	2	4	28
+slli r0,#>r0 ; add r0,r1>r0 ; slli r0,#>r0	4	2	2	4	28
+add r0,r1>r2 ; lhu [r2+#]>r2	1	3	1	4	28
+sltu x0,r0>r0 ; sub x0,r0>r0 ; and r0,r1>r0	0	2	0	4	28
+remu r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r0	3	3	1	4	28
+mul r0,r1>r1 ; div r1,r2>r1	0	3	0	4	28
+sltiu r0,#>r0 ; and r0,r1>r1 ; or r1,r2>r2	2	3	1	4	28
+or r0,r1>r0 ; addi r0,#>r0 ; srli r0,#>r0	3	2	2	4	28
+sltu r0,r1>r1 ; add r1,r2>r1 ; addi x0,#>r2	2	3	1	4	28
+add r0,r1>r0 ; sltu r0,r1>r0 ; add r0,r2>r0	0	3	0	4	28
+addi r0,#>r0 ; remu r1,r0>r1 ; add r1,r2>r1	3	3	1	4	28
+add r0,r1>r0 ; addi x0,#>r1 ; sh r1>[r0+#]	3	2	2	4	28
+lh [r0+#]>r0 ; blt r0,x0	6	1	2	4	28
+sub r0,r1>r1 ; addi r1,#>r0	6	2	1	4	28
+sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0 ; or r0,r2>r2	0	3	0	4	28
+slli r0,#>r0 ; add r0,r1>r1 ; sw x0>[r1+#]	3	2	2	4	28
+mul r0,r1>r0 ; sub r2,r0>r2 ; slli r2,#>r2	3	3	1	4	28
+lbu [r0+#]>r1 ; sll r1,r2>r1	2	3	1	4	28
+sw r0>[r1+#] ; lw [r1+#]>r0 ; sb r0>[r2+#]	1	3	3	4	28
+add r0,r1>r0 ; sltu x0,r0>r0 ; jalr ra,#>x0	1	2	1	4	28
+add sp,r0>r1 ; mv r2>r2	0	3	0	4	28
+sll r0,r1>r2 ; xori r2,#>r2	1	3	1	4	28
+addi x0,#>r0 ; lw [r1+#]>r1	4	2	2	4	26
+addi r0,#>r0 ; sltu x0,r0>r0 ; and r0,r1>r1	7	2	1	4	26
+or r0,r1>r0 ; slli r2,#>r2	3	3	1	4	26
+addi x0,#>r0 ; remu r1,r0>r1	8	2	1	4	26
+addi x0,#>r0 ; addi x0,#>r1 ; mv sp>r2	1	3	2	4	26
+andi r0,#>r0 ; slli r1,#>r1	4	2	2	4	26
+and r0,r1>r1 ; or r1,r2>r1	0	3	0	4	26
+lhu [r0+#]>r1 ; addi r1,#>r1	4	2	2	4	26
+lw [r0+#]>r1 ; mv r1>r0	7	2	1	4	26
+addi r0,#>r0 ; blt r0,x0	6	1	2	4	26
+add r0,r1>r2 ; lw [r2+#]>r0	1	3	1	4	26
+addi r0,#>r0 ; bge r0,r1	4	2	2	4	26
+addi x0,#>r0 ; sub r0,r1>r2	3	3	1	4	26
+srl r0,r1>r0 ; or r0,r2>r0	0	3	0	4	26
+lw [r0+#]>r1 ; lw [r1+#]>r0	4	2	2	4	26
+srai r0,#>r0 ; add r0,r1>r1	6	2	1	4	26
+add sp,r0>r0 ; sb r1>[r0+#]	7	2	1	4	26
+sub r0,r1>r0 ; srai r0,#>r0 ; addi r0,#>r0	4	2	2	4	26
+mv sp>r0 ; sw ra>[sp+#]	12	1	1	4	26
+sub r0,r1>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0	2	2	1	4	26
+xor r0,r1>r0 ; or r0,r2>r2 ; sltiu r2,#>r2	2	3	1	4	26
+andi r0,#>r0 ; sltu x0,r0>r0 ; add r0,r1>r1	8	2	1	4	26
+sub r0,r1>r1 ; or r1,r2>r1	0	3	0	4	26
+srai r0,#>r1 ; sub r1,r2>r1	3	3	1	4	26
+sub x0,r0>r0 ; sw r0>[sp+#]	12	1	1	4	26
+add r0,r1>r0 ; sltu r0,r1>r1 ; sw r0>[r2+#]	3	3	1	4	26
+addi r0,#>r0 ; sltiu r0,#>r0 ; sltiu r1,#>r1 ; and r0,r1>r0	2	2	3	4	26
+and r0,r1>r0 ; sltiu r0,#>r0	2	2	1	4	26
+mulhu r0,r1>r0 ; add r0,r2>r2	0	3	0	4	26
+add sp,r0>r1 ; mv sp>r2	0	3	0	4	26
+sub r0,r1>r0 ; blt r0,x0	7	2	1	4	26
+lbu [r0+#]>r0 ; slli r1,#>r1	4	2	2	4	26
+lw [r0+#]>r0 ; xor r1,r2>r2	1	3	1	4	26
+srai r0,#>r0 ; xori r0,#>r0	6	1	2	4	26
+sltiu r0,#>r1 ; slli r1,#>r1	3	2	2	4	26
+sltu r0,r1>r0 ; and r0,r2>r2	0	3	0	4	26
+mv r0>r1 ; sb r0>[r2+#]	3	3	1	4	26
+add r0,r1>r0 ; add r0,r2>r2 ; jalr ra,#>x0	1	3	1	4	26
+or r0,r1>r0 ; slli r0,#>r0	6	2	1	4	26
+srai r0,#>r0 ; sb r0>[r1+#]	4	2	2	4	26
+mul r0,r1>r0 ; slli r0,#>r0	6	2	1	4	26
+add r0,r1>r0 ; slt x0,r0>r2	0	3	0	4	26
+add r0,r1>r0 ; slt x0,r0>r1	0	2	0	4	26
+mul r0,r0>r1 ; add r1,r2>r2	0	3	0	4	26
+sltu x0,r0>r0 ; xori r1,#>r2 ; and r0,r2>r2	2	3	1	4	26
+addi r0,#>r0 ; rem r0,r1>r0	8	2	1	4	26
+addi r0,#>r1 ; and r0,r1>r1	1	2	1	4	26
+xor r0,r1>r0 ; sub r0,r1>r2 ; sltu r0,r2>r0	0	3	0	4	26
+sub r0,r1>r1 ; sltu r0,r1>r1 ; sub r0,r2>r0 ; sub r0,r1>r0	0	3	0	4	26
+sltu x0,r0>r0 ; sub x0,r0>r0 ; and r0,r1>r1 ; jal >x0	8	2	1	4	26
+sub r0,r1>r0 ; addi x0,#>r1 ; bge r0,x0	4	2	2	4	26
+add r0,r1>r0 ; addi r0,#>r0 ; srli r0,#>r0	3	2	2	4	26
+lbu [r0+#]>r0 ; sll r1,r2>r1 ; xor r0,r1>r0	3	3	1	4	26
+addi r0,#>r0 ; addi x0,#>r1 ; addi x0,#>r2	1	3	3	4	24
+lw [r0+#]>r0 ; beq r0,r1	4	2	2	4	24
+sltiu r0,#>r0 ; sltiu r0,#>r0 ; or r0,r1>r0	3	2	2	4	24
+sub r0,r1>r1 ; sltiu r1,#>r1 ; sub r0,r2>r2	2	3	1	4	24
+sub r0,r1>r1 ; sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	2	2	1	4	24
+lw [gp+#]>r0 ; ecall	12	1	1	4	24
+sub r0,r1>r0 ; bgeu r0,r2	3	3	1	4	24
+sub r0,r1>r0 ; sltiu r0,#>r0 ; jalr ra,#>x0	2	2	2	4	24
+sltiu r0,#>r0 ; sltu r1,r2>r2 ; and r0,r2>r2	2	3	1	4	24
+xori r0,#>r0 ; jalr ra,#>x0	2	1	2	4	24
+sltu r0,r1>r0 ; sltu r1,r2>r2 ; sltiu r2,#>r2	2	3	1	4	24
+sub r0,r1>r1 ; slli r1,#>r1 ; add r1,r2>r2	3	3	1	4	24
+lw [r0+#]>r1 ; addi r1,#>r1 ; sw r1>[r0+#] ; jalr ra,#>x0	2	2	4	4	24
+xori r0,#>r0 ; and r0,r1>r0 ; beq r0,x0	3	2	2	4	24
+mv r0>r1 ; lw [r1+#]>r2	3	3	1	4	24
+srli r0,#>r0 ; mul r0,r1>r0 ; sub r2,r0>r2	3	3	1	4	24
+lw [r0+#]>r0 ; sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	6	2	1	4	24
+slli r0,#>r1 ; sub r1,r0>r1 ; slli r1,#>r1 ; add r0,r1>r0	4	2	2	4	24
+sub r0,r1>r1 ; addi r1,#>r2	3	3	1	4	24
+add r0,r1>r0 ; lw [r0+#]>r1 ; addi r1,#>r1 ; sw r1>[r0+#]	2	2	3	4	24
+add r0,r1>r0 ; add r1,r2>r2	0	3	0	4	24
+sltiu r0,#>r0 ; addi r0,#>r1	4	2	2	4	24
+slt x0,r0>r1 ; sltiu r2,#>r2	2	3	1	4	24
+addi x0,#>r0 ; lhu [r1+#]>r2	1	3	2	4	24
+andi r0,#>r0 ; addi r0,#>r0	6	1	2	4	24
+sub r0,r1>r1 ; divu r1,r2>r1 ; mul r1,r2>r2	0	3	0	4	24
+add r0,r1>r0 ; remu r0,r2>r2 ; sub r0,r2>r0	0	3	0	4	24
+lw [r0+#]>r0 ; bge x0,r0	6	1	2	4	24
+sw r0>[r1+#] ; lw [r1+#]>r2	1	3	2	4	24
+sltu x0,r0>r0 ; xori r1,#>r2	2	3	1	4	24
+addi r0,#>r1 ; sltu x0,r1>r2	3	3	1	4	24
+srli r0,#>r0 ; xor r0,r1>r1	5	2	1	4	24
+srli r0,#>r0 ; or r0,r1>r2	3	3	1	4	24
+sltu r0,r1>r0 ; and r0,r2>r0	0	3	0	4	24
+addi x0,#>r0 ; bge x0,r1	4	2	2	4	24
+srli r0,#>r0 ; sub r1,r0>r1	6	2	1	4	24
+addi r0,#>r0 ; sll r1,r0>r1	8	2	1	4	24
+sltu x0,r0>r1 ; addi r1,#>r1	3	2	1	4	24
+lw [sp+#]>ra ; sub x0,r0>r0	12	1	1	4	24
+mul r0,r1>r0 ; mul r1,r2>r1	0	3	0	4	24
+srl r0,r1>r1 ; sll r0,r2>r0	0	3	0	4	24
+sltu r0,r1>r1 ; sltu r2,r0>r0 ; or r0,r1>r1	0	3	0	4	24
+sltu r0,r1>r0 ; sltu r1,r2>r2 ; or r0,r2>r2	0	3	0	4	24
+sub r0,r1>r0 ; mv r0>r2	0	3	0	4	24
+add r0,r1>r0 ; add r0,r2>r0 ; lbu [r0+#]>r1	1	3	1	4	24
+addi r0,#>r0 ; ori r0,#>r0 ; remu r1,r0>r1	2	2	2	4	24
+addi r0,#>r0 ; remu r1,r0>r0	2	2	1	4	24
+slli r0,#>r1 ; sub r1,r0>r0 ; sub r2,r0>r0	3	3	1	4	24
+sub r0,r1>r1 ; slli r1,#>r2 ; add r1,r2>r2	3	3	1	4	24
+sw r0>[r1+#] ; lbu [r0+#]>r0	4	2	2	4	24
+sw r0>[r1+#] ; lbu [r2+#]>r2	1	3	2	4	24
+sltu x0,r0>r0 ; slli r0,#>r0 ; addi r0,#>r0	5	1	2	4	24
+lbu [r0+#]>r0 ; andi r0,#>r1	4	2	2	4	24
+addi r0,#>r0 ; add r0,r1>r0 ; sltu r0,r1>r2	2	3	1	4	24
+srli r0,#>r1 ; slli r1,#>r1	4	2	2	4	24
+lbu [r0+#]>r0 ; andi r0,#>r0 ; sltu x0,r0>r0	6	1	2	4	24
+add r0,r1>r0 ; sh x0>[r0+#]	8	2	1	4	24
+slli r0,#>r0 ; slli r1,#>r1 ; add r0,r1>r0	4	2	2	4	24
+sub r0,r1>r0 ; sub r0,r2>r2	0	3	0	4	24
+add r0,r1>r0 ; sb r2>[r0+#] ; jalr ra,#>x0	1	3	2	4	24
+slli r0,#>r1 ; add r0,r1>r0 ; sltu r0,r1>r1	3	2	1	4	24
+add r0,r1>r0 ; sb x0>[r2+#]	2	3	1	4	24
+addi r0,#>r0 ; sltu x0,r0>r1	8	2	1	4	24
+mv r0>r1 ; addi r2,#>r0 ; sltu r0,r2>r2	2	3	1	4	24
+xori r0,#>r0 ; sw r0>[r1+#] ; xori r2,#>r2	1	3	3	4	24
+addi x0,#>r0 ; srl r0,r1>r0 ; and r0,r2>r1	1	3	1	4	24
+slli r0,#>r0 ; srli r0,#>r1 ; mv r1>r0	2	2	2	4	24
+andi r0,#>r0 ; sub r1,r0>r1	5	2	1	4	24
+and r0,r1>r0 ; sub r0,r2>r0	0	3	0	4	24
+and r0,r1>r0 ; sw x0>[r2+#]	1	3	1	4	24
+mv r0>r1 ; sub r0,r2>r0 ; sltu r1,r0>r1	0	3	0	4	24
+srai r0,#>r0 ; sub r0,r1>r0 ; slli r0,#>r1 ; sub r1,r0>r1	4	2	2	4	24
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r2	2	3	1	4	24
+addi x0,#>r0 ; mv sp>r1 ; mv sp>r2	3	3	1	4	24
+lw [r0+#]>r1 ; sb r1>[r2+#]	1	3	2	4	24
+lw [r0+#]>r0 ; slli r1,#>r1 ; add r0,r1>r1 ; lbu [r1+#]>r1	2	2	3	4	24
+xor r0,r1>r1 ; xor r1,r2>r1	0	3	0	4	24
+add sp,r0>r1 ; sb r2>[r1+#]	1	3	1	4	24
+lw [r0+#]>r0 ; lw [r1+#]>r1 ; xor r0,r1>r0	1	2	2	4	24
+and r0,r1>r0 ; xori r1,#>r1 ; and r1,r2>r1	1	3	1	4	24
+addi r0,#>r0 ; rem r1,r2>r1	3	3	1	4	24
+sltu x0,r0>r1 ; jalr ra,#>x0	1	2	1	4	24
+slli r0,#>r1 ; addi x0,#>r0	4	2	2	4	24
+sub r0,r1>r1 ; mul r1,r2>r2	0	3	0	4	24
+add r0,r1>r0 ; addi x0,#>r1 ; srl r1,r0>r1	8	2	1	4	24
+add r0,r1>r0 ; sltiu r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r0	2	2	2	4	24
+sltu r0,r1>r1 ; sltiu r1,#>r1 ; or r1,r2>r1	2	3	1	4	24
+add r0,r1>r0 ; lw [r0+#]>r0 ; lw [r0+#]>r0 ; sb r2>[r0+#]	1	3	3	4	24
+sw r0>[r1+#] ; lw [r1+#]>r0 ; sw x0>[r0+#] ; lw [r1+#]>r0	1	2	4	4	24
+add r0,r1>r0 ; add r1,r2>r2 ; sltiu r2,#>r2	2	3	1	4	24
+add r0,r1>r0 ; add r1,r2>r2 ; sltu x0,r0>r0 ; sltu x0,r2>r2	0	3	0	4	24
+mul r0,r1>r0 ; slli r2,#>r1	3	3	1	4	24
+srli r0,#>r1 ; and r0,r2>r0 ; and r1,r2>r1 ; add r0,r1>r1	3	3	1	4	24
+sltu x0,r0>r0 ; srai r1,#>r1 ; sltu x0,r1>r2 ; and r0,r2>r2	2	3	1	4	24
+andi r0,#>r0 ; sra r1,r0>r1 ; andi r1,#>r1	4	2	2	4	24
+addi r0,#>r0 ; sra r1,r0>r2	1	3	1	4	24
+lw [r0+#]>r1 ; add r1,r2>r1 ; lbu [r1+#]>r1	1	3	2	4	24
+lw [r0+#]>r0 ; add r0,r1>r0 ; sb r2>[r0+#]	1	3	2	4	24
+sub r0,r1>r2 ; slli r2,#>r2 ; mul r2,r2>r2	2	3	1	4	24
+sll r0,r1>r0 ; sh r0>[r2+#]	2	3	1	4	24
+addi r0,#>r0 ; mul r0,r1>r0 ; add r0,r2>r2	1	3	1	4	24
+sub x0,r0>r0 ; slli r0,#>r1	6	2	1	4	24
+addi r0,#>r0 ; sh r1>[r0+#]	4	2	2	4	24
+lh [r0+#]>r0 ; lh [r1+#]>r1	1	2	2	4	24
+addi r0,#>r0 ; sh x0>[r1+#] ; slli r0,#>r0	2	2	3	4	24
+lw [r0+#]>r0 ; xor r1,r2>r2 ; xor r0,r2>r0	1	3	1	4	24
+addi r0,#>r0 ; add sp,r0>sp	12	1	1	4	24
+div r0,r1>r0 ; sb r0>[r2+#]	1	3	1	4	24
+add r0,r1>r0 ; slli r2,#>r1 ; sub r2,r1>r1 ; add r0,r1>r1	3	3	1	4	24
+add r0,r1>r0 ; addi x0,#>r2 ; sb x0>[r0+#]	1	3	2	4	24
+div r0,r1>r0 ; mul r0,r0>r0	0	2	0	4	24
+slli r0,#>r0 ; div r0,r1>r0 ; mul r0,r0>r0	5	2	1	4	24
+sltiu r0,#>r0 ; sub x0,r0>r0 ; andi r0,#>r0 ; add r0,r1>r0	3	2	2	4	24
+sltu r0,r1>r2 ; xori r2,#>r2	2	3	1	4	24
+addi r0,#>r0 ; divu r1,r2>r1	3	3	1	4	24
+mul r0,r1>r1 ; mulhu r0,r2>r2	0	3	0	4	24
+andi r0,#>r0 ; sltiu r0,#>r0 ; and r0,r1>r0	4	2	2	4	24
+slli r0,#>r1 ; add r0,r1>r2 ; sltu r2,r1>r1	3	3	1	4	24
+lw [r0+#]>r0 ; sw x0>[r0+#]	6	1	2	4	24
+sltu x0,r0>r1 ; sub x0,r1>r1 ; jalr ra,#>x0	1	2	1	4	24
+add r0,r1>r0 ; mv r1>r2 ; sb x0>[r0+#]	1	3	1	4	24
+slli r0,#>r0 ; add r0,r1>r0 ; lhu [r0+#]>r1	2	2	2	4	24
+addi r0,#>r0 ; remu r1,r2>r2 ; sub r1,r2>r1	2	3	1	4	24
+srli r0,#>r0 ; addi r0,#>r0 ; remu r1,r0>r0 ; sub r1,r0>r1	3	2	2	4	24
+sub r0,r1>r1 ; sltu r0,r1>r0 ; sub x0,r2>r2	0	3	0	4	24
+sltu x0,r0>r1 ; sub r0,r1>r1 ; sltu r0,r1>r0 ; sub x0,r0>r0	0	2	0	4	24
+lw [r0+#]>r0 ; add r0,r1>r1 ; sb r2>[r1+#]	1	3	2	4	24
+addi r0,#>r0 ; sltu x0,r0>r0 ; jalr ra,#>x0	5	1	2	4	24
+slli r0,#>r0 ; slt r0,r1>r0 ; sltiu r0,#>r0	2	2	2	4	24
+addi r0,#>r0 ; and r1,r2>r2 ; sltu x0,r2>r2	1	3	1	4	24
+sltiu r0,#>r0 ; sb r0>[r1+#] ; jalr ra,#>x0	2	2	3	4	24
+addi r0,#>r0 ; csrrc mstatus,r0>x0	12	1	1	4	24
+add r0,r1>r1 ; sltu r1,r0>r2	0	3	0	4	24
+csrrs mstatus,r0>x0 ; sw r1>[r2+#] ; jalr ra,#>x0	1	3	2	4	24
+mv r0>r1 ; csrrs mcause,x0>r0 ; slli r0,#>r0 ; srli r0,#>r0	2	2	2	4	24
+mul r0,r0>r1 ; mulhu r0,r0>r2	0	3	0	4	24
+addi x0,#>r0 ; sw r0>[tp+#]	6	1	2	4	24
+srl r0,r1>r0 ; andi r0,#>r0 ; xori r0,#>r1 ; jalr ra,#>x0	2	2	3	4	24
+add r0,r1>r0 ; addi r2,#>r2 ; lw [r0+#]>r0	1	3	2	4	22
+sw x0>[r0+#] ; lw [r1+#]>r0	4	2	2	4	22
+sltu x0,r0>r1 ; and r1,r2>r2 ; bne r2,x0	3	3	1	4	22
+lw [r0+#]>r0 ; bne r1,x0	4	2	2	4	22
+addi r0,#>r0 ; sw x0>[r0+#]	4	1	2	4	22
+add r0,r1>r2 ; srli r2,#>r2	2	3	1	4	22
+sw r0>[r1+#] ; addi x0,#>r1 ; jalr ra,#>x0	2	2	3	4	22
+add r0,r1>r0 ; remu r0,r2>r2	0	3	0	4	22
+sub r0,r1>r0 ; sub r2,r1>r1	0	3	0	4	22
+addi r0,#>r0 ; slli r0,#>r1 ; sub r1,r0>r1	4	2	2	4	22
+mv r0>r1 ; srai r2,#>r2	3	3	1	4	22
+srli r0,#>r0 ; addi r0,#>r0	6	1	2	4	22
+srli r0,#>r0 ; slli r0,#>r0	6	1	2	4	22
+or r0,r1>r0 ; srli r2,#>r2	3	3	1	4	22
+srli r0,#>r0 ; xori r0,#>r0	6	1	2	4	22
+lhu [r0+#]>r1 ; slli r1,#>r1	4	2	2	4	22
+addi r0,#>r0 ; or r1,r2>r2	3	3	1	4	22
+andi r0,#>r0 ; slli r0,#>r0 ; add r0,r1>r0	4	2	2	4	22
+add r0,r1>r0 ; ori r2,#>r2	3	3	1	4	22
+sub x0,r0>r0 ; slli r0,#>r0 ; srli r0,#>r0	6	1	2	4	22
+addi r0,#>r0 ; bge r1,r0	4	2	2	4	22
+add r0,r1>r0 ; bge r0,r2	3	3	1	4	22
+xor r0,r1>r0 ; addi x0,#>r1	7	2	1	4	22
+lbu [r0+#]>r1 ; sw r1>[r2+#]	1	3	2	4	22
+andi r0,#>r0 ; sub r0,r1>r0	7	2	1	4	22
+lw [r0+#]>r0 ; sub r1,r0>r0	7	2	1	4	22
+addi r0,#>r0 ; blt x0,r1	4	2	2	4	22
+srai r0,#>r0 ; sub r1,r2>r1	3	3	1	4	22
+srai r0,#>r0 ; slli r0,#>r1	4	2	2	4	22
+lw [r0+#]>r0 ; slli r1,#>r1 ; add r0,r1>r1	4	2	2	4	22
+srai r0,#>r0 ; sub x0,r1>r1	6	2	1	4	22
+add r0,r1>r2 ; jalr ra,#>x0	1	3	1	4	22
+lw [r0+#]>r1 ; bne r0,r1	4	2	2	4	22
+sltiu r0,#>r1 ; mv r2>r0	2	3	1	4	22
+xor r0,r1>r0 ; xor r1,r2>r2	0	3	0	4	22
+sltiu r0,#>r1 ; addi r0,#>r0	3	2	2	4	22
+mul r0,r1>r0 ; jal >x0	8	2	1	4	22
+lbu [r0+#]>r1 ; jalr ra,#>x0	4	2	2	4	22
+sub r0,r1>r0 ; sltiu r0,#>r2	3	3	1	4	22
+sll r0,r1>r0 ; and r0,r2>r0	0	3	0	4	22
+sltu r0,r1>r1 ; and r1,r2>r2	0	3	0	4	22
+mul r0,r1>r2 ; addi r0,#>r0	3	3	1	4	22
+xor r0,r1>r1 ; xor r1,r2>r2	0	3	0	4	22
+lbu [r0+#]>r1 ; and r1,r2>r1 ; sb r1>[r0+#]	1	3	2	4	22
+xor r0,r1>r0 ; srli r0,#>r2 ; sub x0,r0>r0 ; sub x0,r2>r2	2	3	1	4	22
+addi r0,#>r0 ; srli r0,#>r1	4	2	2	4	22
+or r0,r1>r1 ; add r1,r2>r1	0	3	0	4	22
+xori r0,#>r0 ; and r0,r1>r0 ; or r0,r2>r1	1	3	1	4	22
+andi r0,#>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0	12	1	1	4	22
+add r0,r1>r0 ; addi r2,#>r2 ; sw r2>[r0+#]	1	3	2	4	22
+addi r0,#>r1 ; and r0,r1>r0	2	2	1	4	22
+div r0,r1>r0 ; jal >x0	8	2	1	4	22
+addi r0,#>r0 ; div r1,r2>r1	3	3	1	4	22
+lw [r0+#]>r1 ; rem r2,r1>r2	1	3	1	4	22
+add r0,r1>r0 ; lh [r2+#]>r2	1	3	1	4	22
+addi x0,#>r0 ; mul r1,r1>r1	4	2	1	4	22
+mul r0,r1>r0 ; addi r1,#>r1	2	2	1	4	22
+add r0,r1>r0 ; sub x0,r2>r2	0	3	0	4	22
+sub r0,r1>r2 ; sltiu r2,#>r2 ; sub x0,r2>r2 ; and r0,r2>r2	2	3	1	4	22
+sub r0,r1>r0 ; sub r0,r2>r0 ; addi x0,#>r2	1	3	1	4	22
+sub r0,r1>r0 ; mul r0,r2>r2	0	3	0	4	22
+xor r0,r1>r0 ; or r0,r2>r0 ; sltiu r0,#>r0	2	3	1	4	22
+sub r0,r1>r1 ; sltiu r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r0	2	2	2	4	20
+sw r0>[r1+#] ; addi r2,#>r0	1	3	2	4	20
+sltiu r0,#>r0 ; and r0,r1>r1 ; beq r1,x0	4	2	2	4	20
+sub r0,r1>r2 ; sltiu r0,#>r0 ; sltu x0,r2>r2 ; and r0,r2>r2	2	3	1	4	20
+slli r0,#>r0 ; add r0,r1>r0	3	2	1	4	20
+addi r0,#>r0 ; sltiu r0,#>r0 ; and r0,r1>r0	4	2	2	4	20
+sb r0>[r1+#] ; jal >x0	4	2	2	4	20
+lw [r0+#]>r1 ; sltiu r1,#>r1	4	2	2	4	20
+lw [r0+#]>r1 ; xori r2,#>r2 ; and r1,r2>r2 ; sw r2>[r0+#]	1	3	3	4	20
+add r0,r1>r0 ; sub r0,r2>r0 ; bltu r0,r1	3	3	1	4	20
+sub r0,r1>r0 ; addi r0,#>r1 ; jalr ra,#>x0	2	2	2	4	20
+sw x0>[r0+#] ; sw r1>[r2+#]	1	3	2	4	20
+lw [r0+#]>r1 ; addi r1,#>r1 ; sw r1>[r0+#] ; addi x0,#>r0	2	2	4	4	20
+lw [r0+#]>r1 ; jalr r1,#>ra	4	2	2	4	20
+addi r0,#>r0 ; bltu r1,r0	4	2	2	4	20
+addi r0,#>r0 ; bgeu r1,r0	4	2	2	4	20
+add r0,r1>r2 ; sb r1>[r2+#]	1	3	1	4	20
+sb r0>[r1+#] ; addi r0,#>r0	4	2	2	4	20
+slli r0,#>r0 ; add r0,r1>r1 ; sub r2,r1>r1	3	3	1	4	20
+addi r0,#>r0 ; sb r1>[r2+#] ; addi r2,#>r2	1	3	3	4	20
+remu r0,r1>r0 ; addi r0,#>r0	8	2	1	4	20
+sw x0>[r0+#] ; addi x0,#>r0 ; jalr ra,#>x0	2	1	3	4	20
+sub r0,r1>r0 ; sltu x0,r0>r0 ; sub r2,r1>r1 ; sltu x0,r1>r1	0	3	0	4	20
+sltu r0,r1>r2 ; sub x0,r2>r2	0	3	0	4	20
+andi r0,#>r0 ; sw r0>[r1+#]	4	2	2	4	20
+sltu r0,r1>r1 ; addi r1,#>r1	3	2	1	4	20
+slli r0,#>r0 ; sw r0>[r1+#]	4	2	2	4	20
+lw [r0+#]>r1 ; sub r1,r2>r2	1	3	1	4	20
+sub r0,r1>r1 ; sltu x0,r1>r1 ; sub r0,r2>r0 ; sltu x0,r0>r0	0	3	0	4	20
+addi r0,#>r1 ; sw x0>[r0+#]	4	2	2	4	20
+or r0,r1>r0 ; addi x0,#>r1	8	2	1	4	20
+sb r0>[r1+#] ; sb r2>[r1+#]	1	3	2	4	20
+and r0,r1>r0 ; sltiu r2,#>r2	3	3	1	4	20
+add r0,r1>r0 ; lbu [r0+#]>r1 ; sub r2,r1>r1 ; jalr ra,#>x0	1	3	2	4	20
+addi r0,#>r0 ; mul r0,r1>r1	6	2	1	4	20
+or r0,r1>r0 ; addi r2,#>r1	3	3	1	4	20
+or r0,r1>r2 ; bne r2,x0	3	3	1	4	20
+or r0,r1>r0 ; sh r0>[r2+#]	1	3	1	4	20
+add r0,r1>r2 ; xori r0,#>r0 ; and r0,r2>r2	1	3	1	4	20
+andi r0,#>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0	5	1	2	4	20
+sltu x0,r0>r0 ; slli r0,#>r1	4	2	1	4	20
+add r0,r1>r0 ; lw [r0+#]>r1 ; bne r1,x0	4	2	2	4	20
+sub x0,r0>r0 ; jal >ra	13	1	1	4	20
+or r0,r1>r0 ; slli r2,#>r1	3	3	1	4	20
+sll r0,r1>r0 ; sll r2,r1>r1 ; sltu x0,r0>r0 ; or r0,r1>r0	0	3	0	4	20
+sub r0,r1>r0 ; or r0,r2>r0	0	3	0	4	20
+slli r0,#>r1 ; srli r0,#>r0	4	2	2	4	20
+addi x0,#>r0 ; rem r1,r2>r1	3	3	1	4	20
+addi r0,#>r0 ; sltiu r0,#>r0 ; add r0,r1>r1	4	2	2	4	20
+lw [r0+#]>r1 ; remu r2,r1>r2	1	3	1	4	20
+lhu [r0+#]>r1 ; bne r1,x0	4	2	2	4	20
+xor r0,r1>r0 ; jal >x0	8	2	1	4	20
+slti r0,#>r0 ; slti r1,#>r1	3	2	2	4	20
+addi r0,#>r0 ; sltu x0,r0>r0 ; slli r0,#>r0	5	1	2	4	20
+add r0,r1>r0 ; mv r0>r2 ; sltu r0,r1>r1	0	3	0	4	20
+lbu [r0+#]>r0 ; ori r0,#>r0	6	1	2	4	20
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sltu x0,r1>r1 ; and r0,r1>r0	0	3	0	4	20
+slt r0,r1>r0 ; slt x0,r1>r2 ; sltiu r0,#>r0 ; and r0,r2>r0	2	3	1	4	20
+sub r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r2	3	3	1	4	20
+addi x0,#>r0 ; addi x0,#>r1 ; jalr r2,#>ra	1	3	3	4	20
+sh x0>[r0+#] ; sb x0>[r0+#]	6	1	2	4	20
+sll r0,r1>r0 ; add r0,r2>r0	0	3	0	4	20
+sw x0>[r0+#] ; lbu [r1+#]>r2	1	3	2	4	20
+and r0,r1>r2 ; jalr ra,#>x0	1	3	1	4	20
+addi r0,#>r0 ; and r0,r1>r0 ; slli r0,#>r0	3	2	2	4	20
+xori r0,#>r0 ; xori r1,#>r2	1	3	2	4	20
+andi r0,#>r0 ; srli r1,#>r1 ; or r0,r1>r0	4	2	2	4	20
+addi r0,#>r1 ; and r0,r1>r2	1	3	1	4	20
+addi r0,#>r1 ; mv r2>r0 ; mv r1>r2	3	3	1	4	20
+and r0,r1>r0 ; slli r0,#>r1	6	2	1	4	20
+slli r0,#>r1 ; add r0,r1>r0 ; addi r0,#>r0	4	2	2	4	20
+lb [r0+#]>r1 ; bge r1,x0	4	2	2	4	20
+srl r0,r1>r1 ; and r1,r2>r0	0	3	0	4	20
+addi r0,#>r1 ; or r1,r2>r1	2	3	1	4	20
+sub x0,r0>r1 ; or r0,r1>r1	0	2	0	4	20
+and r0,r1>r1 ; add r1,r2>r1	0	3	0	4	20
+addi r0,#>r0 ; mulh r0,r1>r1	8	2	1	4	20
+mul r0,r1>r2 ; mulh r0,r1>r1	0	3	0	4	20
+sub r0,r1>r1 ; bge r1,x0	5	2	1	4	20
+slt r0,r1>r1 ; sltiu r2,#>r2	2	3	1	4	20
+slli r0,#>r0 ; sub r0,r1>r1	4	2	1	4	20
+srai r0,#>r1 ; slli r1,#>r1	4	2	2	4	20
+addi r0,#>r0 ; sltu r0,r1>r0	2	2	1	4	20
+addi r0,#>r0 ; addi x0,#>r1 ; sltiu r0,#>r0	2	2	3	4	20
+addi x0,#>r0 ; mv r1>r2 ; mv sp>r1	2	3	1	4	20
+mul r0,r1>r1 ; addi r1,#>r1	8	2	1	4	20
+andi r0,#>r1 ; add r1,r2>r2	3	3	1	4	20
+lbu [r0+#]>r1 ; sb r1>[r0+#]	4	2	2	4	20
+addi r0,#>r0 ; sub r1,r2>r2 ; add r2,sp>r2	2	3	1	4	20
+add sp,r0>r0 ; lbu [r0+#]>r1	8	2	1	4	20
+sub r0,r1>r0 ; add r0,sp>r0 ; lbu [r0+#]>r0	6	2	1	4	20
+sub r0,r1>r0 ; addi r2,#>r1	3	3	1	4	20
+add r0,r1>r0 ; divu r0,r2>r0	0	3	0	4	20
+lw [r0+#]>r1 ; lw [r1+#]>r1 ; andi r1,#>r1	2	2	3	4	20
+sltu r0,r1>r0 ; sub r1,r2>r2	0	3	0	4	20
+and r0,r1>r1 ; xori r2,#>r2	1	3	1	4	20
+add r0,r1>r0 ; add r1,r2>r1 ; lw [r0+#]>r0	1	3	1	4	20
+add r0,r1>r0 ; add r1,r2>r1 ; lw [r0+#]>r0 ; lw [r1+#]>r1	1	3	2	4	20
+and r0,r1>r0 ; or r0,r2>r1	0	3	0	4	20
+and r0,r1>r0 ; sltiu r0,#>r0 ; slli r0,#>r0	4	2	2	4	20
+mv r0>r1 ; sltu x0,r0>r0 ; sltu x0,r2>r2 ; and r0,r2>r2	0	3	0	4	20
+sltu x0,r0>r0 ; sub x0,r0>r0 ; andi r0,#>r1 ; addi r1,#>r1	4	2	2	4	20
+sltiu r0,#>r1 ; sltu x0,r2>r2 ; and r1,r2>r2	2	3	1	4	20
+mul r0,r1>r0 ; mulhu r1,r2>r2	0	3	0	4	20
+add sp,r0>sp ; lw [sp+#]>ra	12	1	1	4	20
+add r0,r1>r0 ; sltiu r0,#>r0 ; or r0,r2>r2	2	3	1	4	20
+addi r0,#>r0 ; sh x0>[r1+#]	3	2	2	4	20
+slti r0,#>r1 ; sltiu r1,#>r1	4	2	2	4	20
+add r0,r1>r1 ; addi x0,#>r2 ; sll r2,r0>r2	2	3	1	4	20
+add r0,r1>r0 ; addi r0,#>r0 ; srai r0,#>r0	4	2	2	4	20
+sb r0>[r1+#] ; add r1,r2>r1	3	3	1	4	20
+srli r0,#>r1 ; andi r0,#>r0 ; or r0,r1>r0	2	2	2	4	20
+srl r0,r1>r1 ; sll r0,r2>r0 ; sltu x0,r0>r0 ; or r0,r1>r1	0	3	0	4	20
+add r0,r1>r0 ; addi x0,#>r1 ; slli r0,#>r0	4	2	2	4	20
+add r0,r1>r1 ; addi r2,#>r2 ; mul r0,r2>r2	1	3	1	4	20
+mul r0,r1>r1 ; add r1,r2>r0	0	3	0	4	20
+sb x0>[r0+#] ; mv r1>r0	5	2	1	4	20
+mul r0,r0>r0 ; mul r1,r1>r2	0	3	0	4	20
+mul r0,r1>r0 ; srai r0,#>r0	5	2	1	4	20
+slli r0,#>r0 ; sh r0>[r1+#]	4	2	2	4	20
+srl r0,r1>r0 ; and r0,r2>r0	0	3	0	4	20
+sltiu r0,#>r0 ; add r0,r1>r2	2	3	1	4	20
+add r0,r1>r0 ; addi x0,#>r1 ; div r0,r1>r0	6	2	1	4	20
+add r0,r1>r0 ; andi r0,#>r0 ; sub r0,r1>r0	7	2	1	4	20
+sw r0>[r1+#] ; sltu x0,r2>r1	1	3	1	4	20
+lw [r0+#]>r0 ; lhu [r0+#]>r0	6	1	2	4	20
+sltiu r0,#>r0 ; srli r1,#>r1	4	2	2	4	20
+addi x0,#>r0 ; mul r1,r1>r1 ; add r1,r2>r2	3	3	1	4	20
+add r0,r1>r0 ; addi r1,#>r1 ; sb x0>[r0+#]	2	2	2	4	20
+addi r0,#>r1 ; slt r0,r2>r0 ; sltu x0,r1>r1 ; and r0,r1>r1	1	3	1	4	20
+slli r0,#>r0 ; add r0,r1>r1 ; lhu [r1+#]>r1	2	2	2	4	20
+lw [r0+#]>r0 ; lw [r1+#]>r2 ; sw r0>[r0+#]	1	3	3	4	20
+sub r0,r1>r1 ; xori r1,#>r0	1	2	1	4	20
+add r0,r1>r0 ; sltu r0,r1>r0	0	2	0	4	20
+xori r0,#>r0 ; and r0,r1>r0 ; sb r0>[r2+#]	1	3	2	4	20
+or r0,r1>r0 ; and r0,r2>r1	0	3	0	4	20
+add r0,r1>r0 ; addi r1,#>r1 ; lbu [r0+#]>r0	2	2	2	4	20
+add r0,r1>r0 ; lbu [r0+#]>r2 ; jalr ra,#>x0	1	3	2	4	20
+sltu x0,r0>r1 ; sub r0,r2>r2 ; sltu x0,r2>r2 ; and r1,r2>r2	0	3	0	4	20
+slt r0,r1>r1 ; slt x0,r0>r0 ; and r0,r1>r0 ; bne r0,x0	8	2	1	4	20
+mulhu r0,r1>r0 ; srli r0,#>r0 ; addi r0,#>r0	3	2	2	4	20
+xor r0,r1>r0 ; slli r1,#>r1	6	2	1	4	20
+add r0,r1>r0 ; addi r0,#>r2 ; sltu r0,r1>r1 ; sltu r2,r0>r0	2	3	1	4	20
+slt r0,r1>r1 ; sltiu r1,#>r1	2	2	1	4	20
+lhu [x0+#]>r0 ; ebreak	7	1	1	4	20
+sh r0>[r1+#] ; sh x0>[r1+#]	4	2	2	4	20
+sub r0,r1>r1 ; sltiu r1,#>r1 ; sltu x0,r0>r0 ; and r0,r1>r0	2	2	1	4	20
+addi r0,#>r1 ; sltiu r1,#>r1 ; sub x0,r1>r1 ; and r0,r1>r0	4	2	2	4	20
+sltu x0,r0>r0 ; add r0,r1>r2	0	3	0	4	20
+add r0,r1>r0 ; addi r0,#>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0	7	2	1	4	20
+slt r0,r1>r1 ; slt x0,r0>r2	0	3	0	4	20
+addi r0,#>r0 ; and r1,r2>r1 ; sltu x0,r1>r1	1	3	1	4	20
+csrrs mcause,x0>r0 ; mv r1>r2	0	3	0	4	20
+xori r0,#>r0 ; sub r0,r1>r1	1	2	1	4	20
+addi r0,#>r0 ; and r0,r1>r0 ; sll r0,r2>r0	1	3	1	4	20
+addi r0,#>r1 ; sltu r1,r0>r0 ; sub x0,r0>r0 ; or r0,r1>r0	6	2	1	4	20
+addi r0,#>r0 ; beq r0,r1	4	2	2	4	18
+sltiu r0,#>r0 ; or r0,r1>r0 ; sub x0,r0>r0	2	2	1	4	18
+lw [r0+#]>r1 ; jal >x0	4	2	2	4	18
+lbu [r0+#]>r0 ; lw [r1+#]>r1	2	2	2	4	18
+add r0,r1>r0 ; addi x0,#>r2 ; lw [r0+#]>r1	1	3	2	4	18
+mv r0>r1 ; sb r2>[r0+#]	2	3	1	4	18
+add r0,r1>r0 ; bgeu r0,r2	3	3	1	4	18
+sub r0,r1>r0 ; bltu r0,r2	3	3	1	4	18
+lw [r0+#]>r0 ; add r0,r1>r2	1	3	1	4	18
+andi r0,#>r0 ; slli r0,#>r1	4	2	2	4	18
+addi x0,#>r0 ; beq r0,x0	6	1	2	4	18
+slt x0,r0>r1 ; sltiu r2,#>r2 ; and r1,r2>r2	2	3	1	4	18
+remu r0,r1>r1 ; beq r1,x0	7	2	1	4	18
+addi r0,#>r0 ; ori r0,#>r0 ; remu r1,r0>r0	2	2	2	4	18
+sltiu r0,#>r0 ; sltiu r0,#>r0 ; and r0,r1>r0	3	2	2	4	18
+srli r0,#>r0 ; sub x0,r0>r1	6	2	1	4	18
+srli r0,#>r1 ; and r1,r2>r1	3	3	1	4	18
+add r0,r1>r0 ; addi r2,#>r2 ; lbu [r0+#]>r1 ; add r1,r2>r1	1	3	2	4	18
+sltu x0,r0>r1 ; add r1,r2>r2	0	3	0	4	18
+mv r0>r1 ; mv r0>r2 ; addi x0,#>r0	2	3	1	4	18
+xori r0,#>r1 ; add r1,r2>r1	2	3	1	4	18
+add r0,r1>r0 ; bgeu r1,r0	8	2	1	4	18
+lw [r0+#]>r0 ; sb r1>[r0+#]	2	2	2	4	18
+sltu r0,r1>r0 ; addi r0,#>r0	3	2	1	4	18
+slti r0,#>r0 ; sltiu r1,#>r1 ; and r0,r1>r0	3	2	2	4	18
+or r0,r1>r0 ; sltu x0,r0>r0 ; jal >x0	7	2	1	4	18
+addi x0,#>r0 ; sub r0,r1>r0 ; slli r0,#>r0	4	2	2	4	18
+srli r0,#>r0 ; andi r0,#>r0 ; beq r0,x0	4	1	3	4	18
+addi r0,#>r0 ; sltu x0,r0>r0 ; addi r0,#>r1	4	2	2	4	18
+add r0,r1>r0 ; xori r0,#>r2	1	3	1	4	18
+add r0,r1>r0 ; slli r1,#>r2	3	3	1	4	18
+srli r0,#>r0 ; mul r0,r1>r1	5	2	1	4	18
+sub r0,r1>r0 ; srai r0,#>r2	3	3	1	4	18
+lw [r0+#]>r0 ; lbu [r0+#]>r1	4	2	2	4	18
+lw [r0+#]>r0 ; slli r1,#>r1 ; add r0,r1>r0	4	2	2	4	18
+add r0,r1>r0 ; lw [r0+#]>r2 ; jalr ra,#>x0	1	3	2	4	18
+lw [r0+#]>r0 ; lb [r0+#]>r1	4	2	2	4	18
+add r0,r1>r0 ; lw [r0+#]>r1 ; lw [r0+#]>r0	4	2	2	4	18
+addi r0,#>r1 ; bne r0,x0	4	2	2	4	18
+mv r0>r1 ; sltiu r2,#>r2 ; sub x0,r2>r2	2	3	1	4	18
+add r0,r1>r0 ; bne r0,x0	8	2	1	4	18
+addi r0,#>r1 ; sltiu r1,#>r1 ; slli r1,#>r1	2	2	3	4	18
+lw [r0+#]>r1 ; sb r2>[r1+#]	1	3	2	4	18
+add r0,r1>r0 ; beq r0,x0	8	2	1	4	18
+srli r0,#>r1 ; srli r0,#>r0	4	2	2	4	18
+lw [r0+#]>r1 ; sb x0>[r0+#]	4	2	2	4	18
+add r0,r1>r0 ; slli r2,#>r2 ; add r0,r2>r0	3	3	1	4	18
+mv r0>r1 ; sltiu r0,#>r2	3	3	1	4	18
+sub r0,r1>r0 ; sw r2>[r0+#]	1	3	1	4	18
+sltiu r0,#>r0 ; sltu r1,r2>r1 ; or r0,r1>r0	2	3	1	4	18
+srl r0,r1>r1 ; slli r0,#>r0 ; sll r0,r2>r0	2	3	1	4	18
+and r0,r1>r2 ; mv r2>r1	0	3	0	4	18
+sub r0,r1>r2 ; addi r1,#>r1	2	3	1	4	18
+andi r0,#>r0 ; add r0,sp>r0	7	1	1	4	18
+andi r0,#>r0 ; add r0,r1>r1 ; sltu r1,r0>r0 ; add r0,r2>r0	3	3	1	4	18
+add r0,r1>r2 ; srai r2,#>r2	2	3	1	4	18
+slli r0,#>r1 ; sub r1,r0>r0 ; slli r0,#>r0	4	2	2	4	18
+sb r0>[r1+#] ; mv r2>r1	2	3	1	4	18
+srai r0,#>r0 ; and r0,r1>r0 ; sub r1,r0>r1	6	2	1	4	18
+add r0,r1>r2 ; addi r1,#>r1 ; lbu [r2+#]>r2	1	3	2	4	18
+add r0,r1>r0 ; addi x0,#>r1 ; mul r0,r1>r0	7	2	1	4	18
+sub r0,r1>r1 ; sltiu r1,#>r1 ; add r1,r2>r2	2	3	1	4	18
+mv r0>r1 ; add sp,r2>r0	0	3	0	4	18
+mv r0>r1 ; lhu [r0+#]>r0	7	2	1	4	18
+mv r0>r1 ; lhu [r2+#]>r0	3	3	1	4	18
+sub r0,r1>r2 ; addi x0,#>r1	3	3	1	4	18
+slli r0,#>r0 ; sub x0,r1>r1	6	2	1	4	18
+sll r0,r1>r0 ; slli r0,#>r0	6	2	1	4	18
+sltu r0,r1>r1 ; sltiu r1,#>r1 ; jalr ra,#>x0	2	2	2	4	18
+add r0,r1>r2 ; lw [r2+#]>r2 ; add r0,r2>r2 ; jalr r2,#>x0	1	3	2	4	18
+sub x0,r0>r1 ; or r1,r2>r1 ; srli r0,#>r0 ; sub x0,r0>r0	2	3	1	4	18
+andi r0,#>r0 ; xori r0,#>r1	2	2	2	4	18
+addi r0,#>r0 ; srli r0,#>r0 ; add r0,r1>r1	3	2	2	4	18
+div r0,r1>r0 ; addi r0,#>r0	2	2	1	4	18
+addi r0,#>r0 ; sw r1>[r0+#] ; sltu x0,r1>r1	4	2	2	4	18
+mul r0,r0>r0 ; add r0,r1>r0 ; mul r2,r2>r2	0	3	0	4	18
+div r0,r1>r0 ; addi x0,#>r1	7	2	1	4	18
+add r0,r1>r1 ; mul r0,r2>r2	0	3	0	4	18
+srai r0,#>r0 ; srai r1,#>r1 ; add r0,r1>r0	3	2	2	4	18
+mv r0>r1 ; mul r0,r2>r0	0	3	0	4	18
+sub r0,r1>r0 ; lbu [r0+#]>r1	1	2	1	4	18
+add r0,r1>r0 ; lbu [r0+#]>r0 ; sltiu r0,#>r0	2	2	2	4	18
+add r0,r1>r0 ; slli r2,#>r1 ; sub r2,r1>r2	3	3	1	4	18
+add r0,r1>r0 ; slli r0,#>r1 ; sub r0,r1>r0	3	2	1	4	18
+slli r0,#>r1 ; sub r0,r1>r0 ; add r0,r2>r0	3	3	1	4	18
+add r0,r1>r0 ; bge r0,x0	8	2	1	4	18
+add r0,r1>r0 ; lh [r2+#]>r2 ; sh r2>[r0+#]	1	3	2	4	18
+add r0,r1>r0 ; sb x0>[r0+#] ; sw r1>[r2+#]	1	3	2	4	18
+and r0,r1>r0 ; or r0,r2>r2 ; sltiu r2,#>r2	2	3	1	4	18
+srli r0,#>r0 ; add r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r1	3	2	2	4	18
+add r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1	3	2	2	4	18
+and r0,r1>r1 ; sltu x0,r1>r1 ; add r1,r2>r2	0	3	0	4	18
+and r0,r1>r2 ; slli r2,#>r2 ; or r0,r2>r2	2	3	1	4	18
+slli r0,#>r0 ; srli r0,#>r0 ; add r0,r1>r0	4	2	2	4	18
+addi r0,#>r0 ; srli r0,#>r0 ; add r0,r1>r0 ; sltu r0,r1>r1	3	2	2	4	18
+divu r0,r1>r2 ; remu r0,r1>r0 ; slli r2,#>r2	3	3	1	4	18
+addi r0,#>r0 ; remu r1,r0>r1	3	2	1	4	18
+slli r0,#>r0 ; sub r0,r1>r1 ; sub r2,r1>r1	3	3	1	4	18
+addi x0,#>r0 ; sw x0>[r1+#] ; sw x0>[r2+#]	1	3	3	4	18
+add r0,r1>r0 ; addi r2,#>r1 ; sltu r1,r2>r2	2	3	1	4	18
+slli r0,#>r1 ; add r1,r2>r1 ; add r0,r1>r2	3	3	1	4	18
+addi r0,#>r1 ; slli r1,#>r0 ; add r0,r1>r0	3	2	2	4	18
+or r0,r1>r0 ; add r0,r2>r1	0	3	0	4	18
+addi r0,#>r0 ; sltu x0,r0>r0 ; and r0,r1>r0	8	2	1	4	18
+add r0,r1>r0 ; addi x0,#>r1 ; addi x0,#>r2 ; lbu [r0+#]>r0	1	3	3	4	18
+addi r0,#>r0 ; addi r0,#>r1 ; sltu x0,r1>r1	4	2	2	4	18
+sub r0,r1>r1 ; sltiu r1,#>r1 ; add r0,r1>r1	2	2	1	4	18
+remu r0,r1>r1 ; sub r0,r1>r0 ; addi r0,#>r1	3	2	1	4	18
+sub r0,r1>r2 ; sltu x0,r2>r2 ; slli r2,#>r2	3	3	1	4	18
+srl r0,r1>r0 ; and r0,r2>r0 ; slli r1,#>r2 ; add r1,r2>r2	3	3	1	4	18
+sltu x0,r0>r0 ; srli r1,#>r1 ; and r0,r1>r0	6	2	1	4	18
+slli r0,#>r1 ; add r0,r2>r0 ; sltu r0,r2>r2	3	3	1	4	18
+addi r0,#>r0 ; or r1,r2>r1 ; sltu x0,r1>r1	2	3	1	4	18
+sub r0,r1>r1 ; sw r1>[r2+#] ; lw [r2+#]>r0 ; lw [r2+#]>r1	1	3	3	4	18
+csrrs mstatus,r0>x0 ; sltu x0,r1>r2 ; jalr ra,#>x0	1	3	1	4	18
+lhu [r0+#]>r1 ; add r0,r1>r0	8	2	1	4	18
+sll r0,r1>r0 ; xor r0,r2>r2	0	3	0	4	18
+sw r0>[r1+#] ; jal >x0	4	2	2	4	16
+sw x0>[r0+#] ; sw x0>[r0+#] ; fence	5	1	2	4	16
+sltu x0,r0>r0 ; sw r1>[r2+#]	1	3	1	4	16
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r0 ; beq r0,x0	3	2	2	4	16
+slli r0,#>r1 ; sltu x0,r2>r2	3	3	1	4	16
+addi r0,#>r0 ; beq r1,x0	4	2	2	4	16
+add r0,r1>r0 ; addi r2,#>r2 ; lbu [r0+#]>r0	1	3	2	4	16
+lw [r0+#]>r1 ; or r1,r2>r1 ; sw r1>[r0+#]	1	3	2	4	16
+lw [r0+#]>r1 ; sub r1,r2>r1	1	3	1	4	16
+csrrci mstatus,#>x0 ; mv r0>r1	5	2	1	4	16
+sltu x0,r0>r1 ; and r1,r2>r2 ; beq r2,x0	3	3	1	4	16
+and r0,r1>r0 ; addi x0,#>r1	8	2	1	4	16
+add r0,r1>r2 ; sw r1>[r0+#]	3	3	1	4	16
+csrrs mcause,x0>r0 ; csrrs mepc,x0>r1 ; csrrs mstatus,x0>r2	0	3	0	4	16
+slli r0,#>r1 ; or r0,r1>r0	6	2	1	4	16
+or r0,r1>r0 ; slli r0,#>r1	6	2	1	4	16
+sub x0,r0>r1 ; andi r1,#>r1 ; add r0,r1>r2	3	3	1	4	16
+remu r0,r1>r0 ; bne r0,x0	8	2	1	4	16
+sw r0>[r1+#] ; lw [r2+#]>r1 ; addi r1,#>r1	1	3	3	4	16
+mv r0>r1 ; mv r0>r2	0	3	0	4	16
+addi x0,#>r0 ; xori r1,#>r2	1	3	2	4	16
+add r0,r1>r0 ; remu r0,r2>r0	0	3	0	4	16
+slli r0,#>r0 ; sub r0,r1>r0	4	2	1	4	16
+addi r0,#>r0 ; sltiu r0,#>r0 ; sltiu r1,#>r1 ; and r0,r1>r1	2	2	3	4	16
+sub r0,r1>r0 ; bne r0,x0	6	2	1	4	16
+remu r0,r1>r1 ; bne r1,x0	8	2	1	4	16
+sb r0>[r1+#] ; sb x0>[r2+#]	1	3	2	4	16
+sb x0>[r0+#] ; addi x0,#>r0	6	1	2	4	16
+addi r0,#>r0 ; and r0,r1>r0	2	2	1	4	16
+sub r0,r1>r1 ; divu r1,r2>r1	0	3	0	4	16
+sw r0>[r1+#] ; xori r2,#>r2	1	3	2	4	16
+addi r0,#>r0 ; addi r1,#>r1 ; ori r0,#>r0 ; remu r1,r0>r0	2	2	3	4	16
+addi r0,#>r0 ; and r0,r1>r2	1	3	1	4	16
+addi x0,#>r0 ; sh x0>[r1+#]	4	2	2	4	16
+addi x0,#>r0 ; srli r1,#>r1 ; sll r0,r1>r0	4	2	2	4	16
+slli r0,#>r0 ; and r0,r1>r2	2	3	1	4	16
+andi r0,#>r1 ; sub r1,r2>r0	3	3	1	4	16
+addi x0,#>r0 ; srai r1,#>r1 ; sll r0,r1>r1	3	2	2	4	16
+add r0,r1>r2 ; sub x0,r2>r2	0	3	0	4	16
+add r0,r1>r2 ; ori r2,#>r2	2	3	1	4	16
+addi x0,#>r0 ; lh [r1+#]>r2	1	3	2	4	16
+sub x0,r0>r0 ; blt r1,x0	4	2	1	4	16
+lw [r0+#]>r1 ; sub r1,r2>r1 ; sw r1>[r0+#]	1	3	2	4	16
+mv r0>r1 ; lh [r0+#]>r0	6	2	1	4	16
+addi r0,#>r0 ; sub r0,r1>r1	3	2	1	4	16
+lw [r0+#]>r0 ; andi r0,#>r0	4	1	2	4	16
+add r0,r1>r0 ; lw [r0+#]>r0 ; andi r0,#>r0	4	2	2	4	16
+lw [r0+#]>r1 ; ori r1,#>r1	4	2	2	4	16
+andi r0,#>r1 ; ori r1,#>r1	4	2	2	4	16
+addi x0,#>r0 ; lw [r1+#]>r1 ; or r0,r1>r2 ; sltu x0,r2>r2	1	3	2	4	16
+sub r0,r1>r2 ; addi r2,#>r0	2	3	1	4	16
+add r0,r1>r2 ; addi r2,#>r0	2	3	1	4	16
+sltiu r0,#>r0 ; sub x0,r0>r0 ; andi r0,#>r1	3	2	2	4	16
+lbu [r0+#]>r1 ; mv r0>r2 ; addi r0,#>r0	1	3	2	4	16
+sw r0>[r1+#] ; addi x0,#>r0 ; mv r0>r1	1	2	2	4	16
+lw [sp+#]>r0 ; sub x0,r0>r0	12	1	1	4	16
+addi r0,#>r1 ; sll r2,r1>r1	1	3	1	4	16
+add r0,r1>r0 ; bltu r0,r1	8	2	1	4	16
+sub x0,r0>r0 ; ori r0,#>r1	2	2	1	4	16
+sub r0,r1>r0 ; mv r2>r1	0	3	0	4	16
+or r0,r1>r0 ; or r0,r2>r0 ; sltiu r0,#>r0	2	3	1	4	16
+lw [r0+#]>r0 ; sll r0,r1>r0 ; or r0,r2>r2	1	3	1	4	16
+sltu r0,r1>r0 ; sltiu r0,#>r2	2	3	1	4	16
+addi r0,#>r0 ; sltiu r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r1	2	2	3	4	16
+lw [r0+#]>r1 ; lb [r1+#]>r2	1	3	2	4	16
+lw [r0+#]>r1 ; mv sp>r2	1	3	1	4	16
+sub x0,r0>r1 ; jal >x0	7	2	1	4	16
+lbu [r0+#]>r0 ; xori r1,#>r1	4	2	2	4	16
+xori r0,#>r0 ; slli r0,#>r0 ; add r0,r1>r0	4	2	2	4	16
+and r0,r1>r0 ; jal >ra	8	2	1	4	16
+lbu [r0+#]>r1 ; andi r1,#>r0	4	2	2	4	16
+or r0,r1>r0 ; sw r0>[r2+#] ; jalr ra,#>x0	1	3	2	4	16
+andi r0,#>r0 ; srai r1,#>r1	4	2	2	4	16
+mv r0>r1 ; add r0,r2>r0	0	3	0	4	16
+lbu [r0+#]>r0 ; addi r0,#>r0 ; slli r0,#>r0	4	1	3	4	16
+addi x0,#>r0 ; sll r0,r1>r0 ; add r0,r2>r0	2	3	1	4	16
+slli r0,#>r1 ; add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1	3	3	1	4	16
+sb r0>[r1+#] ; addi x0,#>r1 ; jalr ra,#>x0	2	2	3	4	16
+add sp,r0>r1 ; sb x0>[r1+#]	5	2	1	4	16
+or r0,r1>r0 ; addi r0,#>r0	2	2	1	4	16
+sb x0>[r0+#] ; lbu [r1+#]>r2	1	3	2	4	16
+addi r0,#>r1 ; sub r1,r2>r2	3	3	1	4	16
+slli r0,#>r1 ; add r0,r1>r1 ; addi r1,#>r1	3	2	2	4	16
+lbu [r0+#]>r1 ; and r1,r2>r1	2	3	1	4	16
+sltu x0,r0>r1 ; sub r2,r1>r1	0	3	0	4	16
+sltu x0,r0>r1 ; sub x0,r2>r2 ; sub r2,r1>r1	0	3	0	4	16
+slli r0,#>r0 ; blt r1,x0	4	2	2	4	16
+sra r0,r1>r0 ; and r0,r2>r0	0	3	0	4	16
+sub r0,r1>r0 ; sra r2,r0>r1 ; sll r1,r0>r0 ; sub r2,r0>r2	0	3	0	4	16
+add sp,r0>r0 ; lw [r0+#]>r1	7	2	1	4	16
+srai r0,#>r0 ; bge x0,r0	6	1	2	4	16
+sltu x0,r0>r0 ; or r0,r1>r1 ; jal >x0	8	2	1	4	16
+sltu x0,r0>r0 ; sub x0,r0>r0 ; ori r0,#>r0	6	1	1	4	16
+sub r0,r1>r0 ; sltu r2,r0>r2	0	3	0	4	16
+addi x0,#>r0 ; srli r1,#>r1 ; mul r0,r1>r1	4	2	2	4	16
+sub r0,r1>r0 ; sltiu r0,#>r0 ; add r0,r2>r2	2	3	1	4	16
+lw [r0+#]>r1 ; slt x0,r1>r1	7	2	1	4	16
+slli r0,#>r1 ; sub r1,r0>r1 ; add r1,r2>r1	3	3	1	4	16
+mv r0>r1 ; div r0,r2>r0	0	3	0	4	16
+ori r0,#>r0 ; blt x0,r1	4	2	2	4	16
+sub r0,r1>r1 ; lw [r0+#]>r0	5	2	1	4	16
+sh x0>[r0+#] ; jal >x0	6	1	2	4	16
+addi x0,#>r0 ; remu r1,r0>r0	8	2	1	4	16
+srli r0,#>r0 ; mv r0>r1	6	2	1	4	16
+sb r0>[r1+#] ; add r0,r2>r0	1	3	1	4	16
+add sp,r0>r1 ; lbu [r1+#]>r1	8	2	1	4	16
+srli r0,#>r1 ; sub x0,r2>r2	2	3	1	4	16
+sub x0,r0>r0 ; or r0,r1>r0 ; sub x0,r2>r2	0	3	0	4	16
+mv r0>r1 ; xori r1,#>r1 ; and r1,r2>r1	1	3	1	4	16
+and r0,r1>r1 ; sw x0>[r2+#]	1	3	1	4	16
+or r0,r1>r0 ; srai r0,#>r0 ; mv r0>r1	6	2	1	4	16
+add r0,r1>r0 ; add r0,r2>r0 ; sltu r0,r2>r2	0	3	0	4	16
+sltu x0,r0>r0 ; sub x0,r0>r0 ; and r0,r1>r1 ; jalr ra,#>x0	1	2	1	4	16
+add r0,r1>r0 ; or r0,r2>r1	0	3	0	4	16
+and r0,r1>r0 ; xori r1,#>r1	1	2	1	4	16
+xor r0,r1>r0 ; xori r2,#>r2	1	3	1	4	16
+and r0,r1>r0 ; xori r2,#>r1	1	3	1	4	16
+xori r0,#>r0 ; and r0,r1>r0 ; xor r0,r2>r0	1	3	1	4	16
+sll r0,r1>r1 ; srli r0,#>r2	2	3	1	4	16
+mul r0,r1>r0 ; bge r0,x0	7	2	1	4	16
+or r0,r1>r0 ; srai r0,#>r1	6	2	1	4	16
+mul r0,r1>r0 ; sub r0,r2>r0 ; mul r0,r1>r0 ; jalr ra,#>x0	1	3	1	4	16
+add r0,r1>r0 ; addi x0,#>r2 ; sw x0>[r0+#]	1	3	2	4	16
+mv r0>r1 ; sw x0>[r0+#] ; addi r0,#>r0	4	2	2	4	16
+sub r0,r1>r2 ; sltu r0,r2>r1	0	3	0	4	16
+sub r0,r1>r1 ; sw r1>[r2+#] ; sb x0>[r0+#]	1	3	2	4	16
+sub r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; andi r0,#>r0	6	2	1	4	16
+addi x0,#>r0 ; andi r1,#>r1 ; sll r0,r1>r1	4	2	2	4	16
+srl r0,r1>r0 ; andi r0,#>r0 ; addi r0,#>r0	3	2	2	4	16
+and r0,r1>r0 ; bne r0,r1	8	2	1	4	16
+lbu [r0+#]>r1 ; sltiu r1,#>r1 ; sub x0,r1>r1	2	2	2	4	16
+add r0,r1>r0 ; andi r2,#>r1	3	3	1	4	16
+lw [r0+#]>r0 ; sltu x0,r0>r0	6	1	1	4	16
+or r0,r1>r0 ; srli r2,#>r2 ; sub x0,r2>r2 ; or r0,r2>r0	2	3	1	4	16
+xori r0,#>r0 ; or r0,r1>r1	2	2	1	4	16
+add r0,r1>r0 ; sw r2>[r0+#] ; lw [r0+#]>r2	1	3	2	4	16
+add r0,r1>r0 ; lw [r0+#]>r0 ; lbu [r0+#]>r0	1	2	2	4	16
+addi x0,#>r0 ; sb x0>[r1+#] ; jalr r2,#>ra	1	3	3	4	16
+add r0,r1>r0 ; lw [r0+#]>r0 ; sw x0>[r2+#]	1	3	2	4	16
+srli r0,#>r0 ; srli r1,#>r1 ; add r0,r1>r0	4	2	2	4	16
+or r0,r1>r0 ; sltiu r0,#>r2	2	3	1	4	16
+and r0,r1>r0 ; and r1,r2>r2 ; add r0,r2>r0	0	3	0	4	16
+addi r0,#>r0 ; xor r1,r2>r2	3	3	1	4	16
+addi r0,#>r0 ; srli r0,#>r0 ; add r0,r1>r0	3	2	2	4	16
+sltiu r0,#>r0 ; xori r0,#>r0	4	1	2	4	16
+addi x0,#>r0 ; lw [r1+#]>r1 ; jalr r1,#>ra	2	2	3	4	16
+sltu x0,r0>r0 ; xori r1,#>r1	2	2	1	4	16
+add r0,r1>r0 ; sw r2>[r0+#] ; jalr ra,#>x0	1	3	2	4	16
+slli r0,#>r0 ; add r0,r1>r0 ; sh x0>[r0+#]	4	2	2	4	16
+lhu [r0+#]>r0 ; beq r0,x0	6	1	2	4	16
+slli r0,#>r0 ; mul r0,r0>r0 ; slli r1,#>r1 ; mul r1,r1>r1	2	2	2	4	16
+mul r0,r0>r0 ; sub r1,r2>r1 ; mul r1,r1>r1	0	3	0	4	16
+mul r0,r0>r0 ; jal >x0	13	1	1	4	16
+add r0,r1>r0 ; add r0,r2>r2 ; lhu [r2+#]>r0	1	3	1	4	16
+sub r0,r1>r1 ; slli r1,#>r0 ; add r0,r1>r2	2	3	1	4	16
+addi r0,#>r1 ; divu r1,r2>r1	1	3	1	4	16
+and r0,r1>r0 ; sll r0,r2>r0	0	3	0	4	16
+sw x0>[r0+#] ; sw r0>[r1+#]	1	2	2	4	16
+sub x0,r0>r0 ; sra r1,r0>r2 ; mv r2>r1 ; jalr ra,#>x0	1	3	1	4	16
+sub x0,r0>r0 ; sll r1,r0>r1	0	2	0	4	16
+sra r0,r1>r0 ; sh r0>[r2+#]	2	3	1	4	16
+addi r0,#>r0 ; srai r1,#>r1 ; mul r1,r1>r1	3	2	2	4	16
+sh r0>[r1+#] ; lh [r1+#]>r0	4	2	2	4	16
+addi r0,#>r0 ; srai r0,#>r0 ; sh r0>[r1+#]	2	2	3	4	16
+sh x0>[r0+#] ; sh x0>[r0+#]	5	1	2	4	16
+add r0,r1>r0 ; slli r2,#>r1 ; add r0,r1>r1	3	3	1	4	16
+add r0,r1>r0 ; srai r2,#>r2 ; mul r2,r2>r2	3	3	1	4	16
+mul r0,r0>r0 ; srai r1,#>r1 ; mul r1,r1>r1 ; add r1,r2>r2	3	3	1	4	16
+srai r0,#>r0 ; andi r0,#>r0 ; or r0,r1>r1	3	2	2	4	16
+lw [r0+#]>r0 ; and r0,r1>r0	8	2	1	4	16
+lbu [r0+#]>r0 ; add r0,r1>r0 ; lbu [r2+#]>r2 ; add r1,r2>r2	1	3	2	4	16
+slli r0,#>r1 ; sub r0,r1>r1 ; sub r1,r2>r1	3	3	1	4	16
+sub r0,r1>r0 ; lbu [r0+#]>r2	1	3	1	4	16
+add r0,r1>r0 ; sub r2,r1>r1	0	3	0	4	16
+slli r0,#>r0 ; add r0,r1>r1 ; sub r2,r0>r0	2	3	1	4	16
+add r0,r1>r0 ; slli r2,#>r1 ; sub r2,r1>r2 ; add r0,r2>r2	3	3	1	4	16
+mul r0,r0>r0 ; sltu x0,r1>r2	0	3	0	4	16
+sltu x0,r0>r0 ; beq r0,x0	11	1	1	4	16
+lw [r0+#]>r0 ; sltu x0,r0>r1	7	2	1	4	16
+sh r0>[r1+#] ; sub x0,r0>r0 ; sh r0>[r1+#]	3	2	2	4	16
+addi r0,#>r0 ; sltu x0,r0>r0 ; add r0,r1>r1	8	2	1	4	16
+xori r0,#>r0 ; andi r0,#>r1	2	2	2	4	16
+slt r0,r1>r0 ; slt r1,r2>r2 ; sltiu r2,#>r2	2	3	1	4	16
+mulhu r0,r1>r1 ; mulhu r0,r2>r0	0	3	0	4	16
+sltiu r0,#>r0 ; xori r1,#>r1 ; andi r1,#>r1 ; or r0,r1>r0	2	2	3	4	16
+sltiu r0,#>r0 ; sub x0,r0>r0 ; and r0,r1>r1 ; jalr ra,#>x0	2	2	2	4	16
+addi r0,#>r0 ; sra r1,r0>r0	8	2	1	4	16
+addi x0,#>r0 ; sll r0,r1>r0 ; add r0,r2>r0 ; sltu r0,r2>r1	2	3	1	4	16
+addi r0,#>r1 ; sub x0,r0>r2	2	3	1	4	16
+srli r0,#>r0 ; add r0,r1>r1 ; lw [r1+#]>r0	4	2	2	4	16
+lbu [r0+#]>r0 ; lbu [r1+#]>r2 ; or r0,r2>r0	1	3	2	4	16
+add r0,r1>r0 ; lbu [r0+#]>r0 ; and r0,r2>r2	1	3	1	4	16
+or r0,r1>r2 ; andi r2,#>r1	3	3	1	4	16
+add r0,r1>r0 ; sltu x0,r0>r1 ; add r1,r2>r2	0	3	0	4	16
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; or r1,r2>r2	2	3	1	4	16
+add r0,r1>r0 ; sb x0>[r0+#] ; sw r1>[r2+#] ; jalr ra,#>x0	1	3	3	4	16
+addi r0,#>r1 ; and r0,r1>r0 ; addi r2,#>r1 ; and r1,r2>r1	1	3	2	4	16
+sltiu r0,#>r0 ; sub r1,r0>r0 ; sub x0,r1>r1	2	2	1	4	16
+mul r0,r1>r2 ; mulhsu r1,r0>r0	0	3	0	4	16
+sltu x0,r0>r0 ; sub x0,r0>r1	0	2	0	4	16
+sltu x0,r0>r1 ; srli r2,#>r2 ; sub x0,r2>r2 ; sub r2,r1>r2	2	3	1	4	16
+sltiu r0,#>r0 ; sltiu r1,#>r1 ; or r0,r1>r0 ; addi r0,#>r0	2	2	3	4	16
+addi r0,#>r1 ; sltiu r0,#>r0 ; sltu x0,r1>r1	3	2	2	4	16
+addi r0,#>r1 ; slli r1,#>r0	3	2	2	4	16
+sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0 ; addi x0,#>r1	2	2	1	4	16
+sltiu r0,#>r0 ; add r0,r1>r0 ; addi r0,#>r0	3	2	2	4	16
+sltu x0,r0>r1 ; addi r0,#>r0 ; addi r1,#>r1 ; mul r1,r2>r1	1	3	2	4	16
+xor r0,r1>r0 ; blt r0,x0	4	2	1	4	16
+sub r0,r1>r0 ; sltu x0,r0>r0 ; and r0,r2>r0	0	3	0	4	16
+sltiu r0,#>r1 ; sub x0,r1>r1 ; and r1,r2>r1	2	3	1	4	16
+add r0,r1>r0 ; add r1,r2>r2 ; lh [r0+#]>r0 ; lh [r2+#]>r2	1	3	2	4	16
+sltu x0,r0>r1 ; sub r0,r1>r1	0	2	0	4	16
+and r0,r1>r0 ; or r0,r2>r2 ; sltu x0,r2>r2	0	3	0	4	16
+srli r0,#>r0 ; or r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0	5	2	1	4	16
+addi r0,#>r0 ; sltu r1,r2>r2 ; add r0,r2>r0	1	3	1	4	16
+addi r0,#>r0 ; sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	2	2	2	4	16
+sltu x0,r0>r0 ; sw x0>[sp+#]	12	1	1	4	16
+sub r0,r1>r0 ; add r0,r2>r0 ; add r0,r1>r2 ; lbu [r2+#]>r2	1	3	1	4	16
+add r0,r1>r0 ; add r1,r2>r1 ; lh [r0+#]>r0 ; sh r0>[r1+#]	1	3	2	4	16
+add r0,r1>r0 ; lw [r0+#]>r2 ; sltu x0,r2>r0 ; sub x0,r0>r0	1	3	1	4	16
+sltu x0,r0>r0 ; slli r0,#>r0 ; sltu x0,r1>r1 ; or r0,r1>r1	2	2	1	4	16
+lbu [r0+#]>r0 ; sltu x0,r0>r0	6	1	1	4	16
+sltu x0,r0>r1 ; sub x0,r0>r2	0	3	0	4	16
+andi r0,#>r0 ; xori r0,#>r0 ; jalr ra,#>x0	2	1	3	4	16
+div r0,r1>r0 ; slli r0,#>r2	3	3	1	4	16
+or r0,r1>r0 ; addi r0,#>r1 ; sltu r1,r0>r0 ; addi r0,#>r0	2	2	2	4	16
+lbu [r0+#]>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1	8	2	1	4	16
+sll r0,r1>r0 ; lbu [r2+#]>r1	2	3	1	4	16
+sub x0,r0>r0 ; mul r0,r1>r2	0	3	0	4	16
+add r0,r1>r0 ; sltu r0,r1>r1 ; srli r0,#>r0	5	2	1	4	16
+sb x0>[r0+#] ; addi r0,#>r0 ; sb x0>[r1+#] ; addi r1,#>r1	2	2	4	4	16
+add r0,r1>r0 ; srai r2,#>r2 ; or r0,r2>r1	2	3	1	4	16
+sub x0,r0>r0 ; sub r0,r1>r1 ; addi x0,#>r0 ; beq r1,x0	4	2	2	4	16
+addi x0,#>r0 ; lbu [r1+#]>r2 ; addi r1,#>r1 ; sub x0,r2>r2	1	3	3	4	16
+sltu r0,r1>r2 ; jalr ra,#>x0	1	3	1	4	16
+sra r0,r1>r0 ; or r0,r2>r2	0	3	0	4	16
+sub r0,r1>r2 ; sb r2>[r1+#]	1	3	1	4	16
+lbu [r0+#]>r1 ; sub x0,r1>r1	5	2	1	4	16
+lbu [r0+#]>r1 ; sub x0,r1>r1 ; sb r1>[r2+#]	1	3	2	4	16
+addi r0,#>r0 ; sll r0,r1>r0	7	2	1	4	16
+slli r0,#>r0 ; sra r0,r1>r0 ; slli r1,#>r1	4	2	2	4	16
+slt r0,r1>r1 ; sltiu r1,#>r1 ; addi r1,#>r0	2	2	2	4	16
+add r0,r1>r0 ; add r0,r2>r0 ; sltu x0,r0>r0	0	3	0	4	16
+add r0,r1>r2 ; lw [r2+#]>r0 ; add r1,r2>r2	1	3	1	4	16
+csrrs mcause,x0>r0 ; blt r0,x0	8	1	1	4	16
+add r0,r1>r1 ; add r1,r2>r1	0	3	0	4	16
+lw [r0+#]>r0 ; sltu x0,r1>r1 ; slli r1,#>r1	4	2	2	4	16
+lw [r0+#]>r0 ; mul r1,r2>r1 ; add r0,r1>r1 ; lbu [r1+#]>r0	1	3	2	4	16
+sb r0>[r1+#] ; sub x0,r0>r0	1	2	1	4	16
+csrrs mstatus,r0>x0 ; beq r1,x0	8	2	1	4	16
+add r0,r1>r1 ; sltu r1,r0>r2 ; mv r1>r0	0	3	0	4	16
+addi x0,#>r0 ; sw r1>[tp+#]	4	2	2	4	16
+sltu r0,r1>r1 ; sub x0,r1>r1 ; andi r1,#>r1 ; add r1,r2>r2	3	3	1	4	16
+sub r0,r1>r0 ; sltu x0,r0>r0 ; add r0,r1>r0	0	2	0	4	16
+sltiu r0,#>r0 ; or r0,r1>r0 ; slli r0,#>r0	3	2	2	4	16
+lw [r0+#]>r1 ; or r1,r2>r2	1	3	1	4	14
+mv r0>r1 ; beq r2,x0	3	3	1	4	14
+lw [r0+#]>r0 ; bne r1,r0	4	2	2	4	14
+sub r0,r1>r0 ; lw [r2+#]>r1	1	3	1	4	14
+addi r0,#>r0 ; sltiu r0,#>r1	3	2	2	4	14
+sb r0>[r1+#] ; lw [r2+#]>r1	1	3	2	4	14
+csrrci mstatus,#>x0 ; slli r0,#>r0	5	1	2	4	14
+sw r0>[r1+#] ; beq r0,x0	4	2	2	4	14
+mv r0>r1 ; addi x0,#>r0 ; mv sp>r2	2	3	1	4	14
+add r0,r1>r0 ; andi r2,#>r2	3	3	1	4	14
+lw [r0+#]>r1 ; bge r1,x0	4	2	2	4	14
+addi r0,#>r0 ; bgeu r0,r1	4	2	2	4	14
+sltu r0,r1>r1 ; sltiu r1,#>r1 ; and r1,r2>r1	2	3	1	4	14
+lw [r0+#]>r1 ; sub r2,r1>r1	1	3	1	4	14
+andi r0,#>r0 ; bltu r1,r0	4	2	2	4	14
+lw [r0+#]>r0 ; beq r1,r0	4	2	2	4	14
+addi r0,#>r0 ; or r0,r1>r0	7	2	1	4	14
+srli r0,#>r0 ; and r0,r1>r0	6	2	1	4	14
+and r0,r1>r0 ; add r0,r2>r2	0	3	0	4	14
+lhu [r0+#]>r1 ; andi r1,#>r1	3	2	2	4	14
+andi r0,#>r1 ; srli r0,#>r0	4	2	2	4	14
+srai r0,#>r0 ; sw r0>[r1+#]	3	2	2	4	14
+sw r0>[r0+#] ; sw x0>[r0+#]	6	1	2	4	14
+addi r0,#>r0 ; sb x0>[r0+#]	2	1	2	4	14
+add r0,r1>r0 ; lw [r0+#]>r1 ; beq r1,x0	4	2	2	4	14
+mv r0>r1 ; sub r0,r2>r0	0	3	0	4	14
+sll r0,r1>r0 ; sw r0>[r2+#]	1	3	1	4	14
+and r0,r1>r0 ; addi r2,#>r1	1	3	1	4	14
+srli r0,#>r0 ; mul r0,r1>r2	3	3	1	4	14
+addi r0,#>r0 ; blt r0,r1	4	2	2	4	14
+sub r0,r1>r0 ; srl r2,r0>r0	0	3	0	4	14
+slli r0,#>r0 ; sub r1,r0>r2	3	3	1	4	14
+lbu [r0+#]>r1 ; add r0,r2>r0	3	3	1	4	14
+slli r0,#>r0 ; and r0,r1>r0	5	2	1	4	14
+add r0,r1>r0 ; blt r2,r0	3	3	1	4	14
+or r0,r1>r0 ; sltiu r0,#>r0 ; or r0,r2>r0	2	3	1	4	14
+add r0,r1>r0 ; lb [r0+#]>r2	2	3	1	4	14
+srli r0,#>r0 ; andi r0,#>r0 ; or r0,r1>r1	4	2	2	4	14
+addi x0,#>r0 ; and r1,r2>r2	2	3	1	4	14
+mv sp>r0 ; sb r1>[r2+#]	3	3	1	4	14
+andi r0,#>r1 ; mv r1>r0	8	2	1	4	14
+sltu x0,r0>r1 ; sub r2,r1>r2	0	3	0	4	14
+slli r0,#>r0 ; xor r1,r2>r2	3	3	1	4	14
+xori r0,#>r1 ; jalr ra,#>x0	2	2	2	4	14
+sub r0,r1>r0 ; slli r0,#>r0 ; slli r1,#>r1	3	2	2	4	14
+sltiu r0,#>r0 ; xori r1,#>r1 ; or r0,r1>r0	2	2	2	4	14
+srai r0,#>r0 ; addi r0,#>r1	4	2	2	4	14
+sub r0,r1>r0 ; srli r0,#>r0	6	2	1	4	14
+or r0,r1>r0 ; bge x0,r0	8	2	1	4	14
+and r0,r1>r0 ; beq r0,r1	7	2	1	4	14
+add r0,r1>r0 ; sltiu r0,#>r2	3	3	1	4	14
+add r0,r1>r0 ; srai r2,#>r1	3	3	1	4	14
+mul r0,r1>r0 ; srai r2,#>r2	3	3	1	4	14
+add r0,r1>r0 ; add r0,r2>r0 ; addi x0,#>r2	1	3	1	4	14
+sh r0>[r1+#] ; addi x0,#>r1	4	2	2	4	14
+addi x0,#>r0 ; divu r1,r2>r1	2	3	1	4	14
+div r0,r1>r1 ; addi r1,#>r1	2	2	1	4	14
+slli r0,#>r0 ; sltu x0,r1>r1 ; or r0,r1>r1	2	2	1	4	14
+addi r0,#>r0 ; mulhu r1,r2>r1	2	3	1	4	14
+sltiu r0,#>r1 ; bne r1,x0	4	2	2	4	14
+add r0,r1>r0 ; lw [r0+#]>r2 ; lbu [r2+#]>r0	1	3	2	4	14
+addi r0,#>r0 ; sub r1,r0>r2	2	3	1	4	14
+andi r0,#>r0 ; sll r1,r0>r1	6	2	1	4	14
+add r0,r1>r0 ; sw r0>[r2+#] ; sltu r0,r1>r0	3	3	1	4	14
+addi x0,#>r0 ; sltu r0,r1>r0 ; sub x0,r0>r0	8	2	1	4	14
+addi r0,#>r0 ; add r0,r1>r1 ; addi x0,#>r0	4	2	2	4	14
+slt r0,r1>r0 ; and r0,r2>r2	0	3	0	4	14
+addi r0,#>r0 ; lh [r1+#]>r1	4	2	2	4	14
+addi r0,#>r0 ; mul r1,r2>r2	2	3	1	4	14
+and r0,r1>r0 ; bge r2,r0	3	3	1	4	14
+add r0,r1>r0 ; lw [r0+#]>r0 ; slli r0,#>r0	4	2	2	4	14
+slt r0,r1>r0 ; or r0,r2>r0	0	3	0	4	14
+sw r0>[r1+#] ; sltu x0,r0>r0	5	2	1	4	14
+lw [r0+#]>r1 ; add r1,r2>r2 ; lbu [r2+#]>r2	1	3	2	4	14
+sub x0,r0>r1 ; sw r1>[r2+#]	3	3	1	4	14
+mul r0,r0>r0 ; slli r1,#>r1	4	2	1	4	14
+addi r0,#>r0 ; sra r1,r2>r1	3	3	1	4	14
+add r0,r1>r2 ; slli r1,#>r1	3	3	1	4	14
+lw [r0+#]>r0 ; blt r0,x0	6	1	2	4	14
+lh [r0+#]>r1 ; mv r1>r2	1	3	1	4	14
+mul r0,r0>r0 ; mul r1,r1>r1 ; srai r2,#>r2	3	3	1	4	14
+lw [sp+#]>ra ; sltu x0,r0>r0	12	1	1	4	14
+lhu [r0+#]>r1 ; srli r1,#>r1	3	2	2	4	14
+sltu x0,r0>r1 ; beq r1,x0	8	2	1	4	14
+lbu [x0+#]>r0 ; ebreak	6	1	1	4	14
+lhu [r0+#]>r0 ; and r0,r1>r0	6	2	1	4	14
+slti r0,#>r0 ; bne r0,x0	6	1	2	4	14
+slt r0,r1>r0 ; sltiu r2,#>r2 ; and r0,r2>r2	2	3	1	4	14
+sub r0,r1>r0 ; sub x0,r2>r1	0	3	0	4	14
+sltu x0,r0>r0 ; beq r1,x0	8	2	1	4	14
+sub r0,r1>r1 ; sltiu r1,#>r1 ; and r1,r2>r2	2	3	1	4	14
+sub r0,r1>r0 ; xor r0,r2>r1 ; xori r1,#>r1	1	3	1	4	14
+sltu r0,r1>r0 ; sltu r2,r1>r1 ; sub r1,r0>r1	0	3	0	4	14
+lw [r0+#]>r1 ; lh [r1+#]>r1	4	2	2	4	14
+lw [r0+#]>r0 ; divu r1,r0>r1	7	2	1	4	14
+andi r0,#>r0 ; xori r0,#>r0 ; slli r0,#>r0	3	1	3	4	14
+lbu [r0+#]>r0 ; sltu x0,r0>r0 ; and r0,r1>r1	6	2	1	4	14
+xori r0,#>r0 ; and r0,r1>r1 ; xori r2,#>r2	1	3	2	4	14
+sltu r0,r1>r1 ; srli r0,#>r0	5	2	1	4	14
+sll r0,r1>r0 ; and r0,r2>r2	0	3	0	4	14
+addi r0,#>r0 ; add r0,sp>r0	12	1	1	4	14
+addi x0,#>r0 ; sub r0,r1>r0 ; addi x0,#>r1 ; div r0,r1>r0	3	2	2	4	14
+lbu [r0+#]>r0 ; slli r0,#>r0 ; sub r1,r0>r1	2	2	2	4	14
+csrrs mstatus,r0>x0 ; sw r1>[r2+#]	1	3	1	4	14
+xori r0,#>r0 ; sub r0,r1>r0	1	2	1	4	14
+sltu r0,r1>r0 ; sltiu r0,#>r0 ; or r0,r2>r2	2	3	1	4	14
+sltu r0,r1>r0 ; sltiu r0,#>r0 ; and r0,r2>r2	2	3	1	4	14
+and r0,r1>r0 ; slli r0,#>r1 ; add r1,r2>r2	2	3	1	4	14
+addi r0,#>r0 ; csrrw mtvec,r0>x0	12	1	1	4	12
+addi r0,#>r0 ; jal >x0	6	1	2	4	12
+andi r0,#>r0 ; beq r0,r1	4	2	2	4	12
+slli r0,#>r1 ; add r0,r1>r1 ; sltu x0,r2>r2	3	3	1	4	12
+or r0,r1>r0 ; sub x0,r0>r0	0	2	0	4	12
+add r0,r1>r0 ; addi x0,#>r1 ; lw [r0+#]>r2	1	3	2	4	12
+addi r0,#>r0 ; sw r0>[r1+#] ; addi x0,#>r0	2	2	3	4	12
+addi r0,#>r1 ; sw r1>[r2+#] ; jalr ra,#>x0	1	3	3	4	12
+lbu [r0+#]>r0 ; jalr ra,#>x0	6	1	2	4	12
+addi r0,#>r0 ; addi r1,#>r2	1	3	2	4	12
+sw x0>[r0+#] ; bne r1,x0	4	2	2	4	12
+addi r0,#>r0 ; andi r1,#>r1	4	2	2	4	12
+sw x0>[r0+#] ; lw [r0+#]>r1	3	2	2	4	12
+addi r0,#>r0 ; sub r1,r0>r1	8	2	1	4	12
+add r0,r1>r0 ; add r0,r2>r0	0	3	0	4	12
+mv r0>r1 ; bne r0,r2	3	3	1	4	12
+add r0,r1>r2 ; jal >x0	3	3	1	4	12
+sub r0,r1>r2 ; sw x0>[r0+#]	1	3	1	4	12
+mulhu r0,r1>r2 ; srli r2,#>r2	3	3	1	4	12
+add r0,r1>r2 ; sb r2>[r1+#]	1	3	1	4	12
+add r0,r1>r0 ; srli r0,#>r0	5	2	1	4	12
+addi x0,#>r0 ; addi x0,#>r1 ; lw [r2+#]>r2	1	3	3	4	12
+xor r0,r1>r0 ; lbu [r2+#]>r1	3	3	1	4	12
+addi r0,#>r0 ; remu r0,r1>r0	5	2	1	4	12
+add r0,r1>r0 ; sw r0>[r2+#] ; jalr ra,#>x0	1	3	2	4	12
+sub r0,r1>r1 ; mv r2>r0	0	3	0	4	12
+sltu r0,r1>r0 ; or r0,r2>r0	0	3	0	4	12
+sltiu r0,#>r0 ; sltu r1,r2>r1 ; or r0,r1>r1	2	3	1	4	12
+mv r0>r1 ; jalr ra,#>x0	1	2	1	4	12
+slli r0,#>r0 ; srli r1,#>r1	4	2	2	4	12
+sub r0,r1>r1 ; bgeu r1,r2	3	3	1	4	12
+addi x0,#>r0 ; sb r1>[r2+#] ; jalr ra,#>x0	1	3	3	4	12
+divu r0,r1>r2 ; addi r2,#>r2	2	3	1	4	12
+srli r0,#>r0 ; beq r0,x0	6	1	2	4	12
+addi r0,#>r0 ; slli r0,#>r0 ; sub r1,r0>r1	4	2	2	4	12
+mul r0,r1>r1 ; mv r0>r2	0	3	0	4	12
+addi r0,#>r0 ; srl r1,r2>r1	3	3	1	4	12
+addi r0,#>r0 ; addi r1,#>r1 ; ori r0,#>r0 ; add r0,r1>r1	2	2	3	4	12
+addi x0,#>r0 ; sh r1>[r2+#]	1	3	2	4	12
+or r0,r1>r0 ; srli r0,#>r1	6	2	1	4	12
+and r0,r1>r0 ; sltiu r2,#>r2 ; and r0,r2>r2	2	3	1	4	12
+lbu [r0+#]>r0 ; sub r0,r1>r2	1	3	1	4	12
+lbu [sp+#]>r0 ; sltu x0,r0>r0	12	1	1	4	12
+ori r0,#>r0 ; sh r0>[r1+#]	3	2	2	4	12
+add r0,r1>r2 ; xori r0,#>r0 ; and r0,r2>r0	1	3	1	4	12
+srli r0,#>r1 ; addi x0,#>r0 ; sll r0,r1>r0	4	2	2	4	12
+slt x0,r0>r1 ; or r1,r2>r1	0	3	0	4	12
+sub r0,r1>r0 ; add r1,r2>r1	0	3	0	4	12
+or r0,r1>r1 ; srli r2,#>r2	3	3	1	4	12
+lw [r0+#]>r1 ; srl r1,r2>r1	3	3	1	4	12
+lbu [r0+#]>r1 ; sltu x0,r1>r1 ; jalr ra,#>x0	1	2	2	4	12
+addi r0,#>r0 ; mulhu r0,r1>r0	5	2	1	4	12
+or r0,r1>r1 ; sw r1>[r2+#]	3	3	1	4	12
+srai r0,#>r1 ; add r1,r2>r2	2	3	1	4	12
+addi r0,#>r0 ; srai r0,#>r0	5	1	2	4	12
+srai r0,#>r0 ; addi r0,#>r0	4	1	2	4	12
+or r0,r1>r0 ; srli r2,#>r1	3	3	1	4	12
+srli r0,#>r1 ; andi r0,#>r0 ; or r0,r1>r1	2	2	2	4	12
+sll r0,r1>r1 ; jal >x0	8	2	1	4	12
+sub x0,r0>r0 ; ori r0,#>r1 ; jal >x0	4	2	2	4	12
+or r0,r1>r0 ; sltu x0,r0>r0 ; or r0,r2>r0	0	3	0	4	12
+sub r0,r1>r1 ; srl r2,r1>r2	0	3	0	4	12
+add r0,r1>r0 ; add r0,r2>r0 ; bgeu r0,r1	3	3	1	4	12
+add r0,r1>r0 ; sltu r0,r2>r2	0	3	0	4	12
+srl r0,r1>r1 ; sw r1>[r2+#]	1	3	1	4	12
+mul r0,r1>r0 ; addi r0,#>r0 ; addi x0,#>r1	4	2	2	4	12
+lw [r0+#]>r0 ; lw [r1+#]>r2 ; sub r2,r0>r0	1	3	2	4	12
+slli r0,#>r1 ; xor r0,r1>r0 ; srli r0,#>r1	4	2	2	4	12
+slli r0,#>r0 ; add r0,r1>r1 ; jalr ra,#>x0	4	2	2	4	12
+slti r0,#>r0 ; sub x0,r0>r0	6	1	1	4	12
+addi r0,#>r0 ; sltu x0,r0>r0 ; slli r0,#>r1	3	2	2	4	12
+andi r0,#>r1 ; addi x0,#>r0	4	2	2	4	12
+addi x0,#>r0 ; sb x0>[r1+#] ; sb x0>[r1+#]	2	2	3	4	12
+slli r0,#>r0 ; add r0,r1>r1 ; add r1,r2>r1	3	3	1	4	12
+andi r0,#>r1 ; andi r0,#>r0	4	2	2	4	12
+sw r0>[x0+#] ; ebreak	5	1	1	4	12
+andi r0,#>r0 ; sltu x0,r0>r0 ; or r0,r1>r1	6	2	1	4	12
+lbu [r0+#]>r1 ; xori r1,#>r1	1	2	2	4	12
+sltiu r0,#>r1 ; sltu x0,r0>r2	2	3	1	4	12
+slli r0,#>r1 ; add r1,r2>r1 ; add r0,r1>r0	3	3	1	4	12
+sub x0,r0>r1 ; jalr ra,#>x0	1	2	1	4	12
+add r0,r1>r0 ; sb r2>[r0+#] ; sb r2>[r0+#]	1	3	2	4	12
+sub r0,r1>r2 ; mv r2>r0	0	3	0	4	12
+addi r0,#>r0 ; sh r1>[r2+#]	1	3	2	4	12
+lbu [r0+#]>r1 ; lw [r2+#]>r0	1	3	2	4	12
+slli r0,#>r1 ; addi r1,#>r0	2	2	2	4	12
+mv r0>r1 ; sub r0,r2>r2	0	3	0	4	12
+sub r0,r1>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0 ; and r0,r1>r0	2	2	1	4	12
+and r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1	3	2	2	4	12
+xor r0,r1>r0 ; or r0,r2>r2	0	3	0	4	12
+lbu [r0+#]>r1 ; sub x0,r2>r2	2	3	1	4	12
+sub r0,r1>r0 ; srai r0,#>r0 ; mul r0,r2>r0	3	3	1	4	12
+addi x0,#>r0 ; xori r1,#>r1 ; and r1,r2>r1	1	3	2	4	12
+srai r0,#>r0 ; mul r0,r1>r0 ; addi r0,#>r0	3	2	2	4	12
+addi r0,#>r0 ; sltu r0,r1>r2	2	3	1	4	12
+srli r0,#>r0 ; add r0,r1>r0 ; slli r0,#>r0	4	2	2	4	12
+sll r0,r1>r1 ; srli r0,#>r0 ; srl r0,r2>r0	2	3	1	4	12
+srl r0,r1>r2 ; sll r2,r1>r1	0	3	0	4	12
+sub r0,r1>r0 ; sll r0,r2>r2	0	3	0	4	12
+addi r0,#>r0 ; sll r1,r0>r0	8	2	1	4	12
+slli r0,#>r0 ; add r0,r1>r0 ; mv r0>r2	3	3	1	4	12
+mv r0>r1 ; srli r2,#>r2 ; mv r2>r0	2	3	1	4	12
+add r0,r1>r0 ; sltu r2,r0>r0 ; sltiu r0,#>r0	2	3	1	4	12
+add r0,r1>r0 ; sb x0>[r0+#] ; jal >x0	4	2	2	4	12
+srai r0,#>r0 ; sub r0,r1>r1	6	2	1	4	12
+add r0,r1>r0 ; srai r0,#>r0 ; sub r0,r2>r2	3	3	1	4	12
+slt x0,r0>r0 ; slli r0,#>r0 ; add r0,r1>r0	3	2	1	4	12
+slt r0,r1>r1 ; sltiu r2,#>r2 ; and r1,r2>r1	2	3	1	4	12
+addi x0,#>r0 ; rem r1,r2>r2	2	3	1	4	12
+add r0,r1>r0 ; lw [r0+#]>r2 ; addi x0,#>r0	1	3	2	4	12
+addi r0,#>r0 ; sltu r0,r1>r1	7	2	1	4	12
+sub x0,r0>r0 ; ori r0,#>r0 ; jalr ra,#>x0	2	1	2	4	12
+sb r0>[r1+#] ; addi r1,#>r0	4	2	2	4	12
+mv sp>r0 ; ori r1,#>r1	8	2	1	4	12
+slt r0,r1>r1 ; sub x0,r1>r1 ; and r0,r1>r0	0	2	0	4	12
+sub r0,r1>r0 ; sub r1,r2>r2	0	3	0	4	12
+lw [r0+#]>r1 ; lbu [r0+#]>r0	4	2	2	4	12
+srli r0,#>r0 ; andi r0,#>r0 ; bne r0,x0	4	1	3	4	12
+sltiu r0,#>r0 ; add r0,r1>r1 ; lbu [r1+#]>r0	2	2	2	4	12
+mv r0>r1 ; sltiu r0,#>r2 ; sub x0,r2>r2	2	3	1	4	12
+lw [r0+#]>r0 ; mul r1,r2>r1 ; add r0,r1>r0	1	3	1	4	12
+sh r0>[r1+#] ; addi x0,#>r0	4	2	2	4	12
+add r0,r1>r0 ; lbu [r2+#]>r1 ; add r0,r1>r0 ; addi r2,#>r2	1	3	2	4	12
+add r0,r1>r0 ; beq r1,x0	8	2	1	4	12
+mv r0>r1 ; addi r0,#>r0 ; sltu r0,r1>r2	2	3	1	4	12
+sw x0>[r0+#] ; sw x0>[r0+#] ; jalr ra,#>x0	4	1	3	4	12
+sb r0>[r1+#] ; addi r0,#>r0 ; addi r1,#>r1	2	2	3	4	12
+srli r0,#>r1 ; slli r1,#>r0	4	2	2	4	12
+xor r0,r1>r0 ; lw [r2+#]>r1 ; xor r0,r1>r0	3	3	1	4	12
+sub x0,r0>r0 ; and r0,r1>r0 ; add r0,r2>r0 ; addi x0,#>r2	1	3	1	4	12
+lbu [r0+#]>r1 ; addi r0,#>r0 ; xori r1,#>r1	1	2	3	4	12
+addi r0,#>r0 ; andi r0,#>r0 ; addi r0,#>r0	4	1	3	4	12
+addi r0,#>r0 ; and r1,r2>r2	2	3	1	4	12
+addi r0,#>r1 ; add r1,r2>r1 ; divu r1,r0>r1	1	3	1	4	12
+lbu [r0+#]>r1 ; lbu [r0+#]>r2 ; addi r0,#>r0	1	3	3	4	12
+addi x0,#>r0 ; add r0,r1>r2 ; sltu r2,r1>r1	2	3	1	4	12
+sw x0>[r0+#] ; addi x0,#>r0 ; sw r0>[r1+#]	2	2	3	4	12
+sltu r0,r1>r1 ; sltiu r1,#>r1 ; and r1,r2>r2	2	3	1	4	12
+sb x0>[r0+#] ; sb x0>[r0+#] ; jalr ra,#>x0	4	1	3	4	12
+lhu [r0+#]>r0 ; mv r1>r2	3	3	1	4	12
+xor r0,r1>r2 ; ori r0,#>r1 ; sub r2,r0>r2	2	3	1	4	12
+srl r0,r1>r0 ; andi r0,#>r0 ; jalr ra,#>x0	4	2	2	4	12
+addi r0,#>r0 ; srli r0,#>r0	4	1	2	4	12
+sll r0,r1>r1 ; xori r1,#>r1 ; and r1,r2>r2	1	3	1	4	12
+sb x0>[r0+#] ; sw r1>[r2+#] ; addi x0,#>r1	1	3	3	4	12
+mv r0>r1 ; sltu x0,r2>r2 ; srli r0,#>r0 ; add r0,r2>r0	3	3	1	4	12
+addi x0,#>r0 ; sltu r1,r2>r1	3	3	1	4	12
+sltu r0,r1>r1 ; sub r0,r2>r2	0	3	0	4	12
+sltu r0,r1>r0 ; sub x0,r0>r0 ; sw r1>[r2+#]	1	3	1	4	12
+sub r0,r1>r1 ; blt x0,r1	7	2	1	4	12
+xor r0,r1>r0 ; and r0,r2>r0 ; xor r0,r1>r0	0	3	0	4	12
+lh [r0+#]>r1 ; bge r1,x0	4	2	2	4	12
+slli r0,#>r0 ; add r0,r1>r0 ; sw x0>[r0+#]	4	2	2	4	12
+sub r0,r1>r0 ; sltu x0,r0>r0 ; slli r0,#>r0	2	2	1	4	12
+sub r0,r1>r1 ; sltu x0,r1>r1 ; slli r1,#>r1	2	2	1	4	12
+addi r0,#>r0 ; add r0,r1>r1 ; lbu [r1+#]>r0	2	2	2	4	12
+lbu [r0+#]>r1 ; sb x0>[r0+#]	3	2	2	4	12
+addi r0,#>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1 ; andi r1,#>r0	3	2	2	4	12
+lhu [r0+#]>r0 ; addi r0,#>r0	6	1	2	4	12
+sub r0,r1>r2 ; sltiu r1,#>r1 ; or r1,r2>r2	2	3	1	4	12
+mulhu r0,r1>r0 ; addi r2,#>r1	2	3	1	4	12
+or r0,r1>r1 ; sltiu r2,#>r2	2	3	1	4	12
+sb r0>[r1+#] ; addi r1,#>r1 ; sb r2>[r1+#]	1	3	3	4	12
+or r0,r1>r0 ; lbu [r2+#]>r1 ; or r0,r1>r0	3	3	1	4	12
+sltu x0,r0>r0 ; sw x0>[r1+#]	7	2	1	4	12
+addi r0,#>r1 ; lw [r2+#]>r0	1	3	2	4	12
+add sp,r0>r1 ; lw [r1+#]>r1	8	2	1	4	12
+slli r0,#>r0 ; add sp,r0>r1	3	2	1	4	12
+rem r0,r1>r0 ; bne r0,x0	8	2	1	4	12
+addi r0,#>r0 ; srai r1,#>r1 ; bne r1,x0	2	2	3	4	12
+add r0,r1>r0 ; lh [r0+#]>r2 ; lhu [r0+#]>r0	1	3	2	4	12
+add r0,r1>r2 ; slli r2,#>r2 ; sub r0,r1>r0	3	3	1	4	12
+slt r0,r1>r0 ; sltiu r2,#>r2 ; or r0,r2>r0	2	3	1	4	12
+add r0,r1>r0 ; add r0,r2>r1 ; sub r2,r0>r0	0	3	0	4	12
+add r0,r1>r2 ; addi r2,#>r2 ; sub r0,r1>r0	2	3	1	4	12
+add r0,r1>r2 ; sub r0,r1>r0 ; addi r0,#>r0	3	3	1	4	12
+sub r0,r1>r0 ; slli r0,#>r1 ; add r0,r1>r2	2	3	1	4	12
+slli r0,#>r0 ; mul r0,r0>r0	2	1	1	4	12
+addi x0,#>r0 ; slli r1,#>r1 ; mul r1,r1>r1	2	2	2	4	12
+addi r0,#>r0 ; addi r1,#>r1 ; sb r0>[r1+#]	2	2	3	4	12
+sb r0>[r1+#] ; addi r1,#>r1 ; lbu [r2+#]>r0	1	3	3	4	12
+sll r0,r1>r0 ; sltu x0,r0>r0 ; or r0,r2>r0	0	3	0	4	12
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; or r0,r1>r1	2	2	1	4	12
+add r0,r1>r2 ; sub r0,r1>r0 ; slli r0,#>r0	3	3	1	4	12
+sw r0>[r1+#] ; lw [r0+#]>r0	4	2	2	4	12
+sub r0,r1>r1 ; sltiu r1,#>r1 ; addi r1,#>r1	2	2	2	4	12
+addi x0,#>r0 ; xori r1,#>r1 ; sw r1>[r2+#]	1	3	3	4	12
+sltu r0,r1>r0 ; sltiu r0,#>r0 ; addi r0,#>r0	3	2	2	4	12
+add r0,r1>r2 ; sub r0,r1>r1	0	3	0	4	12
+mul r0,r1>r0 ; add r0,r2>r1	0	3	0	4	12
+mul r0,r1>r0 ; mul r0,r0>r0 ; add r0,r2>r2	0	3	0	4	12
+lbu [r0+#]>r0 ; sub r1,r0>r1	4	2	1	4	12
+mul r0,r1>r0 ; srai r2,#>r1	2	3	1	4	12
+sub r0,r1>r1 ; sb x0>[r1+#] ; mv r2>r1	1	3	1	4	12
+mul r0,r1>r0 ; srai r0,#>r1	6	2	1	4	12
+add r0,r1>r0 ; srai r2,#>r2 ; add r0,r2>r0	2	3	1	4	12
+lh [r0+#]>r0 ; mul r1,r2>r1	1	3	1	4	12
+srai r0,#>r0 ; mul r0,r0>r0 ; add r0,r1>r0 ; add r0,r2>r2	3	3	1	4	12
+slli r0,#>r0 ; add r0,r1>r1 ; mv r0>r2	2	3	1	4	12
+and r0,r1>r1 ; sw r1>[r2+#]	1	3	1	4	12
+mul r0,r1>r0 ; add r0,r2>r0 ; addi r1,#>r1	2	3	1	4	12
+add r0,r1>r0 ; slli r2,#>r2 ; add r0,r2>r2	3	3	1	4	12
+slli r0,#>r0 ; sub r1,r0>r0 ; add r0,r2>r0	3	3	1	4	12
+add r0,r1>r0 ; add r0,r2>r0 ; addi r0,#>r1	2	3	1	4	12
+add r0,r1>r0 ; addi r2,#>r2 ; lbu [r0+#]>r0 ; sub r2,r1>r2	1	3	2	4	12
+lbu [r0+#]>r1 ; mul r1,r2>r0	1	3	1	4	12
+slli r0,#>r0 ; add r0,r1>r0 ; add r0,r2>r2	3	3	1	4	12
+addi x0,#>r0 ; add r0,r1>r0	1	2	1	4	12
+or r0,r1>r0 ; andi r2,#>r1	3	3	1	4	12
+add r0,r1>r2 ; sw x0>[r2+#]	1	3	1	4	12
+slt r0,r1>r1 ; or r1,r2>r2	0	3	0	4	12
+sub r0,r1>r1 ; div r1,r2>r1	0	3	0	4	12
+remu r0,r1>r0 ; slli r0,#>r2	3	3	1	4	12
+lh [r0+#]>r0 ; bge r0,x0	6	1	2	4	12
+add r0,r1>r1 ; sh r0>[r2+#] ; sb x0>[r1+#]	1	3	2	4	12
+lbu [r0+#]>r0 ; slli r0,#>r1 ; add r0,r1>r1	3	2	2	4	12
+andi r0,#>r0 ; sltiu r0,#>r0 ; add r0,r1>r1	4	2	2	4	12
+mv r0>r1 ; lw [r0+#]>r0 ; sw r0>[r2+#]	1	3	2	4	12
+lhu [r0+#]>r0 ; slli r0,#>r1 ; add r0,r1>r1	2	2	2	4	12
+sb r0>[r1+#] ; add r0,r2>r0 ; lbu [r0+#]>r0	1	3	2	4	12
+srl r0,r1>r0 ; andi r0,#>r0 ; xori r0,#>r0	2	2	2	4	12
+slli r0,#>r1 ; sltu x0,r0>r2	3	3	1	4	12
+slli r0,#>r0 ; add r0,r1>r1 ; lh [r1+#]>r1	2	2	2	4	12
+lh [r0+#]>r0 ; beq r0,r1	4	2	2	4	12
+addi r0,#>r0 ; sb x0>[r0+#] ; jal >x0	4	1	3	4	12
+add r0,r1>r0 ; or r0,r2>r1 ; sltu x0,r1>r1	0	3	0	4	12
+addi x0,#>r0 ; add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1	1	3	1	4	12
+andi r0,#>r0 ; add r0,r1>r2 ; sltu r2,r0>r0	3	3	1	4	12
+slli r0,#>r0 ; sub x0,r1>r2 ; or r1,r2>r2	3	3	1	4	12
+addi r0,#>r1 ; sltu x0,r0>r2	1	3	1	4	12
+and r0,r1>r0 ; sub x0,r2>r2	0	3	0	4	12
+xori r0,#>r0 ; and r0,r1>r0 ; bne r0,x0	4	2	2	4	12
+sltiu r0,#>r0 ; sub r1,r0>r2	2	3	1	4	12
+sltu r0,r1>r0 ; sltiu r0,#>r0 ; sub r2,r0>r0 ; sltu r2,r0>r2	2	3	1	4	12
+mulhu r0,r1>r2 ; mul r0,r1>r0 ; bne r2,x0	3	3	1	4	12
+sub r0,r1>r2 ; sub r1,r0>r0	0	3	0	4	12
+sub r0,r1>r1 ; addi r1,#>r1 ; jalr ra,#>x0	1	2	2	4	12
+addi r0,#>r1 ; ori r1,#>r1 ; and r0,r1>r1	3	2	2	4	12
+sub r0,r1>r1 ; srai r1,#>r1 ; jalr ra,#>x0	3	2	2	4	12
+lbu [r0+#]>r1 ; xori r2,#>r2 ; and r1,r2>r2 ; sb r2>[r0+#]	1	3	3	4	12
+or r0,r1>r0 ; and r1,r2>r1	0	3	0	4	12
+slli r0,#>r0 ; or r0,r1>r0 ; and r0,r2>r1	2	3	1	4	12
+add r0,r1>r0 ; lbu [r0+#]>r0 ; mv r1>r2	1	3	1	4	12
+lw [r0+#]>r0 ; and r0,r1>r0 ; sub r0,r2>r0	1	3	1	4	12
+addi r0,#>r0 ; div r0,r1>r0 ; addi x0,#>r1	3	2	2	4	12
+add r0,r1>r0 ; lw [r0+#]>r1 ; lbu [r0+#]>r0	4	2	2	4	12
+add r0,r1>r0 ; andi r0,#>r1	3	2	1	4	12
+div r0,r1>r2 ; rem r0,r1>r1	0	3	0	4	12
+slti r0,#>r1 ; or r1,r2>r2	2	3	1	4	12
+slli r0,#>r0 ; add r0,r1>r0 ; add r1,r2>r1	3	3	1	4	12
+sub r0,r1>r0 ; sltu x0,r0>r0 ; jalr ra,#>x0	1	2	1	4	12
+srli r0,#>r0 ; andi r0,#>r0 ; jalr ra,#>x0	4	1	3	4	12
+sw r0>[r1+#] ; sb r0>[r1+#]	4	2	2	4	12
+mv r0>r1 ; sb x0>[r2+#] ; jalr ra,#>x0	1	3	2	4	12
+sltiu r0,#>r1 ; sub x0,r1>r1 ; and r1,r2>r2	2	3	1	4	12
+addi r0,#>r0 ; slli r0,#>r0 ; add r0,r1>r0 ; lhu [r0+#]>r0	2	2	3	4	12
+lw [r0+#]>r0 ; add r0,r1>r2 ; lbu [r2+#]>r2	1	3	2	4	12
+xor r0,r1>r2 ; sub r2,r1>r2	0	3	0	4	12
+addi r0,#>r1 ; sltu r1,r0>r0 ; add r1,r2>r1	2	3	1	4	12
+mulh r0,r1>r2 ; mul r0,r1>r1	0	3	0	4	12
+mulhsu r0,r1>r2 ; mul r0,r1>r1	0	3	0	4	12
+lw [r0+#]>r0 ; slli r0,#>r1 ; sub r1,r0>r1	4	2	2	4	12
+sltu x0,r0>r0 ; sub x0,r0>r1 ; jalr ra,#>x0	1	2	1	4	12
+slli r0,#>r0 ; add r0,r1>r1 ; lhu [r1+#]>r0	2	2	2	4	12
+sll r0,r1>r1 ; and r1,r2>r2	0	3	0	4	12
+addi r0,#>r0 ; sltu x0,r1>r2 ; add r1,r2>r1	1	3	1	4	12
+sub r0,r1>r1 ; add r1,r2>r1 ; sb x0>[r1+#]	1	3	1	4	12
+slli r0,#>r1 ; sub r1,r0>r2	3	3	1	4	12
+addi r0,#>r1 ; sltu x0,r1>r1 ; and r1,r2>r2	2	3	1	4	12
+mv r0>r1 ; slli r2,#>r0 ; add r0,r2>r0	2	3	1	4	12
+mv r0>r1 ; sub r0,r2>r2 ; sltu x0,r2>r2	0	3	0	4	12
+lw [r0+#]>r1 ; add r1,r2>r1 ; sb x0>[r1+#] ; lw [r0+#]>r1	1	3	3	4	12
+xor r0,r1>r2 ; xori r2,#>r2	1	3	1	4	12
+srli r0,#>r0 ; addi r0,#>r0 ; add r0,r1>r0	3	2	2	4	12
+addi r0,#>r0 ; add r0,r1>r0 ; sltu r0,r1>r2 ; mv r0>r1	2	3	1	4	12
+sb r0>[r1+#] ; add r1,r2>r0	1	3	1	4	12
+sltiu r0,#>r0 ; add r0,r1>r0 ; addi r0,#>r1	3	2	2	4	12
+sltu x0,r0>r0 ; and r0,r1>r0 ; addi x0,#>r1	2	2	1	4	12
+lbu [r0+#]>r1 ; sltu x0,r1>r1 ; addi r1,#>r1	4	2	2	4	12
+add r0,r1>r0 ; add r0,r2>r1 ; sb x0>[r1+#]	1	3	1	4	12
+lw [r0+#]>r0 ; sb x0>[r0+#] ; sb x0>[r0+#]	4	1	3	4	12
+and r0,r1>r0 ; add r0,r2>r2 ; lbu [r2+#]>r1	1	3	1	4	12
+mv r0>r1 ; sw x0>[r2+#] ; sw x0>[r0+#]	1	3	2	4	12
+sub r0,r1>r0 ; sltu x0,r0>r0 ; slli r0,#>r0 ; jalr ra,#>x0	2	2	2	4	12
+add r0,r1>r0 ; lhu [r0+#]>r1 ; lhu [r0+#]>r0	2	2	2	4	12
+sub r0,r1>r0 ; addi r0,#>r0 ; add r0,r2>r0	2	3	1	4	12
+add r0,r1>r0 ; lh [r0+#]>r0 ; lh [r2+#]>r2	1	3	2	4	12
+lbu [r0+#]>r1 ; mv r0>r2 ; sb x0>[r0+#]	1	3	2	4	12
+andi r0,#>r0 ; sltiu r1,#>r1 ; xori r0,#>r0	2	2	3	4	12
+add r0,r1>r0 ; andi r2,#>r1 ; add r0,r1>r0	3	3	1	4	12
+srli r0,#>r1 ; slli r1,#>r0 ; add r0,r1>r1	3	2	2	4	12
+lw [r0+#]>r0 ; sw x0>[r0+#] ; sw x0>[r0+#]	4	1	3	4	12
+sub r0,r1>r1 ; sltiu r1,#>r1 ; sub r0,r2>r0	2	3	1	4	12
+slt r0,r1>r0 ; sltiu r0,#>r0 ; add r0,r1>r1	2	2	1	4	12
+sltu x0,r0>r1 ; sub r0,r1>r1 ; sltu r0,r1>r0 ; sub x0,r0>r2	0	3	0	4	12
+lw [r0+#]>r0 ; sub r1,r0>r0 ; sltiu r0,#>r0	2	2	2	4	12
+andi r0,#>r0 ; addi r0,#>r0 ; ori r0,#>r0	4	1	3	4	12
+add r0,r1>r0 ; addi x0,#>r1 ; lh [r0+#]>r2	1	3	2	4	12
+lw [r0+#]>r0 ; slli r0,#>r1 ; add r0,r1>r1	3	2	2	4	12
+slli r0,#>r0 ; add r0,r1>r1 ; sltu r1,r0>r0	5	2	1	4	12
+sb x0>[r0+#] ; addi r1,#>r0	3	2	2	4	12
+sltu x0,r0>r0 ; slli r0,#>r0 ; add r0,r1>r1	4	2	1	4	12
+addi r0,#>r0 ; sltu r1,r0>r0 ; sub x0,r0>r0	1	2	1	4	12
+sub r0,r1>r0 ; sltiu r0,#>r0 ; sub r1,r0>r1	2	2	1	4	12
+add r0,r1>r0 ; sub r2,r0>r1 ; sltiu r1,#>r1	2	3	1	4	12
+addi r0,#>r1 ; mul r1,r2>r2	3	3	1	4	12
+mulh r0,r1>r1 ; srai r0,#>r0 ; sub r1,r0>r1	6	2	1	4	12
+mul r0,r1>r0 ; mulhu r1,r2>r2 ; add r0,r2>r0	0	3	0	4	12
+sll r0,r1>r0 ; lbu [r2+#]>r1 ; or r0,r1>r0 ; sb r0>[r2+#]	1	3	2	4	12
+add r0,r1>r0 ; addi r1,#>r1 ; lbu [r0+#]>r0 ; xor r0,r2>r2	1	3	2	4	12
+add r0,r1>r0 ; sltu x0,r2>r2 ; sub x0,r2>r2	0	3	0	4	12
+add r0,r1>r0 ; addi r2,#>r2 ; sltu r0,r1>r1 ; add r1,r2>r1	1	3	1	4	12
+div r0,r1>r1 ; rem r1,r2>r1	0	3	0	4	12
+addi r0,#>r1 ; sltu x0,r0>r0 ; addi r0,#>r0	1	2	2	4	12
+mul r0,r1>r0 ; mulhu r1,r2>r1 ; add r0,r1>r0	0	3	0	4	12
+xor r0,r1>r0 ; xor r1,r2>r1 ; xori r0,#>r0	1	3	1	4	12
+sb r0>[r1+#] ; sltu x0,r0>r0	7	2	1	4	12
+add r0,r1>r0 ; add r0,r2>r2 ; addi r2,#>r2 ; sltu x0,r2>r2	3	3	1	4	12
+slli r0,#>r1 ; addi r1,#>r1 ; mul r0,r1>r1	3	2	2	4	12
+srli r0,#>r1 ; add r1,sp>r1 ; lbu [r1+#]>r1	3	2	2	4	12
+or r0,r1>r1 ; sltu x0,r2>r2	0	3	0	4	12
+div r0,r1>r1 ; addi r0,#>r0 ; sltu x0,r2>r2	2	3	1	4	12
+rem r0,r1>r1 ; addi r0,#>r0 ; sltu x0,r2>r2	2	3	1	4	12
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1 ; srli r0,#>r0	2	3	1	4	12
+addi r0,#>r1 ; sltiu r1,#>r1 ; mv r1>r0	2	2	2	4	12
+addi r0,#>r1 ; sltu x0,r1>r1 ; mv r1>r0	2	2	1	4	12
+lbu [r0+#]>r1 ; add r0,r1>r0 ; lbu [r0+#]>r1	1	2	2	4	12
+add r0,r1>r0 ; sb x0>[r0+#] ; jalr ra,#>x0	1	2	2	4	12
+slli r0,#>r0 ; divu r1,r0>r1	3	2	1	4	12
+addi r0,#>r0 ; sub x0,r1>r1 ; sb r1>[r0+#]	3	2	2	4	12
+mul r0,r1>r0 ; addi r1,#>r1 ; bne r1,x0	3	2	2	4	12
+slli r0,#>r0 ; sra r0,r1>r0	4	2	1	4	12
+srli r0,#>r0 ; sub r1,r0>r0	6	2	1	4	12
+addi r0,#>r1 ; sub r0,r2>r0 ; sub r1,r2>r1	2	3	1	4	12
+slli r0,#>r0 ; ori r0,#>r0 ; sb r0>[r1+#]	2	2	3	4	12
+mulh r0,r1>r1 ; srai r0,#>r0 ; sub r0,r1>r1	6	2	1	4	12
+slli r0,#>r0 ; mul r0,r1>r0 ; add r0,r2>r0	2	3	1	4	12
+slli r0,#>r0 ; sub r1,r0>r1 ; sub r2,r0>r0	2	3	1	4	12
+slli r0,#>r1 ; sub r2,r1>r0	2	3	1	4	12
+add r0,r1>r0 ; add r0,r2>r0 ; sltu x0,r0>r0 ; jalr ra,#>x0	1	3	1	4	12
+sb x0>[r0+#] ; sb r1>[r2+#] ; jalr ra,#>x0	1	3	3	4	12
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; sub r0,r2>r0 ; lbu [r0+#]>r2	1	3	2	4	12
+csrrw mepc,r0>x0 ; csrrw mstatus,r1>x0	0	2	0	4	12
+add r0,r1>r1 ; sub r2,r1>r0	0	3	0	4	12
+addi x0,#>r0 ; csrrs mhartid,x0>r1 ; beq r1,r0	3	2	2	4	12
+csrrw pmpcfg0,x0>x0 ; csrrw pmpcfg1,x0>x0 ; csrrw pmpcfg2,x0>x0 ; csrrw pmpcfg3,x0>x0	0	0	0	4	12
+or r0,r1>r1 ; add r1,r2>r2	0	3	0	4	12
+sltu r0,r1>r1 ; add r1,r2>r1 ; add r0,r1>r0 ; sltu r0,r1>r2	0	3	0	4	12
+csrrs mtval,x0>r0 ; jal >ra	10	1	1	4	12
+slli r0,#>r1 ; add r1,r2>r2 ; divu r2,r0>r2	3	3	1	4	12
+slli r0,#>r1 ; add r0,r1>r0 ; sub r2,r0>r2	3	3	1	4	12
+add r0,r1>r0 ; csrrs mstatus,r2>x0	0	3	0	4	12
+srli r0,#>r0 ; or r0,r1>r0 ; mul r0,r2>r1	3	3	1	4	12
+add r0,r1>r0 ; sh r2>[r0+#] ; jalr ra,#>x0	1	3	2	4	12
+csrrs mtval,x0>r0 ; sw r0>[sp+#]	12	1	1	4	12
+slli r0,#>r1 ; add r1,r2>r1 ; divu r1,r0>r1	3	3	1	4	12
+lw [r0+#]>r1 ; sub r0,r2>r2	1	3	1	4	12
+mv r0>r1 ; sb r1>[r2+#] ; sub x0,r1>r1	1	3	1	4	12
+sub r0,r1>r0 ; mul r0,r0>r2 ; mulh r0,r0>r0	0	3	0	4	12
+lw [tp+#]>r0 ; mv r1>r2	1	3	1	4	12
+sub r0,r1>r0 ; sub r0,r2>r0 ; slli r0,#>r1 ; add r0,r1>r1	3	3	1	4	12
+addi r0,#>r0 ; mulhu r0,r1>r1 ; sltu r2,r0>r0 ; sub x0,r0>r0	3	3	1	4	12
+srli r0,#>r0 ; srli r1,#>r1 ; add r0,r1>r0 ; slli r0,#>r1	2	2	3	4	12
+slti r0,#>r1 ; add r0,r2>r0 ; slt r0,r2>r2	1	3	1	4	12
+lhu [r0+#]>r1 ; sub x0,r1>r1	8	2	1	4	12
+add r0,r1>r1 ; sltu r1,r0>r0 ; add r0,r2>r0 ; mv r1>r2	0	3	0	4	12
+xor r0,r1>r0 ; and r0,r2>r0 ; slli r0,#>r1	2	3	1	4	12
+sw x0>[r0+#] ; addi x0,#>r0 ; sw x0>[r1+#]	1	2	3	4	12
+slli r0,#>r0 ; sltu x0,r1>r1 ; slli r1,#>r1 ; add r0,r1>r0	3	2	2	4	12
+addi r0,#>r0 ; lbu [r1+#]>r1 ; xori r2,#>r2	1	3	3	4	12
+add r0,r1>r0 ; and r0,r2>r1	0	3	0	4	12
+addi x0,#>r0 ; sll r0,r1>r2 ; xori r2,#>r2	1	3	2	4	12
+add r0,r1>r0 ; and r0,r2>r1 ; slli r1,#>r1	3	3	1	4	12
+addi r0,#>r1 ; and r1,r2>r1 ; add r0,r1>r0	1	3	1	4	12
+addi r0,#>r0 ; sll r0,r1>r0 ; or r0,r2>r2	3	3	1	4	12
+add r0,r1>r0 ; sll r2,r0>r2 ; xori r2,#>r2	1	3	1	4	12
+sb r0>[r1+#] ; beq r0,x0	4	2	2	4	10
+mv r0>r1 ; beq r0,r2	3	3	1	4	10
+lw [r0+#]>r1 ; or r1,r2>r1	1	3	1	4	10
+sltu x0,r0>r1 ; sub r0,r1>r0	0	2	0	4	10
+sub r0,r1>r1 ; add r0,r2>r0	0	3	0	4	10
+lw [r0+#]>r0 ; sltiu r0,#>r0	6	1	2	4	10
+lw [r0+#]>r0 ; sub r0,r1>r0 ; sltiu r0,#>r0	4	2	2	4	10
+lw [r0+#]>r0 ; srli r1,#>r1	4	2	2	4	10
+lbu [r0+#]>r1 ; lw [r2+#]>r2	1	3	2	4	10
+slli r0,#>r0 ; srli r0,#>r0 ; sw r0>[r1+#]	2	2	3	4	10
+lbu [r0+#]>r0 ; lw [r1+#]>r2	1	3	2	4	10
+xor r0,r1>r0 ; sw r0>[r2+#] ; jalr ra,#>x0	1	3	2	4	10
+addi r0,#>r0 ; and r1,r2>r1	2	3	1	4	10
+add r0,r1>r0 ; sw x0>[r2+#]	1	3	1	4	10
+addi r0,#>r0 ; remu r0,r1>r1	2	2	1	4	10
+andi r0,#>r0 ; jal >x0	6	1	2	4	10
+addi r0,#>r0 ; srai r1,#>r1	4	2	2	4	10
+or r0,r1>r0 ; xor r0,r2>r2	0	3	0	4	10
+lw [r0+#]>r0 ; remu r1,r0>r0	6	2	1	4	10
+sub r0,r1>r0 ; sh r0>[r2+#]	3	3	1	4	10
+add r0,r1>r0 ; srli r2,#>r2	3	3	1	4	10
+mul r0,r1>r0 ; srli r0,#>r0	6	2	1	4	10
+and r0,r1>r0 ; or r0,r2>r0 ; jalr ra,#>x0	1	3	1	4	10
+addi x0,#>r0 ; srai r1,#>r1	4	2	2	4	10
+sltu x0,r0>r1 ; sub x0,r2>r2 ; sub r2,r1>r2 ; addi x0,#>r1	2	3	1	4	10
+slli r0,#>r0 ; srli r1,#>r1 ; add r0,r1>r1	4	2	2	4	10
+lbu [r0+#]>r1 ; sub r1,r2>r1	3	3	1	4	10
+lbu [r0+#]>r1 ; sub r1,r2>r1 ; sltu x0,r1>r1 ; add r0,r1>r1	3	3	1	4	10
+andi r0,#>r0 ; addi r0,#>r1	3	2	2	4	10
+sub r0,r1>r1 ; srli r1,#>r1	5	2	1	4	10
+lw [r0+#]>r0 ; sub r1,r2>r1	1	3	1	4	10
+addi r0,#>r0 ; srai r0,#>r1	4	2	2	4	10
+slli r0,#>r0 ; sub r0,r1>r2	3	3	1	4	10
+mul r0,r1>r0 ; srli r2,#>r2	3	3	1	4	10
+srli r0,#>r1 ; or r1,r2>r1	3	3	1	4	10
+addi r0,#>r0 ; sll r1,r0>r2	2	3	1	4	10
+slli r0,#>r0 ; slli r1,#>r1 ; srli r0,#>r0 ; srli r1,#>r1	2	2	4	4	10
+srai r0,#>r1 ; andi r0,#>r0	2	2	2	4	10
+addi x0,#>r0 ; mul r0,r1>r2	3	3	1	4	10
+slli r0,#>r0 ; add r0,r1>r1 ; jal >x0	4	2	2	4	10
+sltiu r0,#>r1 ; addi r1,#>r1	3	2	2	4	10
+mv r0>r1 ; bne r1,x0	8	2	1	4	10
+mv r0>r1 ; mv r2>r0 ; lw [r1+#]>r2	1	3	1	4	10
+sw r0>[r1+#] ; lbu [r2+#]>r1	1	3	2	4	10
+add r0,r1>r0 ; lw [r0+#]>r0 ; addi r0,#>r0	2	2	2	4	10
+sll r0,r1>r1 ; add r1,r2>r1	0	3	0	4	10
+srai r0,#>r0 ; blt r1,r0	4	2	2	4	10
+add sp,r0>r0 ; sb x0>[r0+#]	12	1	1	4	10
+lbu [r0+#]>r0 ; sw r0>[r1+#]	1	2	2	4	10
+addi x0,#>r0 ; bge r1,r0	4	2	2	4	10
+or r0,r1>r2 ; jalr ra,#>x0	1	3	1	4	10
+add r0,r1>r0 ; addi r0,#>r0 ; addi x0,#>r2	1	3	2	4	10
+lbu [r0+#]>r1 ; ori r1,#>r1 ; sb r1>[r0+#] ; addi x0,#>r1	2	2	4	4	10
+or r0,r1>r1 ; slli r2,#>r2	3	3	1	4	10
+addi r0,#>r0 ; add r0,r1>r0 ; jal >x0	4	2	2	4	10
+and r0,r1>r0 ; andi r0,#>r0	4	2	1	4	10
+srai r0,#>r0 ; mul r0,r1>r1	6	2	1	4	10
+sb r0>[r1+#] ; lw [r1+#]>r0	4	2	2	4	10
+sll r0,r1>r0 ; slli r2,#>r2	3	3	1	4	10
+sub r0,r1>r0 ; xori r2,#>r1 ; sub x0,r2>r2 ; sltu r2,r1>r1	1	3	1	4	10
+xor r0,r1>r0 ; remu r0,r2>r0	0	3	0	4	10
+lbu [r0+#]>r0 ; mv r0>r1	6	2	1	4	10
+sub r0,r1>r0 ; sltu x0,r0>r2	0	3	0	4	10
+sll r0,r1>r2 ; addi x0,#>r0	1	3	1	4	10
+srli r0,#>r0 ; sw x0>[r1+#]	4	2	2	4	10
+add r0,r1>r0 ; and r0,r2>r0	0	3	0	4	10
+sll r0,r1>r0 ; sll r2,r1>r2 ; sltu x0,r0>r0 ; or r0,r2>r0	0	3	0	4	10
+add r0,r1>r2 ; mv r2>r0	0	3	0	4	10
+srli r0,#>r1 ; sub r2,r1>r2	3	3	1	4	10
+srai r0,#>r0 ; sub r0,r1>r0 ; mul r0,r2>r0	3	3	1	4	10
+mul r0,r1>r1 ; jal >x0	8	2	1	4	10
+andi r0,#>r0 ; sll r0,r1>r0	8	2	1	4	10
+andi r0,#>r0 ; addi r0,#>r0 ; andi r0,#>r0	4	1	3	4	10
+slli r0,#>r0 ; add r0,r1>r1 ; sub r2,r1>r2	3	3	1	4	10
+xori r0,#>r0 ; jal >x0	6	1	2	4	10
+mv r0>r1 ; addi r1,#>r2	2	3	1	4	10
+sb r0>[r1+#] ; mv r1>r0	8	2	1	4	10
+rem r0,r1>r0 ; add r0,r2>r0	0	3	0	4	10
+or r0,r1>r0 ; xori r2,#>r2	1	3	1	4	10
+sltu x0,r0>r0 ; sw ra>[sp+#]	12	1	1	4	10
+lbu [r0+#]>r1 ; mv r2>r0 ; xori r0,#>r0 ; and r0,r1>r0	1	3	2	4	10
+slli r0,#>r1 ; andi r1,#>r1	4	2	2	4	10
+lhu [r0+#]>r1 ; and r1,r2>r1	1	3	1	4	10
+mv r0>r1 ; sltu x0,r0>r0	0	2	0	4	10
+and r0,r1>r0 ; sub r0,r1>r1 ; add r0,r2>r0 ; sltu x0,r1>r1	0	3	0	4	10
+addi r0,#>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; andi r0,#>r1	3	2	2	4	10
+or r0,r1>r0 ; srli r2,#>r1 ; sub x0,r1>r1 ; sub x0,r2>r2	2	3	1	4	10
+addi r0,#>r1 ; sltu x0,r1>r1 ; sltu x0,r2>r2 ; and r1,r2>r1	2	3	1	4	10
+sub r0,r1>r0 ; srl r2,r0>r2	0	3	0	4	10
+sub r0,r1>r0 ; bge r1,x0	6	2	1	4	10
+sub r0,r1>r0 ; sub r2,r0>r1	0	3	0	4	10
+mv r0>r1 ; slli r2,#>r2 ; add r0,r2>r2	3	3	1	4	10
+slli r0,#>r0 ; blt r1,r0	4	2	2	4	10
+andi r0,#>r0 ; mul r1,r2>r1	3	3	1	4	10
+mul r0,r0>r0 ; slli r1,#>r2 ; add r1,r2>r2 ; mul r2,r2>r2	2	3	1	4	10
+sub r0,r1>r2 ; slli r2,#>r0 ; add r0,r2>r0 ; mul r0,r0>r0	2	3	1	4	10
+sub r0,r1>r0 ; slli r0,#>r2 ; add r0,r2>r0 ; mul r0,r0>r0	2	3	1	4	10
+mul r0,r0>r0 ; mul r1,r1>r1 ; slli r2,#>r2 ; mul r2,r2>r2	3	3	1	4	10
+and r0,r1>r0 ; andi r2,#>r2 ; or r0,r2>r2	3	3	1	4	10
+lw [r0+#]>r0 ; bge r0,x0	5	1	2	4	10
+mul r0,r1>r1 ; sw r0>[r2+#]	1	3	1	4	10
+addi r0,#>r1 ; and r1,r2>r2 ; add r0,r2>r2	1	3	1	4	10
+mul r0,r0>r0 ; mul r1,r1>r1 ; add r0,r1>r0 ; mul r2,r2>r2	0	3	0	4	10
+add r0,r1>r0 ; div r0,r2>r2	0	3	0	4	10
+addi x0,#>r0 ; mul r1,r1>r2	2	3	1	4	10
+sub r0,r1>r2 ; sltu x0,r0>r0 ; sltu x0,r2>r2 ; and r0,r2>r2	0	3	0	4	10
+addi r0,#>r0 ; lhu [r1+#]>r1	4	2	2	4	10
+mul r0,r0>r1 ; add r1,r2>r1	0	3	0	4	10
+addi r0,#>r0 ; sltiu r0,#>r0 ; or r0,r1>r0	2	2	2	4	10
+add r0,r1>r0 ; mul r0,r2>r2	0	3	0	4	10
+xori r0,#>r0 ; srai r0,#>r0	6	1	2	4	10
+or r0,r1>r1 ; or r1,r2>r2	0	3	0	4	10
+mv r0>r1 ; addi r0,#>r0 ; slli r0,#>r0	3	2	2	4	10
+addi r0,#>r0 ; sltu x0,r0>r0 ; mv r0>r1	7	2	1	4	10
+addi x0,#>r0 ; divu r1,r0>r1	8	2	1	4	10
+sra r0,r1>r1 ; add r1,r2>r1	0	3	0	4	10
+srli r0,#>r0 ; and r0,r1>r2	2	3	1	4	10
+add r0,r1>r0 ; and r0,r2>r0 ; sub r0,r1>r2	0	3	0	4	10
+sub r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; and r0,r1>r2	0	3	0	4	10
+and r0,r1>r2 ; slli r2,#>r2 ; or r0,r2>r2 ; and r1,r2>r0	2	3	1	4	10
+mul r0,r1>r1 ; sub r2,r1>r2	0	3	0	4	10
+add r0,r1>r0 ; rem r0,r2>r0	0	3	0	4	10
+sh x0>[r0+#] ; addi x0,#>r0	6	1	2	4	10
+lhu [r0+#]>r0 ; srli r0,#>r0	6	1	2	4	10
+sltu x0,r0>r0 ; sub r1,r2>r2 ; sltu x0,r2>r2 ; and r0,r2>r2	0	3	0	4	10
+sub r0,r1>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1 ; and r0,r1>r1	0	2	0	4	10
+xor r0,r1>r1 ; or r1,r2>r2	0	3	0	4	10
+add r0,r1>r0 ; sub x0,r2>r1 ; and r0,r1>r0 ; addi r2,#>r1	1	3	1	4	10
+sub r0,r1>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1 ; and r0,r1>r0	0	2	0	4	10
+add r0,r1>r0 ; lbu [r0+#]>r2 ; addi r1,#>r0 ; sltu x0,r0>r0	1	3	2	4	10
+sltu x0,r0>r0 ; slli r0,#>r0 ; sw r0>[r1+#]	4	2	2	4	10
+srai r0,#>r0 ; mul r0,r1>r2	3	3	1	4	10
+mv r0>r1 ; addi x0,#>r0 ; sltu r0,r1>r0 ; sub x0,r0>r0	8	2	1	4	10
+divu r0,r1>r0 ; srli r2,#>r2	3	3	1	4	10
+mv r0>r1 ; slli r1,#>r2	3	3	1	4	10
+addi x0,#>r0 ; sub r0,r1>r1 ; sltu r0,r1>r0 ; sub x0,r2>r2	2	3	1	4	10
+sub x0,r0>r1 ; sltu x0,r2>r0 ; sub r1,r0>r1 ; sub x0,r2>r2	0	3	0	4	10
+sub r0,r1>r2 ; sltiu r2,#>r2 ; sltu x0,r0>r0 ; and r0,r2>r2	2	3	1	4	10
+sub r0,r1>r2 ; sltiu r2,#>r2 ; sltu x0,r0>r0 ; and r0,r2>r0	2	3	1	4	10
+sub r0,r1>r2 ; sltiu r2,#>r2 ; sltu x0,r1>r1 ; and r1,r2>r1	2	3	1	4	10
+srai r0,#>r0 ; sub r1,r0>r0	6	2	1	4	10
+xor r0,r1>r0 ; or r0,r2>r2 ; sltu x0,r2>r2	0	3	0	4	10
+add r0,r1>r2 ; lbu [r2+#]>r2 ; sltu x0,r2>r2 ; add r1,r2>r1	1	3	1	4	10
+divu r0,r1>r2 ; remu r0,r1>r0 ; sltu x0,r0>r0 ; add r0,r2>r0	0	3	0	4	10
+sub r0,r1>r1 ; sltu r0,r1>r2 ; mv r1>r0 ; sub x0,r2>r2	0	3	0	4	10
+sltu r0,r1>r0 ; sltu r2,r1>r1 ; sub r1,r0>r1 ; sltiu r2,#>r0	2	3	1	4	10
+lw [r0+#]>r1 ; addi r1,#>r1 ; sw r1>[r0+#] ; slti r1,#>r1	2	2	4	4	10
+slt r0,r1>r1 ; sub r2,r1>r2	0	3	0	4	10
+div r0,r1>r0 ; add r0,r2>r2	0	3	0	4	10
+lbu [r0+#]>r0 ; lbu [r1+#]>r1 ; sub r0,r1>r0 ; sub r0,r2>r0	1	3	2	4	10
+lw [r0+#]>r0 ; sll r1,r2>r1 ; and r0,r1>r0	1	3	1	4	10
+slti r0,#>r1 ; sub r0,r2>r2 ; sltu x0,r2>r2 ; or r1,r2>r1	2	3	1	4	10
+lbu [r0+#]>r1 ; sltu x0,r1>r1 ; sb r1>[r2+#] ; jalr ra,#>x0	1	3	3	4	10
+addi r0,#>r0 ; sltu x0,r0>r0 ; xor r1,r2>r2 ; and r0,r2>r0	3	3	1	4	10
+or r0,r1>r0 ; mul r0,r2>r1 ; sltu x0,r0>r2 ; sub x0,r0>r0	0	3	0	4	10
+srli r0,#>r0 ; add r0,r1>r0 ; andi r0,#>r1	2	2	2	4	10
+sub r0,r1>r2 ; sltu x0,r2>r2 ; sub x0,r2>r2 ; and r0,r2>r0	0	3	0	4	10
+addi r0,#>r1 ; sltu r1,r0>r0 ; sub x0,r0>r0 ; or r0,r1>r1	6	2	1	4	10
+addi sp,#>sp ; csrrw mie,x0>x0	12	0	1	4	8
+sw x0>[r0+#] ; addi r0,#>r0 ; jal >x0	4	1	3	4	8
+slli r0,#>r1 ; ori r1,#>r1	4	2	2	4	8
+sw r0>[sp+#] ; csrrs mcause,x0>r0	12	1	1	4	8
+or r0,r1>r0 ; jalr ra,#>x0	1	2	1	4	8
+addi r0,#>r0 ; lw [r1+#]>r1 ; bne r1,x0	2	2	3	4	8
+addi x0,#>r0 ; csrrci mstatus,#>x0	5	1	2	4	8
+lw [r0+#]>r0 ; bgeu r0,r1	4	2	2	4	8
+lw [r0+#]>r0 ; lw [r0+#]>r0 ; lw [r0+#]>r0	4	1	3	4	8
+sw r0>[r1+#] ; ebreak	7	2	1	4	8
+add r0,r1>r0 ; jalr r0,#>x0	6	2	1	4	8
+lw [r0+#]>r1 ; addi r1,#>r1 ; sw r1>[r0+#] ; addi x0,#>r1	2	2	4	4	8
+addi x0,#>r0 ; add r0,r1>r1	1	2	1	4	8
+add r0,r1>r0 ; csrrci mstatus,#>x0	5	2	1	4	8
+lbu [r0+#]>r1 ; ebreak	8	2	1	4	8
+add r0,r1>r0 ; bltu r0,r2	3	3	1	4	8
+mulhu r0,r1>r0 ; bne r0,x0	7	2	1	4	8
+sub r0,r1>r1 ; add r0,r2>r0 ; add r1,r2>r2	0	3	0	4	8
+lw [r0+#]>r0 ; sub r0,r1>r0	7	2	1	4	8
+addi x0,#>r0 ; lb [r1+#]>r1	4	2	2	4	8
+addi r0,#>r0 ; bltu r0,r1	4	2	2	4	8
+add r0,r1>r2 ; sltu r2,r0>r0 ; sltiu r0,#>r0	2	3	1	4	8
+sb x0>[r0+#] ; beq r1,x0	4	2	2	4	8
+sltu x0,r0>r1 ; ori r1,#>r1	4	2	1	4	8
+sltu r0,r1>r1 ; xori r1,#>r1	2	2	1	4	8
+sub r0,r1>r1 ; sw x0>[r0+#] ; sw x0>[r0+#]	4	2	2	4	8
+addi r0,#>r0 ; csrrs mie,r0>x0	12	1	1	4	8
+csrrs mstatus,x0>r0 ; andi r0,#>r0	5	1	1	4	8
+add r0,r1>r0 ; mv ra>r1 ; jalr r0,#>ra	8	2	1	4	8
+xor r0,r1>r2 ; andi r2,#>r2	3	3	1	4	8
+sw r0>[r1+#] ; sub r2,r1>r0	3	3	1	4	8
+mul r0,r1>r0 ; sltu x0,r2>r2	0	3	0	4	8
+lw [r0+#]>r0 ; sb x0>[r0+#]	6	1	2	4	8
+addi r0,#>r1 ; mv r0>r2 ; mv r1>r0	2	3	1	4	8
+sub r0,r1>r0 ; add r0,r2>r2 ; addi x0,#>r0	2	3	1	4	8
+and r0,r1>r0 ; addi x0,#>r1 ; beq r0,x0	3	2	2	4	8
+slli r0,#>r0 ; sub r1,r0>r0 ; addi r0,#>r0	2	2	2	4	8
+addi r0,#>r1 ; mv sp>r2	2	3	1	4	8
+lw [r0+#]>r1 ; add r1,r2>r1 ; sw r1>[r0+#] ; jalr ra,#>x0	1	3	3	4	8
+andi r0,#>r0 ; sll r1,r0>r0	4	2	1	4	8
+srai r0,#>r1 ; addi x0,#>r0	2	2	2	4	8
+slli r0,#>r1 ; sub r1,r0>r1 ; slli r1,#>r1 ; add r1,sp>r1	4	2	2	4	8
+add r0,r1>r0 ; addi r0,#>r0 ; remu r0,r1>r1	1	2	1	4	8
+remu r0,r1>r1 ; sub r0,r1>r1	0	2	0	4	8
+xor r0,r1>r1 ; and r1,r2>r1	0	3	0	4	8
+sltu x0,r0>r1 ; and r1,r2>r1 ; bne r1,x0	3	3	1	4	8
+lw [r0+#]>r1 ; lw [r2+#]>r0 ; sub r0,r1>r0	1	3	2	4	8
+add r0,r1>r2 ; and r1,r2>r2	0	3	0	4	8
+xor r0,r1>r0 ; jal >ra	8	2	1	4	8
+lw [r0+#]>r1 ; remu r2,r1>r1	1	3	1	4	8
+remu r0,r1>r1 ; sltiu r1,#>r1	2	2	1	4	8
+addi x0,#>r0 ; sw r0>[r1+#] ; sw x0>[r2+#]	1	3	3	4	8
+sub r0,r1>r0 ; divu r0,r2>r0	0	3	0	4	8
+sub r0,r1>r1 ; addi r1,#>r1 ; or r1,r2>r1	3	3	1	4	8
+sub r0,r1>r2 ; beq r0,r1	3	3	1	4	8
+remu r0,r1>r0 ; sw r0>[r2+#]	1	3	1	4	8
+addi r0,#>r1 ; add r1,r2>r1 ; remu r1,r0>r0 ; sub r1,r0>r1	1	3	1	4	8
+and r0,r1>r0 ; sltu x0,r2>r2 ; and r0,r2>r0	0	3	0	4	8
+sub r0,r1>r1 ; sub r2,r0>r0	0	3	0	4	8
+and r0,r1>r0 ; sltu x0,r2>r1	0	3	0	4	8
+and r0,r1>r0 ; sltu x0,r2>r1 ; and r0,r1>r0	0	3	0	4	8
+addi r0,#>r0 ; and r0,r1>r0 ; or r0,r2>r0	2	3	1	4	8
+or r0,r1>r1 ; jal >x0	8	2	1	4	8
+slli r0,#>r0 ; or r0,r1>r0 ; ori r0,#>r0	4	2	2	4	8
+srli r0,#>r0 ; sh r0>[r1+#]	4	2	2	4	8
+addi x0,#>r0 ; addi x0,#>r1 ; sb x0>[r2+#]	1	3	3	4	8
+and r0,r1>r0 ; xori r0,#>r0	2	2	1	4	8
+sub r0,r1>r1 ; bgeu r2,r1	3	3	1	4	8
+add sp,r0>r1 ; addi r2,#>r2	2	3	1	4	8
+addi r0,#>r1 ; lbu [r0+#]>r2	1	3	2	4	8
+sltu r0,r1>r2 ; add r0,r2>r2	0	3	0	4	8
+srai r0,#>r1 ; mv r1>r2	2	3	1	4	8
+lhu [r0+#]>r1 ; ori r1,#>r1	3	2	2	4	8
+addi x0,#>r0 ; sw r1>[r2+#] ; mv r1>r2	1	3	2	4	8
+add r0,r1>r0 ; and r0,r2>r2	0	3	0	4	8
+sub x0,r0>r0 ; sw x0>[r1+#]	6	2	1	4	8
+srli r0,#>r1 ; addi x0,#>r0	4	2	2	4	8
+addi x0,#>r0 ; srai r1,#>r1 ; sll r0,r1>r0	3	2	2	4	8
+addi r0,#>r1 ; sub r0,r2>r0	1	3	1	4	8
+addi x0,#>r0 ; mv r0>r1 ; jal >x0	4	2	2	4	8
+slt r0,r1>r0 ; slti r1,#>r1 ; or r0,r1>r1	3	2	1	4	8
+lw [r0+#]>r1 ; sw r2>[r0+#] ; jalr ra,#>x0	1	3	3	4	8
+sltu x0,r0>r0 ; sub r1,r0>r2	0	3	0	4	8
+lw [r0+#]>r0 ; or r0,r1>r0 ; sw r0>[r2+#]	1	3	2	4	8
+slti r0,#>r0 ; beq r0,x0	5	1	2	4	8
+add r0,r1>r0 ; bltu r1,r0	7	2	1	4	8
+sw r0>[r1+#] ; mv r2>r1	3	3	1	4	8
+andi r0,#>r1 ; srai r0,#>r0	2	2	2	4	8
+add r0,r1>r2 ; addi r0,#>r0	3	3	1	4	8
+addi x0,#>r0 ; sw r0>[r1+#] ; addi x0,#>r0	2	2	3	4	8
+srl r0,r1>r0 ; jal >x0	8	2	1	4	8
+addi r0,#>r0 ; srl r1,r0>r0	7	2	1	4	8
+or r0,r1>r0 ; sltu x0,r0>r2	0	3	0	4	8
+sub r0,r1>r0 ; addi r1,#>r1	8	2	1	4	8
+slli r0,#>r0 ; sltu r1,r2>r2	3	3	1	4	8
+or r0,r1>r0 ; sub r2,r0>r0	0	3	0	4	8
+srli r0,#>r0 ; or r0,r1>r1 ; sltu x0,r1>r1	6	2	1	4	8
+addi x0,#>r0 ; bltu r1,r0	4	2	2	4	8
+remu r0,r1>r2 ; beq r2,x0	3	3	1	4	8
+add r0,r1>r0 ; addi r0,#>r0 ; remu r0,r1>r1 ; sub r0,r1>r0	1	2	1	4	8
+lbu [r0+#]>r1 ; lw [r0+#]>r0	4	2	2	4	8
+slli r0,#>r0 ; bgeu r1,r0	4	2	2	4	8
+sh r0>[r1+#] ; lw [r1+#]>r0	4	2	2	4	8
+slti r0,#>r1 ; or r1,r2>r1	3	3	1	4	8
+slt r0,r1>r0 ; slti r1,#>r2 ; or r0,r2>r2	3	3	1	4	8
+add r0,r1>r0 ; lw [r0+#]>r0 ; mv r0>r2	1	3	1	4	8
+addi r0,#>r0 ; mv sp>r1	8	2	1	4	8
+rem r0,r1>r1 ; bne r1,x0	6	2	1	4	8
+slti r0,#>r0 ; or r0,r1>r1	2	2	1	4	8
+slti r0,#>r0 ; slti r1,#>r1 ; or r0,r1>r0	2	2	2	4	8
+mul r0,r1>r1 ; sub r2,r1>r0	0	3	0	4	8
+addi r0,#>r0 ; sltu x0,r1>r1 ; add r1,r2>r2	3	3	1	4	8
+sw r0>[r1+#] ; mv r1>r0	7	2	1	4	8
+lbu [r0+#]>r1 ; sb r2>[r0+#]	1	3	2	4	8
+srai r0,#>r0 ; mv r0>r1	6	2	1	4	8
+slli r0,#>r0 ; addi r0,#>r0 ; add r0,r1>r1	4	2	2	4	8
+srli r0,#>r0 ; slli r0,#>r0 ; add r0,r1>r0	4	2	2	4	8
+mv r0>r1 ; sw x0>[r2+#] ; jalr ra,#>x0	1	3	2	4	8
+sub r0,r1>r1 ; bge r2,r1	3	3	1	4	8
+sb x0>[r0+#] ; lw [r1+#]>r2	1	3	2	4	8
+and r0,r1>r0 ; slli r2,#>r1	3	3	1	4	8
+add r0,r1>r0 ; addi r0,#>r0 ; slli r0,#>r0	4	2	2	4	8
+srai r0,#>r0 ; add r0,r1>r0	6	2	1	4	8
+and r0,r1>r0 ; addi r0,#>r2	1	3	1	4	8
+add sp,r0>r1 ; jalr r2,#>ra	1	3	1	4	8
+xori r0,#>r0 ; slli r0,#>r1	2	2	2	4	8
+addi x0,#>r0 ; sll r0,r1>r0 ; add r0,r2>r2	2	3	1	4	8
+xori r0,#>r0 ; sb r0>[r1+#]	1	2	2	4	8
+mv r0>r1 ; andi r2,#>r0	3	3	1	4	8
+addi r0,#>r0 ; addi r1,#>r1 ; sltiu r0,#>r0	2	2	3	4	8
+addi x0,#>r0 ; sw x0>[r1+#] ; mv r2>r1	1	3	2	4	8
+lbu [r0+#]>r1 ; addi r2,#>r0	1	3	2	4	8
+add r0,r1>r1 ; sw r0>[r2+#]	1	3	1	4	8
+addi x0,#>r0 ; sltu r0,r1>r1 ; sub x0,r1>r1	8	2	1	4	8
+sb x0>[r0+#] ; sltu x0,r1>r1 ; sub x0,r1>r1	5	2	1	4	8
+addi r0,#>r1 ; mv r1>r0 ; jalr ra,#>x0	3	2	2	4	8
+sub r0,r1>r2 ; addi x0,#>r0	1	3	1	4	8
+slli r0,#>r1 ; add r1,sp>r2	3	3	1	4	8
+lw [r0+#]>r0 ; sll r1,r2>r1	1	3	1	4	8
+addi x0,#>r0 ; sll r0,r1>r0 ; addi r0,#>r0 ; slli r0,#>r1	2	2	3	4	8
+sb r0>[r1+#] ; lw [r1+#]>r2	1	3	2	4	8
+sll r0,r1>r0 ; slli r2,#>r2 ; add r0,r2>r2	3	3	1	4	8
+slli r0,#>r0 ; srai r1,#>r1	4	2	2	4	8
+add r0,r1>r2 ; addi r2,#>r1 ; sltu r2,r0>r0	2	3	1	4	8
+mv r0>r1 ; sltu r2,r0>r0	0	3	0	4	8
+addi x0,#>r0 ; bgeu r1,r0	4	2	2	4	8
+sub x0,r0>r1 ; addi r1,#>r0	6	2	1	4	8
+slli r0,#>r0 ; sll r0,r1>r0	2	2	1	4	8
+and r0,r1>r0 ; srli r0,#>r0	6	2	1	4	8
+sub x0,r0>r1 ; or r0,r1>r1 ; srli r1,#>r1	6	2	1	4	8
+sltu r0,r1>r1 ; sub r2,r1>r2	0	3	0	4	8
+sll r0,r1>r1 ; sra r0,r2>r0	0	3	0	4	8
+addi r0,#>r0 ; slli r0,#>r1 ; sub r0,r1>r0	3	2	2	4	8
+sll r0,r1>r1 ; addi x0,#>r0	1	2	1	4	8
+addi r0,#>r0 ; srl r1,r0>r2	2	3	1	4	8
+ori r0,#>r0 ; sw x0>[r1+#]	2	2	2	4	8
+and r0,r1>r0 ; mv r0>r2	0	3	0	4	8
+srli r0,#>r1 ; mulhu r1,r2>r2	3	3	1	4	8
+sub r0,r1>r0 ; mulhu r0,r2>r2 ; sub r0,r2>r0 ; srli r0,#>r0	2	3	1	4	8
+sub r0,r1>r0 ; sub r0,r2>r0 ; slli r0,#>r2 ; add r0,r2>r2	3	3	1	4	8
+addi r0,#>r0 ; blt x0,r0	6	1	2	4	8
+add r0,r1>r0 ; sltu r2,r0>r0	0	3	0	4	8
+srl r0,r1>r0 ; slli r0,#>r1	6	2	1	4	8
+mul r0,r1>r0 ; sub r2,r0>r2 ; add r1,r2>r2	0	3	0	4	8
+sub r0,r1>r1 ; lw [r2+#]>r0	1	3	1	4	8
+lw [r0+#]>r1 ; sub x0,r1>r1	7	2	1	4	8
+sltiu r0,#>r0 ; add r0,r1>r1 ; jal >x0	4	2	2	4	8
+sll r0,r1>r1 ; and r1,r2>r1	0	3	0	4	8
+ori r0,#>r0 ; sub r1,r2>r1	3	3	1	4	8
+srai r0,#>r1 ; sltu r1,r2>r2	3	3	1	4	8
+addi r0,#>r1 ; sltu r1,r2>r2	2	3	1	4	8
+lw [r0+#]>r1 ; sh r2>[r1+#]	1	3	2	4	8
+addi x0,#>r0 ; sltu x0,r1>r1 ; sub x0,r1>r1 ; and r1,r2>r2	3	3	1	4	8
+add r0,r1>r0 ; lw [r0+#]>r1 ; and r1,r2>r1	1	3	1	4	8
+ori r0,#>r0 ; or r0,r1>r0	5	2	1	4	8
+srli r0,#>r1 ; mv r1>r2	3	3	1	4	8
+mv r0>r1 ; addi x0,#>r0 ; div r2,r0>r0	3	3	1	4	8
+mv r0>r1 ; lh [r2+#]>r0	3	3	1	4	8
+lw [r0+#]>r0 ; add r0,r1>r0 ; lbu [r0+#]>r2	1	3	2	4	8
+srli r0,#>r0 ; bgeu r1,r0	4	2	2	4	8
+sub r0,r1>r2 ; addi r2,#>r0 ; sltu r0,r2>r2	2	3	1	4	8
+addi x0,#>r0 ; sll r0,r1>r0 ; addi r0,#>r0 ; ori r0,#>r0	2	2	3	4	8
+addi x0,#>r0 ; mul r0,r1>r1 ; addi r1,#>r1	3	2	2	4	8
+sub x0,r0>r1 ; xori r0,#>r2 ; sltu r1,r2>r2	1	3	1	4	8
+andi r0,#>r0 ; sll r0,r1>r0 ; or r0,r2>r0	2	3	1	4	8
+xor r0,r1>r1 ; lw [r2+#]>r0	1	3	1	4	8
+srai r0,#>r0 ; xor r1,r2>r1	2	3	1	4	8
+mul r0,r1>r1 ; slli r0,#>r0	4	2	1	4	8
+srl r0,r1>r1 ; xor r1,r2>r2	0	3	0	4	8
+and r0,r1>r0 ; xori r2,#>r2 ; and r0,r2>r0	1	3	1	4	8
+add r0,r1>r0 ; andi r2,#>r2 ; sltu r0,r1>r1	3	3	1	4	8
+addi r0,#>r0 ; lw [r1+#]>r1 ; sltu x0,r0>r0	4	2	2	4	8
+mv r0>r1 ; xori r1,#>r2	1	3	1	4	8
+addi x0,#>r0 ; sltu r0,r1>r0	8	2	1	4	8
+and r0,r1>r0 ; xori r1,#>r2	1	3	1	4	8
+xori r0,#>r0 ; and r0,r1>r0 ; xori r1,#>r1 ; and r1,r2>r1	1	3	2	4	8
+lhu [r0+#]>r1 ; lw [r0+#]>r0	4	2	2	4	8
+sltu x0,r0>r0 ; srli r1,#>r1 ; add r0,r1>r1	4	2	1	4	8
+mul r0,r1>r0 ; sh r0>[r2+#]	1	3	1	4	8
+sw r0>[r1+#] ; sh r0>[r2+#]	1	3	2	4	8
+lw [r0+#]>r0 ; srl r0,r1>r0	6	2	1	4	8
+lw [r0+#]>r1 ; add r1,r2>r1 ; lw [r1+#]>r1	1	3	2	4	8
+addi x0,#>r0 ; addi x0,#>r1 ; xori r2,#>r2	1	3	3	4	8
+sw r0>[r1+#] ; sltu r0,r2>r0	3	3	1	4	8
+mul r0,r1>r0 ; jalr ra,#>x0	1	2	1	4	8
+sub r0,r1>r1 ; sw r1>[r2+#] ; sltu r0,r1>r1	3	3	1	4	8
+lw [r0+#]>r1 ; sb r1>[r2+#] ; lw [r0+#]>r1	1	3	3	4	8
+srai r0,#>r0 ; add r0,r1>r2	2	3	1	4	8
+addi r0,#>r1 ; sub x0,r2>r2	1	3	1	4	8
+slli r0,#>r0 ; sub r0,r1>r0 ; sra r2,r0>r2	3	3	1	4	8
+lhu [r0+#]>r0 ; lhu [r1+#]>r2	1	3	2	4	8
+lhu [r0+#]>r0 ; mul r0,r1>r1	4	2	1	4	8
+srl r0,r1>r0 ; sb r0>[r2+#]	1	3	1	4	8
+add r0,r1>r2 ; lw [r2+#]>r2 ; sw r2>[r0+#]	1	3	2	4	8
+lw [r0+#]>r1 ; add r1,r2>r2 ; sltu r2,r1>r1	1	3	1	4	8
+slli r0,#>r1 ; sltu x0,r2>r2 ; sub x0,r2>r2	3	3	1	4	8
+lw [r0+#]>r1 ; sub r1,r2>r0 ; sltu r1,r0>r2	1	3	1	4	8
+sltu r0,r1>r0 ; sub r1,r2>r2 ; sltu r1,r2>r1	0	3	0	4	8
+addi r0,#>r1 ; sltu x0,r2>r2 ; sub x0,r2>r2	1	3	1	4	8
+sub r0,r1>r2 ; andi r2,#>r2	3	3	1	4	8
+or r0,r1>r0 ; sub r0,r2>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0	2	3	1	4	8
+addi r0,#>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; andi r0,#>r0	3	1	2	4	8
+add r0,r1>r0 ; lw [r0+#]>r1 ; sltu r1,r2>r1 ; sub x0,r1>r1	1	3	1	4	8
+andi r0,#>r0 ; sltu r1,r0>r0	7	2	1	4	8
+sll r0,r1>r0 ; mv r0>r2	0	3	0	4	8
+addi x0,#>r0 ; sll r0,r1>r0 ; mv r0>r2	3	3	1	4	8
+sw x0>[r0+#] ; sb x0>[r1+#]	4	2	2	4	8
+sub r0,r1>r0 ; or r0,r2>r2	0	3	0	4	8
+addi x0,#>r0 ; sra r0,r1>r0	8	2	1	4	8
+addi x0,#>r0 ; lbu [r1+#]>r2 ; xor r0,r2>r2	1	3	2	4	8
+or r0,r1>r0 ; srli r2,#>r2 ; sub x0,r2>r2 ; or r0,r2>r2	2	3	1	4	8
+addi r0,#>r0 ; xori r1,#>r1 ; and r0,r1>r0	3	2	2	4	8
+addi r0,#>r1 ; add sp,r1>r2	2	3	1	4	8
+add r0,r1>r2 ; sltu x0,r2>r2 ; sub x0,r2>r2	0	3	0	4	8
+lw [r0+#]>r0 ; sub r0,r1>r2	1	3	1	4	8
+lw [r0+#]>r0 ; sub r1,r0>r2	1	3	1	4	8
+add r0,r1>r0 ; lw [r0+#]>r0 ; and r0,r2>r2	1	3	1	4	8
+and r0,r1>r0 ; sltiu r0,#>r0 ; jalr ra,#>x0	2	2	2	4	8
+sltu r0,r1>r1 ; jal >x0	8	2	1	4	8
+sltiu r0,#>r0 ; sub x0,r0>r0 ; and r0,r1>r1 ; sub r2,r1>r2	2	3	1	4	8
+andi r0,#>r1 ; sltu x0,r1>r1 ; sub x0,r1>r1	4	2	1	4	8
+add r0,r1>r0 ; sltiu r0,#>r0 ; or r0,r2>r0	2	3	1	4	8
+sb r0>[r1+#] ; lhu [r2+#]>r0	1	3	2	4	8
+sub r0,r1>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0 ; and r0,r2>r2	2	3	1	4	8
+divu r0,r1>r0 ; mul r0,r1>r0	0	2	0	4	8
+add r0,r1>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0 ; and r0,r2>r2	2	3	1	4	8
+lbu [r0+#]>r1 ; addi x0,#>r0 ; xor r0,r1>r1	1	2	2	4	8
+xori r0,#>r0 ; or r0,r1>r1 ; xori r1,#>r2	1	3	2	4	8
+add r0,r1>r2 ; remu r1,r0>r0 ; sub r2,r0>r0	0	3	0	4	8
+add r0,r1>r0 ; sltiu r2,#>r2 ; sub r0,r2>r0	2	3	1	4	8
+addi r0,#>r1 ; andi r0,#>r0	2	2	2	4	8
+lw [r0+#]>r1 ; lw [r1+#]>r1 ; mv r0>r2 ; jalr r1,#>ra	1	3	3	4	8
+sw x0>[r0+#] ; lw [r0+#]>r0	6	1	2	4	8
+slt r0,r1>r1 ; sltiu r1,#>r2	2	3	1	4	8
+slli r0,#>r0 ; add r0,r1>r2 ; mv r1>r0	3	3	1	4	8
+add r0,r1>r0 ; slt r0,r2>r2 ; sub x0,r2>r2 ; and r0,r2>r0	0	3	0	4	8
+slli r0,#>r0 ; div r0,r1>r1	3	2	1	4	8
+sltu x0,r0>r0 ; xori r1,#>r1 ; and r0,r1>r0	2	2	1	4	8
+slli r0,#>r0 ; add r0,r1>r0 ; lh [r0+#]>r1	2	2	2	4	8
+add r0,r1>r0 ; bge r1,r0	8	2	1	4	8
+sub x0,r0>r0 ; sra r0,r1>r2 ; xori r2,#>r1	1	3	1	4	8
+sub x0,r0>r1 ; sh r1>[r2+#]	2	3	1	4	8
+lw [r0+#]>r1 ; mul r1,r2>r2	1	3	1	4	8
+sltu x0,r0>r0 ; addi r0,#>r0 ; add r0,r1>r0	2	2	1	4	8
+lw [r0+#]>r0 ; sub x0,r1>r1 ; andi r1,#>r1	3	2	2	4	8
+add r0,r1>r2 ; addi r2,#>r1	2	3	1	4	8
+add r0,r1>r0 ; add r0,r2>r2 ; slli r2,#>r2	3	3	1	4	8
+lw [r0+#]>r0 ; slli r0,#>r0 ; add r0,r1>r0	4	2	2	4	8
+div r0,r1>r0 ; bge x0,r0	8	2	1	4	8
+mul r0,r1>r0 ; remu r2,r0>r2	0	3	0	4	8
+addi x0,#>r0 ; addi x0,#>r1 ; jalr r2,#>x0	1	3	3	4	8
+div r0,r1>r0 ; mul r0,r2>r0	0	3	0	4	8
+add r0,r1>r2 ; sub r1,r0>r0	0	3	0	4	8
+add r0,r1>r0 ; add r0,r2>r2 ; addi r2,#>r2	3	3	1	4	8
+div r0,r1>r0 ; sub r0,r2>r1 ; sltiu r1,#>r1	2	3	1	4	8
+sub x0,r0>r1 ; bge r0,x0	6	2	1	4	8
+add r0,r1>r0 ; add r1,r2>r1 ; lbu [r0+#]>r2 ; lbu [r1+#]>r0	1	3	2	4	8
+sub x0,r0>r1 ; sw r0>[r2+#]	1	3	1	4	8
+addi r0,#>r1 ; add r1,r2>r2 ; rem r2,r0>r0 ; sub r2,r0>r2	1	3	1	4	8
+mv r0>r1 ; addi x0,#>r0 ; mul r0,r2>r2	3	3	1	4	8
+slt r0,r1>r2 ; sub x0,r2>r2	0	3	0	4	8
+add r0,r1>r0 ; lbu [r2+#]>r1 ; add r0,r1>r0 ; lbu [r2+#]>r1	1	3	2	4	8
+addi r0,#>r0 ; add sp,r0>r1	8	2	1	4	8
+sub x0,r0>r0 ; sra r0,r1>r0 ; xori r0,#>r2	1	3	1	4	8
+lh [r0+#]>r0 ; lhu [r1+#]>r1	1	2	2	4	8
+addi r0,#>r0 ; sub r0,r1>r0 ; sltu x0,r0>r0	2	2	1	4	8
+addi r0,#>r1 ; and r1,r2>r2	1	3	1	4	8
+mul r0,r1>r1 ; add r1,r2>r0 ; sub r2,r1>r2	0	3	0	4	8
+addi r0,#>r0 ; mul r0,r1>r1 ; add r1,r2>r1	1	3	1	4	8
+add r0,r1>r0 ; lbu [r0+#]>r1 ; lw [r2+#]>r0	1	3	2	4	8
+add r0,r1>r0 ; add r0,r2>r0 ; lbu [r0+#]>r2	1	3	1	4	8
+sub r0,r1>r1 ; mul r0,r1>r1 ; bge r1,x0	6	2	1	4	8
+sub x0,r0>r0 ; div r0,r1>r0	0	2	0	4	8
+sub x0,r0>r0 ; div r0,r1>r0 ; sub x0,r0>r0	0	2	0	4	8
+sub r0,r1>r2 ; mul r2,r2>r2	0	3	0	4	8
+add r0,r1>r0 ; addi x0,#>r1 ; mul r1,r2>r2	3	3	1	4	8
+slli r0,#>r1 ; or r0,r1>r1	4	2	1	4	8
+addi r0,#>r1 ; and r0,r1>r0 ; sltiu r0,#>r0 ; jalr ra,#>x0	2	2	3	4	8
+mul r0,r1>r0 ; slli r0,#>r0 ; jalr ra,#>x0	2	2	2	4	8
+sub x0,r0>r0 ; sll r1,r0>r2	0	3	0	4	8
+sub x0,r0>r0 ; sll r1,r0>r2 ; mv r2>r1 ; jalr ra,#>x0	1	3	1	4	8
+mul r0,r1>r0 ; lh [r2+#]>r1	3	3	1	4	8
+slli r0,#>r0 ; sra r1,r2>r1	3	3	1	4	8
+srai r0,#>r1 ; sub x0,r1>r1	6	2	1	4	8
+sll r0,r1>r0 ; srai r0,#>r0	6	2	1	4	8
+lh [r0+#]>r1 ; mv sp>r2	1	3	1	4	8
+sltu x0,r0>r1 ; sub r2,r0>r2 ; sltu x0,r2>r2 ; and r1,r2>r1	0	3	0	4	8
+srai r0,#>r0 ; slli r0,#>r0 ; sub r0,r1>r1	3	2	2	4	8
+slli r0,#>r0 ; andi r0,#>r0 ; or r0,r1>r0	4	2	2	4	8
+slli r0,#>r1 ; add sp,r1>r0	3	2	1	4	8
+slli r0,#>r0 ; add r0,r1>r1 ; mul r1,r2>r1	2	3	1	4	8
+lw [r0+#]>r0 ; blt r1,r0	4	2	2	4	8
+add r0,r1>r0 ; slli r2,#>r1 ; sub r0,r1>r0	2	3	1	4	8
+sb r0>[r1+#] ; sb x0>[r1+#] ; sb r0>[r1+#]	2	2	3	4	8
+sub r0,r1>r2 ; mul r1,r1>r1	0	3	0	4	8
+and r0,r1>r1 ; lbu [r2+#]>r0	1	3	1	4	8
+lbu [r0+#]>r0 ; slli r0,#>r1 ; sub r0,r1>r1	3	2	2	4	8
+add r0,r1>r0 ; add r0,r2>r0 ; slli r2,#>r1	2	3	1	4	8
+addi x0,#>r0 ; xor r1,r2>r2	1	3	1	4	8
+sub r0,r1>r0 ; mul r1,r2>r1	0	3	0	4	8
+sub r0,r1>r0 ; slli r1,#>r1 ; sub r2,r1>r1	2	3	1	4	8
+add r0,r1>r0 ; slli r1,#>r1 ; sub r2,r1>r2	2	3	1	4	8
+add r0,r1>r0 ; addi x0,#>r1 ; sw r1>[r0+#]	3	2	2	4	8
+addi x0,#>r0 ; sw r1>[r1+#]	3	2	2	4	8
+sw r0>[r1+#] ; sltu x0,r0>r1	1	2	1	4	8
+rem r0,r1>r1 ; slli r1,#>r1 ; add r1,r2>r2	3	3	1	4	8
+sb x0>[r0+#] ; lhu [r1+#]>r0	1	2	2	4	8
+mv r0>r1 ; sltu x0,r2>r2 ; addi r2,#>r2	3	3	1	4	8
+or r0,r1>r0 ; sw r2>[r2+#]	1	3	1	4	8
+sw r0>[r0+#] ; lw [r1+#]>r0	4	2	2	4	8
+mv r0>r1 ; sw r0>[r0+#] ; sw r0>[r0+#]	4	2	2	4	8
+sub r0,r1>r0 ; xori r0,#>r1	1	2	1	4	8
+srli r0,#>r1 ; srli r0,#>r0 ; add r0,r1>r0	3	2	2	4	8
+slli r0,#>r0 ; div r0,r1>r0 ; addi x0,#>r1 ; mul r0,r0>r0	4	2	2	4	8
+mul r0,r1>r1 ; xori r2,#>r2	2	3	1	4	8
+sub r0,r1>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; and r0,r1>r0	0	2	0	4	8
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sltu x0,r1>r2 ; and r0,r2>r2	0	3	0	4	8
+andi r0,#>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0 ; andi r0,#>r0	3	1	3	4	8
+lh [r0+#]>r1 ; slt x0,r1>r1	6	2	1	4	8
+sub r0,r1>r1 ; sltu x0,r1>r1 ; addi r1,#>r1 ; add r1,r2>r1	2	3	1	4	8
+remu r0,r1>r1 ; slli r1,#>r1	6	2	1	4	8
+lbu [r0+#]>r1 ; sb x0>[r2+#]	1	3	2	4	8
+add r0,r1>r0 ; slli r2,#>r2 ; add r1,r2>r1	3	3	1	4	8
+srli r0,#>r0 ; and r0,r1>r1	6	2	1	4	8
+addi r0,#>r1 ; mul r1,r2>r0	2	3	1	4	8
+sub r0,r1>r0 ; sltu x0,r0>r0 ; sltu x0,r1>r1 ; and r0,r1>r0	0	2	0	4	8
+sltiu r0,#>r0 ; srli r1,#>r1 ; and r0,r1>r1	4	2	2	4	8
+add r0,r1>r2 ; lw [r2+#]>r2 ; lw [r2+#]>r2	1	3	2	4	8
+andi r0,#>r1 ; slli r1,#>r0	3	2	2	4	8
+sub r0,r1>r1 ; sltu x0,r1>r1 ; addi r1,#>r1 ; add r1,r2>r2	2	3	1	4	8
+add r0,r1>r0 ; add r1,r2>r2 ; lh [r0+#]>r0 ; sh r0>[r2+#]	1	3	2	4	8
+sub x0,r0>r1 ; and r1,r2>r2	0	3	0	4	8
+or r0,r1>r0 ; lw [r2+#]>r1 ; or r0,r1>r0	1	3	1	4	8
+add r0,r1>r0 ; lbu [r2+#]>r1 ; lw [r0+#]>r0	1	3	2	4	8
+sub x0,r0>r0 ; sub r0,r1>r2	0	3	0	4	8
+sub x0,r0>r1 ; mv r1>r2	0	3	0	4	8
+srl r0,r1>r0 ; addi x0,#>r1	1	2	1	4	8
+sltiu r0,#>r0 ; sub r1,r0>r0 ; sltu r1,r0>r2	2	3	1	4	8
+srli r0,#>r0 ; mul r0,r1>r1 ; slli r0,#>r0	4	2	2	4	8
+andi r0,#>r0 ; srl r1,r0>r1	6	2	1	4	8
+addi r0,#>r1 ; mulhu r1,r2>r1	3	3	1	4	8
+xori r0,#>r0 ; andi r0,#>r0 ; or r0,r1>r1	2	2	2	4	8
+sub r0,r1>r0 ; sltiu r0,#>r0 ; sltu x0,r2>r1 ; and r0,r1>r0	2	3	1	4	8
+sltu r0,r1>r2 ; mv r0>r1 ; beq r2,x0	3	3	1	4	8
+xor r0,r1>r0 ; or r0,r2>r0	0	3	0	4	8
+sltu r0,r1>r2 ; sltu x0,r0>r1 ; sub x0,r0>r0	0	3	0	4	8
+slt r0,r1>r1 ; xori r0,#>r2	1	3	1	4	8
+addi x0,#>r0 ; mv r1>r2 ; sub r0,r1>r0	2	3	1	4	8
+xori r0,#>r0 ; and r0,r1>r1 ; addi x0,#>r0	1	2	2	4	8
+ori r0,#>r0 ; and r0,r1>r0	7	2	1	4	8
+slt x0,r0>r0 ; beq r1,r0	8	2	1	4	8
+slt r0,r1>r0 ; or r0,r2>r0 ; addi r1,#>r2	1	3	1	4	8
+and r0,r1>r2 ; ori r2,#>r2	2	3	1	4	8
+add r0,r1>r0 ; lw [r0+#]>r1 ; sw r2>[r0+#] ; jalr ra,#>x0	1	3	3	4	8
+mv r0>r1 ; mv r1>r2 ; jalr ra,#>x0	1	3	1	4	8
+add r0,r1>r0 ; add r0,r2>r1 ; slli r1,#>r1	3	3	1	4	8
+mv r0>r1 ; sub r2,r0>r2 ; addi r2,#>r2	2	3	1	4	8
+add r0,r1>r0 ; rem r0,r2>r0 ; add r0,r2>r0 ; rem r0,r2>r2	0	3	0	4	8
+rem r0,r1>r0 ; addi x0,#>r1	7	2	1	4	8
+slt x0,r0>r0 ; mul r0,r1>r0	0	2	0	4	8
+mv r0>r1 ; or r0,r2>r0 ; sltu x0,r0>r0	0	3	0	4	8
+sltu x0,r0>r0 ; addi r0,#>r0 ; jalr ra,#>x0	3	1	2	4	8
+lw [r0+#]>r1 ; addi r0,#>r0 ; slt x0,r1>r1	4	2	2	4	8
+sltu r0,r1>r1 ; srli r2,#>r2 ; add r1,r2>r1	3	3	1	4	8
+lh [r0+#]>r0 ; bge r1,r0	4	2	2	4	8
+sub r0,r1>r1 ; slt r2,r1>r2 ; sltiu r2,#>r2	2	3	1	4	8
+slli r0,#>r0 ; add r0,r1>r1 ; sh x0>[r1+#]	2	2	2	4	8
+add r0,r1>r2 ; sltiu r2,#>r2	2	3	1	4	8
+add r0,r1>r0 ; add r1,r2>r1 ; lbu [r0+#]>r0 ; lbu [r1+#]>r1	1	3	2	4	8
+slli r0,#>r0 ; add r0,r1>r0 ; mul r0,r2>r0	3	3	1	4	8
+lh [r0+#]>r0 ; slt r1,r0>r1	7	2	1	4	8
+add r0,r1>r0 ; lhu [r0+#]>r0 ; andi r0,#>r0	3	2	2	4	8
+xor r0,r1>r1 ; or r1,r2>r2 ; sltiu r2,#>r2	2	3	1	4	8
+slli r0,#>r0 ; add r0,r1>r0 ; sub r2,r0>r0 ; sltu x0,r0>r0	3	3	1	4	8
+add r0,r1>r0 ; add r0,r2>r0 ; divu r0,r1>r0	0	3	0	4	8
+sltu x0,r0>r1 ; sltiu r0,#>r0	2	2	1	4	8
+add r0,r1>r0 ; sub x0,r2>r1 ; and r0,r1>r1 ; addi r2,#>r0	1	3	1	4	8
+slt r0,r1>r0 ; sltiu r2,#>r2 ; and r0,r2>r0	2	3	1	4	8
+addi r0,#>r0 ; slt r0,r1>r2	3	3	1	4	8
+xor r0,r1>r1 ; remu r1,r2>r1	0	3	0	4	8
+lbu [r0+#]>r1 ; addi r0,#>r0 ; xor r1,r2>r2	1	3	2	4	8
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1 ; srli r1,#>r2	2	3	1	4	8
+sub r0,r1>r1 ; addi r1,#>r2 ; sltu r2,r1>r1	2	3	1	4	8
+slli r0,#>r1 ; andi r1,#>r1 ; add r0,r1>r0 ; sltu r0,r1>r1	3	2	2	4	8
+slt r0,r1>r2 ; sltiu r2,#>r2 ; sltu r0,r1>r0	2	3	1	4	8
+mv r0>r1 ; sltiu r2,#>r0	2	3	1	4	8
+sb x0>[r0+#] ; sub r0,r1>r2	1	3	1	4	8
+srli r0,#>r0 ; addi r0,#>r0 ; mv r0>r1	4	2	2	4	8
+lb [r0+#]>r1 ; slt x0,r1>r2	2	3	1	4	8
+and r0,r1>r0 ; sub x0,r0>r0 ; and r0,r2>r0	0	3	0	4	8
+divu r0,r1>r0 ; sltiu r2,#>r2	2	3	1	4	8
+or r0,r1>r0 ; add r0,r2>r0 ; addi r0,#>r1	3	3	1	4	8
+or r0,r1>r0 ; addi r0,#>r1 ; and r0,r1>r1	1	2	1	4	8
+slt x0,r0>r0 ; sltiu r1,#>r1	2	2	1	4	8
+slli r0,#>r0 ; add r0,r1>r0 ; sltu x0,r2>r2	3	3	1	4	8
+addi r0,#>r0 ; sltiu r0,#>r0 ; sub r1,r0>r1	2	2	2	4	8
+mv r0>r1 ; sltu x0,r0>r2 ; addi r2,#>r2	3	3	1	4	8
+sltu x0,r0>r1 ; sub x0,r1>r1 ; and r1,r2>r2 ; mv r2>r0	0	3	0	4	8
+lw [r0+#]>r1 ; slli r1,#>r1 ; add r0,r1>r1	4	2	2	4	8
+srai r0,#>r1 ; andi r1,#>r1 ; or r0,r1>r0	3	2	2	4	8
+lbu [r0+#]>r0 ; sw x0>[r1+#]	4	2	2	4	8
+sltiu r0,#>r0 ; sub r1,r2>r1 ; sltu x0,r1>r1 ; and r0,r1>r1	2	3	1	4	8
+div r0,r1>r0 ; addi r0,#>r0 ; add r0,r2>r0	2	3	1	4	8
+lw [r0+#]>r0 ; add r0,r1>r1 ; lw [r1+#]>r1	4	2	2	4	8
+add r0,r1>r0 ; addi x0,#>r2 ; lh [r0+#]>r0	1	3	2	4	8
+slt r0,r1>r2 ; sltiu r0,#>r0 ; or r0,r2>r2	2	3	1	4	8
+addi r0,#>r0 ; add r0,r1>r0 ; sub r0,r2>r1	1	3	1	4	8
+andi r0,#>r0 ; sltiu r1,#>r1 ; xori r0,#>r0 ; or r0,r1>r0	2	2	3	4	8
+add r0,r1>r0 ; lbu [r0+#]>r0 ; addi r0,#>r0 ; sltiu r0,#>r0	2	2	3	4	8
+slli r0,#>r1 ; sub r1,r0>r1 ; sub r1,r2>r1	3	3	1	4	8
+srai r0,#>r0 ; sub r0,r1>r0 ; mulh r0,r2>r2	3	3	1	4	8
+sub r0,r1>r0 ; slli r2,#>r1 ; add r1,r2>r2	3	3	1	4	8
+sltu x0,r0>r1 ; sltu x0,r2>r0	0	3	0	4	8
+add r0,r1>r0 ; lhu [r0+#]>r0 ; addi r0,#>r0	3	2	2	4	8
+slli r0,#>r0 ; srli r0,#>r0 ; rem r0,r1>r0	2	2	2	4	8
+addi x0,#>r0 ; sll r0,r1>r1 ; or r1,r2>r1	2	3	1	4	8
+div r0,r1>r0 ; addi r2,#>r1	2	3	1	4	8
+andi r0,#>r0 ; addi r0,#>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0	3	1	2	4	8
+slli r0,#>r0 ; add r0,r1>r1 ; lh [r1+#]>r0	2	2	2	4	8
+sltu x0,r0>r1 ; or r1,r2>r2	0	3	0	4	8
+and r0,r1>r1 ; sltiu r1,#>r1	2	2	1	4	8
+sltu x0,r0>r1 ; sb r1>[r2+#]	3	3	1	4	8
+add r0,r1>r0 ; sltu r0,r1>r1 ; srai r2,#>r2	3	3	1	4	8
+add r0,r1>r0 ; add r0,r2>r2 ; lbu [r2+#]>r2	1	3	1	4	8
+add r0,r1>r0 ; lw [r0+#]>r1 ; addi x0,#>r0	4	2	2	4	8
+slt x0,r0>r0 ; and r0,r1>r0 ; beq r0,x0	6	2	1	4	8
+lw [r0+#]>r1 ; lbu [r1+#]>r1 ; xori r1,#>r1 ; andi r1,#>r1	2	2	4	4	8
+and r0,r1>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0 ; andi r0,#>r0	3	2	2	4	8
+add r0,r1>r0 ; lbu [r0+#]>r0 ; sltiu r0,#>r0 ; slli r0,#>r0	2	2	3	4	8
+sub r0,r1>r0 ; sltu x0,r0>r0 ; xori r1,#>r1	1	2	1	4	8
+lhu [r0+#]>r1 ; sw r1>[r0+#]	4	2	2	4	8
+lhu [r0+#]>r1 ; sb r1>[r0+#]	4	2	2	4	8
+xori r0,#>r0 ; and r0,r1>r0 ; or r0,r2>r0	1	3	1	4	8
+or r0,r1>r1 ; and r1,r2>r1	0	3	0	4	8
+slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r0 ; add r0,r1>r1	4	2	2	4	8
+mul r0,r1>r0 ; add r0,r2>r2 ; addi r1,#>r1	2	3	1	4	8
+xor r0,r1>r1 ; or r1,r2>r2 ; sltu x0,r2>r2	0	3	0	4	8
+divu r0,r1>r2 ; remu r0,r1>r0 ; slli r2,#>r1	3	3	1	4	8
+and r0,r1>r1 ; ori r1,#>r1	4	2	1	4	8
+sw x0>[r0+#] ; sw x0>[r1+#] ; sw x0>[r2+#]	1	3	3	4	8
+div r0,r1>r0 ; rem r2,r1>r2	0	3	0	4	8
+mulh r0,r1>r2 ; mul r0,r1>r0	0	3	0	4	8
+add r0,r1>r2 ; lbu [r2+#]>r2 ; sb r2>[r0+#]	1	3	2	4	8
+addi r0,#>r1 ; mul r0,r2>r2	2	3	1	4	8
+lbu [r0+#]>r1 ; add r1,r2>r0 ; sltu r0,r1>r1	1	3	1	4	8
+mulhu r0,r1>r1 ; add r1,r2>r2	0	3	0	4	8
+slli r0,#>r0 ; add r0,r1>r0 ; lhu [r0+#]>r1 ; lhu [r0+#]>r0	2	2	3	4	8
+addi r0,#>r1 ; div r1,r2>r2	1	3	1	4	8
+sub r0,r1>r1 ; sub r2,r1>r1 ; sltiu r1,#>r1	2	3	1	4	8
+sh r0>[r1+#] ; addi r0,#>r0	2	2	2	4	8
+sw r0>[r1+#] ; addi r2,#>r1 ; sub r1,r0>r1 ; sltu x0,r1>r1	1	3	2	4	8
+and r0,r1>r1 ; or r1,r2>r0	0	3	0	4	8
+add r0,r1>r0 ; addi r1,#>r1 ; mul r0,r2>r0	1	3	1	4	8
+addi r0,#>r0 ; mul r0,r1>r0 ; slli r0,#>r0	3	2	2	4	8
+andi r0,#>r0 ; andi r1,#>r1 ; xori r0,#>r0 ; xori r1,#>r1	2	2	4	4	8
+addi r0,#>r0 ; div r0,r1>r0 ; addi x0,#>r1 ; div r0,r1>r0	3	2	2	4	8
+slt r0,r1>r2 ; slt r1,r0>r1 ; sub r2,r1>r2 ; jalr ra,#>x0	1	3	1	4	8
+slli r0,#>r0 ; div r1,r0>r1 ; add r1,r2>r2	2	3	1	4	8
+addi r0,#>r0 ; sub r0,r1>r0 ; sra r2,r0>r1	2	3	1	4	8
+sub r0,r1>r0 ; sra r2,r0>r0 ; slli r0,#>r0	3	3	1	4	8
+slli r0,#>r1 ; addi r1,#>r1 ; mul r0,r1>r1 ; addi r0,#>r0	2	2	3	4	8
+sra r0,r1>r0 ; slli r0,#>r0 ; jalr ra,#>x0	3	2	2	4	8
+srli r0,#>r1 ; add r0,r1>r2	2	3	1	4	8
+or r0,r1>r1 ; sltu x0,r2>r2 ; or r1,r2>r2	0	3	0	4	8
+div r0,r1>r1 ; mv r0>r2 ; addi r0,#>r0	2	3	1	4	8
+sra r0,r1>r0 ; andi r0,#>r0 ; xori r0,#>r0 ; jalr ra,#>x0	2	2	3	4	8
+srai r0,#>r0 ; or r0,r1>r2	2	3	1	4	8
+sub r0,r1>r1 ; addi x0,#>r0 ; beq r1,x0	4	2	2	4	8
+and r0,r1>r0 ; xor r0,r2>r2	0	3	0	4	8
+sra r0,r1>r1 ; or r1,r2>r1	0	3	0	4	8
+lbu [r0+#]>r0 ; lbu [r1+#]>r1 ; add r0,r1>r0 ; add r0,r2>r0	1	3	2	4	8
+add r0,r1>r2 ; lbu [r2+#]>r2 ; sub x0,r2>r2	1	3	1	4	8
+sb r0>[r1+#] ; sltu x0,r0>r0 ; or r0,r2>r2	1	3	1	4	8
+addi r0,#>r0 ; sltu x0,r0>r0 ; sub x0,r0>r0 ; jalr ra,#>x0	6	1	2	4	8
+mul r0,r1>r0 ; rem r0,r2>r0	0	3	0	4	8
+sub r0,r1>r2 ; xori r2,#>r2	1	3	1	4	8
+add r0,r1>r0 ; sltu x0,r0>r2	0	3	0	4	8
+slli r0,#>r0 ; addi r0,#>r0 ; sub r0,r1>r1	2	2	2	4	8
+sra r0,r1>r0 ; slli r1,#>r1 ; add r0,r1>r1	4	2	1	4	8
+slli r0,#>r0 ; sra r1,r2>r1 ; add r0,r1>r1	3	3	1	4	8
+rem r0,r1>r0 ; mul r0,r2>r0	0	3	0	4	8
+addi r0,#>r0 ; srl r1,r2>r1 ; and r0,r1>r1	1	3	1	4	8
+add r0,r1>r0 ; sltu x0,r0>r2 ; sub x0,r2>r2 ; jalr ra,#>x0	1	3	1	4	8
+add r0,r1>r2 ; sub r0,r1>r0 ; addi r2,#>r1	3	3	1	4	8
+slli r0,#>r1 ; mul r0,r2>r0	2	3	1	4	8
+mulhu r0,r1>r0 ; srli r0,#>r0 ; slli r0,#>r1 ; add r0,r1>r0	4	2	2	4	8
+slt x0,r0>r0 ; addi r0,#>r0	1	1	1	4	8
+mul r0,r1>r1 ; slli r0,#>r2	3	3	1	4	8
+slli r0,#>r1 ; slt r2,r1>r1	2	3	1	4	8
+addi r0,#>r0 ; addi x0,#>r1 ; div r0,r1>r1	3	2	2	4	8
+lw [r0+#]>r0 ; slt x0,r1>r2	1	3	1	4	8
+and r0,r1>r0 ; sltu x0,r0>r0 ; sw r0>[r2+#]	1	3	1	4	8
+and r0,r1>r0 ; sltu x0,r0>r0 ; jalr ra,#>x0	1	2	1	4	8
+sb r0>[r1+#] ; sh r0>[r1+#]	4	2	2	4	8
+lbu [r0+#]>r1 ; addi r1,#>r0 ; sltiu r0,#>r0	2	2	3	4	8
+sub r0,r1>r1 ; sw r1>[r2+#] ; lw [r2+#]>r1	1	3	2	4	8
+add r0,r1>r0 ; slli r2,#>r1 ; add r1,r2>r1 ; add r0,r1>r2	3	3	1	4	8
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; sub r2,r1>r1	1	3	1	4	8
+add r0,r1>r0 ; add r0,r2>r0 ; slli r0,#>r2 ; sub r0,r2>r0	3	3	1	4	8
+sub r0,r1>r1 ; slli r2,#>r0 ; sub r2,r0>r2	3	3	1	4	8
+add r0,r1>r0 ; slli r2,#>r1 ; sub r2,r1>r1 ; add r0,r1>r0	3	3	1	4	8
+add r0,r1>r2 ; lw [r0+#]>r0	1	3	1	4	8
+addi x0,#>r0 ; csrrs mcause,x0>r1	5	2	1	4	8
+mv sp>r0 ; lw [r1+#]>sp	4	2	1	4	8
+mv r0>r1 ; sub sp,r0>sp ; mv r2>r0	0	3	0	4	8
+addi r0,#>r0 ; sub r0,r1>r0 ; andi r0,#>r0	3	2	2	4	8
+sub x0,r0>r1 ; sb r1>[r2+#]	1	3	1	4	8
+csrrs mstatus,r0>x0 ; sub r1,r2>r2 ; sltiu r2,#>r2	2	3	1	4	8
+csrrs mstatus,x0>r0 ; srli r0,#>r0 ; andi r0,#>r0 ; xori r0,#>r0	3	1	3	4	8
+sw r0>[tp+#] ; mv r1>r0 ; jalr r2,#>ra	1	3	2	4	8
+csrrs mcause,x0>r0 ; mv r1>r2 ; slli r0,#>r0	2	3	1	4	8
+sub r0,r1>r0 ; addi x0,#>r1 ; remu r0,r1>r1	6	2	1	4	8
+lb [r0+#]>r1 ; sb r1>[r2+#]	1	3	2	4	8
+mulhu r0,r1>r0 ; add r0,r2>r1	0	3	0	4	8
+add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r1 ; andi r1,#>r2	3	3	1	4	8
+slli r0,#>r0 ; add r0,r1>r2 ; mv r2>r0	3	3	1	4	8
+divu r0,r1>r0 ; mul r0,r2>r0	0	3	0	4	8
+addi r0,#>r0 ; mul r0,r1>r0 ; mv r0>r2	2	3	1	4	8
+sub r0,r1>r1 ; sltu r0,r1>r2 ; mv r1>r0	0	3	0	4	8
+sub x0,r0>r1 ; slli r1,#>r1 ; add r1,r2>r2	3	3	1	4	8
+add r0,r1>r1 ; lbu [r1+#]>r1	1	2	1	4	8
+add r0,r1>r1 ; add r0,r2>r2	0	3	0	4	8
+add r0,r1>r1 ; lbu [r1+#]>r1 ; lbu [r2+#]>r2	1	3	2	4	8
+mulhu r0,r1>r1 ; srli r0,#>r2	3	3	1	4	8
+sub r0,r1>r0 ; mulhu r0,r2>r2 ; srli r0,#>r1	3	3	1	4	8
+add r0,r1>r1 ; sltu r1,r0>r0 ; add r0,r2>r2	0	3	0	4	8
+lhu [r0+#]>r0 ; srli r0,#>r0 ; add r0,r1>r0	3	2	2	4	8
+lhu [r0+#]>r0 ; sub r1,r0>r0	1	2	1	4	8
+mul r0,r1>r1 ; sub r2,r0>r0 ; sltu r2,r0>r2	0	3	0	4	8
+mul r0,r1>r1 ; divu r1,r2>r1	0	3	0	4	8
+mv r0>r1 ; sw x0>[tp+#]	4	2	1	4	8
+csrrs mstatus,x0>r0 ; andi r0,#>r0 ; beq r0,x0	5	1	2	4	8
+addi r0,#>r0 ; divu r0,r1>r2 ; mul r1,r2>r1	3	3	1	4	8
+addi x0,#>r0 ; sltu r1,r0>r0 ; sltu r1,r2>r1	1	3	1	4	8
+mul r0,r1>r0 ; addi r0,#>r0 ; addi x0,#>r1 ; divu r0,r1>r0	4	2	2	4	8
+rem r0,r1>r0 ; rem r2,r1>r2 ; sub r0,r2>r0 ; jalr ra,#>x0	1	3	1	4	8
+div r0,r1>r0 ; div r2,r1>r2 ; sub r0,r2>r0 ; jalr ra,#>x0	1	3	1	4	8
+sltu x0,r0>r0 ; add r0,r1>r0 ; sltu x0,r2>r2 ; slli r2,#>r2	3	3	1	4	8
+sub r0,r1>r1 ; sltu r0,r1>r0 ; sub r2,r0>r2 ; mv r1>r0	0	3	0	4	8
+sub r0,r1>r0 ; add r0,r2>r0 ; sltu r0,r2>r2	0	3	0	4	8
+lbu [r0+#]>r1 ; lhu [r0+#]>r0	3	2	2	4	8
+add r0,r1>r0 ; addi x0,#>r2 ; sll r2,r0>r2 ; xori r2,#>r2	1	3	2	4	8
+sltu r0,r1>r0 ; sltiu r0,#>r0 ; and r0,r2>r0	2	3	1	4	8
+addi r0,#>r1 ; sll r1,r2>r1	3	3	1	4	8
+remu r0,r1>r0 ; remu r2,r1>r2	0	3	0	4	8
+srl r0,r1>r0 ; andi r0,#>r0 ; xori r0,#>r0 ; jalr ra,#>x0	2	2	3	4	8
+sltu x0,r0>r0 ; slli r0,#>r0 ; sltu x0,r1>r1 ; slli r1,#>r1	3	2	2	4	8
+sltu r0,r1>r0 ; sub x0,r0>r0 ; and r0,r2>r0 ; sub r1,r0>r1	0	3	0	4	8
+add r0,r1>r0 ; lw [r2+#]>r1 ; sub r1,r0>r1 ; sw r1>[r2+#]	1	3	2	4	8
+add r0,r1>r0 ; mv r0>r1 ; bgeu r2,r0	3	3	1	4	8
+mulhu r0,r1>r1 ; srli r1,#>r1 ; sub r0,r1>r0	2	2	1	4	8
+addi r0,#>r0 ; lw [r1+#]>r2 ; lw [r2+#]>r2	1	3	3	4	6
+sltu r0,r1>r0 ; jal >x0	7	2	1	4	6
+lw [r0+#]>r1 ; blt r1,x0	4	2	2	4	6
+lw [r0+#]>r0 ; sub r1,r0>r1	4	2	1	4	6
+sw r0>[r1+#] ; addi x0,#>r1	1	2	2	4	6
+lw [r0+#]>r1 ; sltu x0,r2>r0	1	3	1	4	6
+addi r0,#>r0 ; slli r1,#>r1 ; add r0,r1>r1	4	2	2	4	6
+addi x0,#>r0 ; sw r1>[r2+#] ; addi x0,#>r1	1	3	3	4	6
+lw [r0+#]>r0 ; xori r1,#>r1	4	2	2	4	6
+sltu r0,r1>r1 ; xori r1,#>r1 ; jalr ra,#>x0	2	2	2	4	6
+addi r0,#>r0 ; sltu r1,r0>r1	6	2	1	4	6
+lbu [r0+#]>r1 ; sltu x0,r1>r1 ; add r1,r2>r1	2	3	1	4	6
+csrrs mcause,x0>r0 ; mv r0>r1 ; csrrs mepc,x0>r0	0	2	0	4	6
+add r0,r1>r0 ; andi r0,#>r0	7	2	1	4	6
+sltiu r0,#>r0 ; bne r1,x0	4	2	2	4	6
+sw x0>[r0+#] ; beq r1,x0	4	2	2	4	6
+lw [r0+#]>r1 ; lbu [r2+#]>r0	1	3	2	4	6
+add r0,r1>r0 ; addi r0,#>r0 ; sub r0,r2>r0	3	3	1	4	6
+addi x0,#>r0 ; mulhu r1,r2>r2	2	3	1	4	6
+srli r0,#>r0 ; mul r0,r1>r0 ; sub r2,r0>r0	3	3	1	4	6
+add r0,r1>r2 ; andi r2,#>r2	3	3	1	4	6
+add r0,r1>r0 ; bgeu r2,r0	3	3	1	4	6
+addi x0,#>r0 ; remu r1,r2>r1	3	3	1	4	6
+srai r0,#>r0 ; slli r0,#>r0 ; add r0,r1>r0	4	2	2	4	6
+xor r0,r1>r2 ; slli r2,#>r2	3	3	1	4	6
+srli r0,#>r1 ; and r1,r2>r2	2	3	1	4	6
+addi r0,#>r0 ; slli r1,#>r1 ; add r1,sp>r1	3	2	2	4	6
+remu r0,r1>r1 ; sltiu r1,#>r1 ; and r1,r2>r1	2	3	1	4	6
+slli r0,#>r0 ; sub r1,r0>r0 ; sub r0,r2>r1	3	3	1	4	6
+mul r0,r1>r0 ; mv r1>r2	0	3	0	4	6
+sltu x0,r0>r0 ; xori r1,#>r2 ; or r0,r2>r2	2	3	1	4	6
+srli r0,#>r0 ; andi r0,#>r1	4	2	2	4	6
+slli r0,#>r0 ; slli r1,#>r1 ; srli r0,#>r0	2	2	3	4	6
+and r0,r1>r1 ; sltiu r2,#>r2 ; and r1,r2>r2	2	3	1	4	6
+mv r0>r1 ; sw r1>[r2+#]	3	3	1	4	6
+sub x0,r0>r1 ; and r0,r1>r0	0	2	0	4	6
+sub r0,r1>r0 ; and r0,r2>r1 ; srli r0,#>r0 ; and r0,r2>r0	3	3	1	4	6
+lbu [r0+#]>r1 ; jal >x0	4	2	2	4	6
+addi r0,#>r0 ; blt r1,x0	4	2	2	4	6
+sub r0,r1>r2 ; addi r0,#>r0	3	3	1	4	6
+and r0,r1>r1 ; mv r0>r2	0	3	0	4	6
+addi r0,#>r0 ; lh [r1+#]>r2	1	3	2	4	6
+sw r0>[r1+#] ; mv r0>r1	7	2	1	4	6
+addi r0,#>r1 ; beq r0,x0	4	2	2	4	6
+ori r0,#>r0 ; bne r1,x0	3	2	2	4	6
+addi x0,#>r0 ; lhu [r1+#]>r1	4	2	2	4	6
+sw x0>[r0+#] ; jalr r1,#>ra	1	2	2	4	6
+addi r0,#>r0 ; addi r1,#>r1 ; sltu r0,r1>r0 ; addi r0,#>r0	2	2	3	4	6
+lw [r0+#]>r0 ; beq r1,x0	4	2	2	4	6
+and r0,r1>r0 ; lw [r2+#]>r1	1	3	1	4	6
+addi r0,#>r0 ; blt r1,r0	4	2	2	4	6
+slti r0,#>r1 ; and r1,r2>r1	3	3	1	4	6
+andi r0,#>r0 ; add r0,r1>r0 ; sub r2,r0>r1	2	3	1	4	6
+addi x0,#>r0 ; mulhu r1,r2>r1	1	3	1	4	6
+slli r0,#>r0 ; blt r0,x0	6	1	2	4	6
+sra r0,r1>r1 ; addi x0,#>r0 ; mv r0>r2 ; jalr ra,#>x0	1	3	2	4	6
+srl r0,r1>r1 ; or r1,r2>r2	0	3	0	4	6
+addi sp,#>r0 ; ecall	12	1	1	4	6
+or r0,r1>r2 ; beq r2,x0	3	3	1	4	6
+or r0,r1>r0 ; addi x0,#>r1 ; beq r0,x0	4	2	2	4	6
+or r0,r1>r0 ; slli r0,#>r2	3	3	1	4	6
+addi x0,#>r0 ; xor r1,r2>r1	3	3	1	4	6
+addi r0,#>r0 ; lw [r1+#]>r1 ; sw r1>[r2+#]	1	3	3	4	6
+and r0,r1>r0 ; sltu x0,r2>r2 ; and r0,r2>r2 ; jalr ra,#>x0	1	3	1	4	6
+sll r0,r1>r1 ; sub r2,r1>r2	0	3	0	4	6
+addi x0,#>r0 ; remu r1,r2>r2	1	3	1	4	6
+addi r0,#>r0 ; or r0,r1>r1	8	2	1	4	6
+lw [r0+#]>r1 ; and r1,r2>r1	1	3	1	4	6
+lw [r0+#]>r1 ; slli r1,#>r0	4	2	2	4	6
+add r0,r1>r0 ; lbu [r0+#]>r0 ; srl r0,r2>r0	1	3	1	4	6
+add r0,r1>r0 ; lw [r2+#]>r1 ; remu r0,r1>r0	1	3	1	4	6
+andi r0,#>r0 ; lbu [r1+#]>r1 ; srl r1,r0>r0	4	2	2	4	6
+add sp,r0>r1 ; jal >ra	8	2	1	4	6
+lw [r0+#]>r1 ; andi r1,#>r1 ; sw r1>[r0+#]	2	2	3	4	6
+slli r0,#>r1 ; add r0,r1>r1 ; mulhu r1,r2>r1	2	3	1	4	6
+sltu r0,r1>r0 ; slli r0,#>r0	5	2	1	4	6
+slli r0,#>r0 ; add r0,r1>r0 ; jal >x0	4	2	2	4	6
+andi r0,#>r0 ; addi r0,#>r0 ; sltiu r0,#>r0 ; jalr ra,#>x0	3	1	4	4	6
+addi r0,#>r0 ; sub r1,r0>r0	6	2	1	4	6
+sb r0>[r1+#] ; andi r0,#>r0	4	2	2	4	6
+addi r0,#>r1 ; addi r0,#>r0 ; sltu x0,r1>r1	3	2	2	4	6
+sltu x0,r0>r1 ; mv r2>r0 ; sub x0,r1>r1	0	3	0	4	6
+mv r0>r1 ; xori r2,#>r0	2	3	1	4	6
+lw [r0+#]>r0 ; srli r0,#>r0 ; add r0,r1>r0	4	2	2	4	6
+lb [r0+#]>r0 ; slti r0,#>r0 ; sub r1,r0>r1	1	2	2	4	6
+sub r0,r1>r1 ; srai r1,#>r1 ; sub x0,r2>r2	3	3	1	4	6
+addi x0,#>r0 ; mv r1>r2 ; lw [r1+#]>r1	1	3	2	4	6
+lw [r0+#]>r1 ; add r1,r2>r0	1	3	1	4	6
+sub r0,r1>r0 ; sub r2,r0>r2	0	3	0	4	6
+sub x0,r0>r1 ; mv r2>r0	0	3	0	4	6
+sltiu r0,#>r0 ; or r0,r1>r1 ; sltu x0,r2>r2	2	3	1	4	6
+sw r0>[r1+#] ; sb x0>[r0+#]	1	2	2	4	6
+mul r0,r1>r0 ; sll r0,r2>r0 ; jalr ra,#>x0	1	3	1	4	6
+mul r0,r1>r0 ; sra r0,r2>r1 ; jalr ra,#>x0	1	3	1	4	6
+sub r0,r1>r2 ; add r2,sp>r2	0	3	0	4	6
+add r0,r1>r0 ; srai r0,#>r2	2	3	1	4	6
+lbu [r0+#]>r1 ; add r1,r2>r1 ; sb r1>[r0+#]	1	3	2	4	6
+add r0,r1>r0 ; addi r2,#>r1 ; sb r1>[r0+#]	1	3	2	4	6
+slt r0,r1>r1 ; sltu x0,r2>r2 ; and r1,r2>r2	0	3	0	4	6
+addi x0,#>r0 ; sltu r0,r1>r1	8	2	1	4	6
+addi r0,#>r0 ; sub r0,r1>r1 ; sltiu r1,#>r1	2	2	2	4	6
+sub r0,r1>r1 ; sltiu r1,#>r1 ; jalr ra,#>x0	2	2	2	4	6
+sw r0>[r1+#] ; lw [r1+#]>r0 ; lw [r1+#]>r2	1	3	3	4	6
+lbu [r0+#]>r1 ; addi x0,#>r0 ; sll r0,r1>r0	4	2	2	4	6
+xori r0,#>r0 ; and r0,r1>r1 ; slli r1,#>r0	2	2	2	4	6
+mul r0,r1>r0 ; sw r0>[r2+#]	1	3	1	4	6
+sub r0,r1>r1 ; addi x0,#>r0 ; sll r0,r2>r0	2	3	1	4	6
+sll r0,r1>r0 ; lw [r2+#]>r1	1	3	1	4	6
+xori r0,#>r0 ; add r0,r1>r1 ; xori r0,#>r2	1	3	2	4	6
+addi x0,#>r0 ; slli r0,#>r1	4	2	2	4	6
+sw r0>[r1+#] ; lbu [r1+#]>r0	4	2	2	4	6
+add r0,r1>r0 ; sll r2,r0>r2	0	3	0	4	6
+slt x0,r0>r0 ; jal >x0	8	1	1	4	6
+srli r0,#>r0 ; srl r0,r1>r0	2	2	1	4	6
+srl r0,r1>r0 ; add r0,r2>r2	0	3	0	4	6
+slli r0,#>r0 ; srli r0,#>r1 ; mv r1>r0 ; jalr ra,#>x0	2	2	3	4	6
+addi x0,#>r0 ; sra r1,r2>r1	1	3	1	4	6
+add sp,r0>r0 ; slli r1,#>r2	3	3	1	4	6
+sltu r0,r1>r1 ; and r1,r2>r1	0	3	0	4	6
+sub r0,r1>r1 ; addi x0,#>r0 ; sll r0,r1>r2	2	3	1	4	6
+sw r0>[r1+#] ; mul r0,r2>r0	1	3	1	4	6
+sltiu r0,#>r1 ; add r1,r2>r1	3	3	1	4	6
+add r0,r1>r0 ; srli r0,#>r1 ; mulhu r1,r2>r2	3	3	1	4	6
+srai r0,#>r0 ; sub r0,r1>r2	3	3	1	4	6
+slt r0,r1>r0 ; jalr ra,#>x0	1	2	1	4	6
+addi r0,#>r0 ; sltiu r0,#>r0 ; sub x0,r0>r1	2	2	2	4	6
+add r0,r1>r0 ; mulhu r0,r2>r2	0	3	0	4	6
+mulhu r0,r1>r1 ; srli r1,#>r1 ; mul r1,r2>r1	3	3	1	4	6
+srai r0,#>r0 ; sub r1,r2>r2 ; sltu r1,r2>r1	3	3	1	4	6
+sub r0,r1>r0 ; slti r0,#>r0	4	2	1	4	6
+add r0,r1>r0 ; sltu r2,r0>r0 ; sub x0,r0>r0	0	3	0	4	6
+sltiu r0,#>r1 ; add r0,r1>r1	2	2	1	4	6
+mv r0>r1 ; remu r2,r0>r2	0	3	0	4	6
+lh [r0+#]>r1 ; addi x0,#>r0	2	2	2	4	6
+addi x0,#>r0 ; slti r1,#>r1	4	2	2	4	6
+lw [r0+#]>r0 ; bge r1,r0	4	2	2	4	6
+sll r0,r1>r1 ; add r1,r2>r2	0	3	0	4	6
+add r0,r1>r2 ; mv r2>r1 ; sltu r2,r0>r0	0	3	0	4	6
+lhu [r0+#]>r1 ; add r1,r2>r1	3	3	1	4	6
+addi r0,#>r0 ; sub r0,r1>r0 ; add r0,r2>r0	1	3	1	4	6
+mv r0>r1 ; lbu [r2+#]>r0 ; sw x0>[r1+#]	1	3	2	4	6
+add r0,r1>r0 ; bgeu r0,r1	7	2	1	4	6
+sub r0,r1>r0 ; addi r0,#>r2 ; sltu r2,r0>r0	2	3	1	4	6
+sub r0,r1>r0 ; beq r0,x0	8	2	1	4	6
+addi r0,#>r0 ; sub r0,r1>r1 ; sub r2,r1>r1	3	3	1	4	6
+remu r0,r1>r0 ; addi x0,#>r1 ; mul r0,r1>r0	6	2	1	4	6
+srai r0,#>r0 ; mul r0,r1>r0 ; addi r0,#>r1	3	2	2	4	6
+add r0,r1>r0 ; lw [r2+#]>r2 ; sw r2>[r0+#]	1	3	2	4	6
+andi r0,#>r1 ; add r1,r2>r2 ; sltu r2,r1>r1	2	3	1	4	6
+sltu x0,r0>r1 ; srli r2,#>r2	2	3	1	4	6
+add r0,r1>r0 ; sw r0>[r2+#] ; addi x0,#>r0	1	3	2	4	6
+andi r0,#>r0 ; xor r1,r2>r2	2	3	1	4	6
+srli r0,#>r0 ; xor r0,r1>r1 ; add r1,r2>r2	3	3	1	4	6
+addi r0,#>r0 ; xori r1,#>r1 ; sb r1>[r0+#]	2	2	3	4	6
+slli r0,#>r0 ; add r0,r1>r0 ; xor r0,r2>r2	2	3	1	4	6
+addi x0,#>r0 ; and r0,r1>r2	3	3	1	4	6
+addi x0,#>r0 ; or r0,r1>r1	8	2	1	4	6
+mv r0>r1 ; xor r1,r2>r2	0	3	0	4	6
+addi r0,#>r1 ; or r1,r2>r2	3	3	1	4	6
+sub x0,r0>r1 ; addi r0,#>r0	1	2	1	4	6
+addi r0,#>r0 ; sltu x0,r1>r1 ; sub x0,r1>r1	2	2	1	4	6
+add r0,r1>r0 ; srli r0,#>r0 ; sub x0,r0>r1 ; addi r0,#>r0	3	2	2	4	6
+slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1 ; add r1,sp>r1	3	2	2	4	6
+mv r0>r1 ; xori r0,#>r0 ; or r0,r2>r0	1	3	1	4	6
+add r0,r1>r0 ; sub r2,r0>r2 ; slli r2,#>r2	3	3	1	4	6
+and r0,r1>r1 ; xor r0,r2>r2	0	3	0	4	6
+and r0,r1>r1 ; xor r0,r2>r2 ; xori r0,#>r0	1	3	1	4	6
+xori r0,#>r1 ; and r1,r2>r1 ; xori r2,#>r2	1	3	2	4	6
+add sp,r0>r1 ; addi r0,#>r0 ; lbu [r1+#]>r1	2	2	2	4	6
+slt x0,r0>r0 ; sltu x0,r1>r2 ; and r0,r2>r2	0	3	0	4	6
+or r0,r1>r0 ; remu r0,r2>r0	0	3	0	4	6
+or r0,r1>r0 ; remu r0,r2>r1	0	3	0	4	6
+or r0,r1>r1 ; jalr ra,#>x0	1	2	1	4	6
+srl r0,r1>r1 ; sb r1>[r2+#] ; addi r2,#>r2	1	3	2	4	6
+add r0,r1>r0 ; mul r0,r1>r2	0	3	0	4	6
+add r0,r1>r0 ; addi r2,#>r2 ; lw [r0+#]>r0 ; srl r0,r2>r0	1	3	2	4	6
+addi r0,#>r0 ; andi r0,#>r0 ; sltu x0,r0>r0 ; jalr ra,#>x0	4	1	3	4	6
+sub x0,r0>r1 ; and r1,r2>r1	0	3	0	4	6
+xor r0,r1>r2 ; and r0,r1>r0 ; xori r2,#>r1	1	3	1	4	6
+sltu r0,r1>r2 ; add r0,r1>r0 ; sltu r0,r1>r1	0	3	0	4	6
+add r0,r1>r0 ; sltu r0,r1>r1 ; sub r0,r2>r2	0	3	0	4	6
+add r0,r1>r0 ; add r0,r2>r1 ; sltu r1,r2>r2	0	3	0	4	6
+xor r0,r1>r0 ; and r0,r2>r0 ; xor r0,r1>r0 ; andi r0,#>r0	2	3	1	4	6
+mv r0>r1 ; srli r2,#>r0	3	3	1	4	6
+addi r0,#>r0 ; srl r1,r2>r1 ; sb r1>[r0+#]	1	3	2	4	6
+andi r0,#>r1 ; mv r2>r0	3	3	1	4	6
+srl r0,r1>r0 ; andi r0,#>r0 ; or r0,r2>r2	2	3	1	4	6
+sll r0,r1>r0 ; addi r0,#>r0 ; mul r0,r2>r2	3	3	1	4	6
+and r0,r1>r2 ; xori r1,#>r1 ; and r0,r1>r0	1	3	1	4	6
+mul r0,r1>r2 ; slli r0,#>r0	3	3	1	4	6
+addi x0,#>r0 ; sll r0,r1>r2 ; sub x0,r2>r2	2	3	1	4	6
+slli r0,#>r1 ; add r0,r1>r1 ; sub r1,r2>r1	2	3	1	4	6
+sltu r0,r1>r1 ; sltiu r2,#>r0 ; or r0,r1>r1	2	3	1	4	6
+sltu x0,r0>r1 ; mv r1>r0	0	2	0	4	6
+sltu r0,r1>r2 ; sub x0,r2>r2 ; andi r2,#>r2	3	3	1	4	6
+and r0,r1>r2 ; addi x0,#>r1	2	3	1	4	6
+sltu x0,r0>r0 ; and r0,r1>r0 ; sub x0,r0>r0	0	2	0	4	6
+andi r0,#>r0 ; addi r0,#>r0 ; beq r0,x0	4	1	3	4	6
+lbu [r0+#]>r1 ; add r1,r2>r2 ; sb r2>[r0+#]	1	3	2	4	6
+srli r0,#>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0	6	1	2	4	6
+lhu [r0+#]>r0 ; addi r0,#>r0 ; srli r0,#>r0	4	1	3	4	6
+sltu r0,r1>r1 ; sltu r2,r0>r0 ; or r0,r1>r0	0	3	0	4	6
+sw r0>[r1+#] ; blt x0,r0	4	2	2	4	6
+lw [r0+#]>r0 ; sub x0,r1>r1	4	2	1	4	6
+andi r0,#>r1 ; addi x0,#>r0 ; sll r0,r1>r0	4	2	2	4	6
+add r0,r1>r0 ; divu r0,r2>r0 ; mul r0,r2>r0	0	3	0	4	6
+mv r0>r1 ; sub x0,r2>r2 ; xori r1,#>r1	1	3	1	4	6
+sub r0,r1>r0 ; addi x0,#>r1 ; sub r2,r0>r2	1	3	1	4	6
+and r0,r1>r1 ; add r1,r2>r2	0	3	0	4	6
+add r0,r1>r2 ; mv r0>r1	0	3	0	4	6
+add r0,r1>r0 ; add r0,r2>r0 ; srai r0,#>r0	3	3	1	4	6
+rem r0,r1>r0 ; beq r0,x0	7	2	1	4	6
+sb x0>[r0+#] ; lw [r1+#]>r0 ; addi r0,#>r0 ; sw r0>[r1+#]	2	2	4	4	6
+sra r0,r1>r0 ; andi r0,#>r0 ; sll r0,r2>r0	2	3	1	4	6
+add r0,r1>r0 ; lw [r0+#]>r2 ; lw [r2+#]>r0	1	3	2	4	6
+xor r0,r1>r0 ; sub r0,r1>r0 ; slli r0,#>r0	6	2	1	4	6
+add r0,r1>r0 ; add r0,r2>r0 ; addi r0,#>r0	3	3	1	4	6
+mul r0,r1>r0 ; sltu x0,r2>r1 ; addi r1,#>r1	3	3	1	4	6
+mul r0,r1>r0 ; slli r0,#>r2 ; add r0,r2>r2	2	3	1	4	6
+add r0,r1>r1 ; sb r0>[r2+#]	2	3	1	4	6
+sll r0,r1>r1 ; addi r1,#>r1	1	2	1	4	6
+sub r0,r1>r2 ; slli r0,#>r0 ; sub r2,r1>r1	3	3	1	4	6
+sub r0,r1>r0 ; div r0,r2>r1	0	3	0	4	6
+sb r0>[r1+#] ; lbu [r2+#]>r0 ; addi r2,#>r2	1	3	3	4	6
+slli r0,#>r0 ; div r1,r0>r1	2	2	1	4	6
+slli r0,#>r1 ; sub r1,r0>r1 ; sub x0,r1>r0	5	2	1	4	6
+div r0,r1>r0 ; addi r1,#>r1 ; mul r0,r1>r0	2	2	1	4	6
+add r0,r1>r0 ; add r0,r2>r1 ; lhu [r1+#]>r0	1	3	1	4	6
+div r0,r1>r0 ; lw [r2+#]>r2	1	3	1	4	6
+lw [r0+#]>r1 ; sltiu r1,#>r1 ; sub x0,r1>r1	2	2	2	4	6
+add r0,r1>r0 ; addi r0,#>r0 ; div r0,r1>r0 ; jalr ra,#>x0	1	2	2	4	6
+or r0,r1>r0 ; andi r0,#>r2	3	3	1	4	6
+addi r0,#>r0 ; div r0,r1>r1	5	2	1	4	6
+slt r0,r1>r2 ; sub x0,r2>r2 ; and r0,r2>r0	0	3	0	4	6
+addi x0,#>r0 ; div r1,r2>r2	1	3	1	4	6
+addi x0,#>r0 ; mul r1,r2>r1 ; mul r0,r1>r1	3	3	1	4	6
+addi r0,#>r0 ; sub r0,r1>r0 ; sltu x0,r0>r0 ; or r0,r2>r2	1	3	1	4	6
+slt r0,r1>r0 ; sltiu r2,#>r2 ; or r0,r2>r2	2	3	1	4	6
+mul r0,r1>r0 ; mv r0>r1 ; remu r2,r0>r2	0	3	0	4	6
+lh [r0+#]>r1 ; lw [r2+#]>r0 ; mul r0,r1>r1	1	3	2	4	6
+add r0,r1>r0 ; lbu [r2+#]>r2 ; lw [r0+#]>r0	1	3	2	4	6
+add r0,r1>r0 ; lbu [r0+#]>r0 ; lbu [r2+#]>r1	1	3	2	4	6
+div r0,r1>r2 ; addi r1,#>r1 ; mul r1,r2>r2	2	3	1	4	6
+add r0,r1>r0 ; lbu [r0+#]>r0 ; mul r2,r2>r2	1	3	1	4	6
+lh [r0+#]>r0 ; add r0,r1>r0 ; lh [r2+#]>r1	1	3	2	4	6
+add r0,r1>r0 ; lw [r2+#]>r1 ; add r0,r1>r1	1	3	1	4	6
+lw [r0+#]>r1 ; add r1,r2>r1 ; lhu [r1+#]>r2	1	3	2	4	6
+add r0,r1>r0 ; lbu [r0+#]>r0 ; sub r2,r0>r2	1	3	1	4	6
+srai r0,#>r1 ; add r1,r2>r2 ; div r2,r0>r2	2	3	1	4	6
+add r0,r1>r0 ; mul r1,r2>r1	0	3	0	4	6
+srai r0,#>r1 ; add r1,r2>r2 ; div r2,r0>r0	2	3	1	4	6
+add r0,r1>r0 ; sw r2>[r0+#] ; addi x0,#>r0	1	3	2	4	6
+lh [r0+#]>r1 ; srai r1,#>r1	3	2	2	4	6
+add r0,r1>r0 ; slt x0,r0>r2 ; sub x0,r2>r2	0	3	0	4	6
+sub x0,r0>r0 ; sll r1,r0>r1 ; jal >x0	5	2	1	4	6
+sltu x0,r0>r0 ; sub x0,r0>r0 ; jal >x0	7	1	1	4	6
+lw [sp+#]>ra ; sltu x0,r0>r0 ; sub x0,r0>r0	12	1	1	4	6
+lbu [r0+#]>r1 ; add r1,r2>r2 ; lbu [r2+#]>r0	1	3	2	4	6
+lbu [r0+#]>r0 ; add r0,r1>r1 ; lbu [r1+#]>r2	1	3	2	4	6
+sw r0>[r1+#] ; addi x0,#>r0 ; addi x0,#>r1	1	2	3	4	6
+add r0,r1>r0 ; sw r2>[r0+#] ; addi r2,#>r2	1	3	2	4	6
+mul r0,r1>r2 ; addi r1,#>r1	2	3	1	4	6
+div r0,r1>r1 ; jal >x0	7	2	1	4	6
+sub x0,r0>r1 ; addi x0,#>r0	7	2	1	4	6
+sub x0,r0>r1 ; addi x0,#>r0 ; sub r0,r2>r2	2	3	1	4	6
+addi r0,#>r0 ; addi r1,#>r1 ; mul r0,r2>r0 ; add r0,r1>r0	1	3	2	4	6
+add r0,r1>r0 ; lbu [r0+#]>r0 ; sw r0>[r2+#]	1	3	2	4	6
+add r0,r1>r0 ; andi r0,#>r0 ; sub r0,r1>r0 ; slli r0,#>r1	4	2	2	4	6
+addi r0,#>r1 ; sltu x0,r1>r1 ; addi r1,#>r1	4	2	2	4	6
+sltiu r0,#>r0 ; sub r1,r2>r1 ; or r0,r1>r0	2	3	1	4	6
+andi r0,#>r0 ; sltu x0,r0>r0 ; add r0,r1>r0	8	2	1	4	6
+srli r0,#>r0 ; and r0,r1>r0 ; beq r0,x0	3	2	2	4	6
+add r0,r1>r0 ; slt r1,r2>r1 ; sltiu r1,#>r1	2	3	1	4	6
+lw [r0+#]>r1 ; sltu x0,r1>r0	4	2	1	4	6
+add r0,r1>r0 ; slt x0,r0>r1 ; and r1,r2>r2 ; beq r2,x0	3	3	1	4	6
+add r0,r1>r0 ; slt x0,r0>r1 ; and r1,r2>r2 ; bne r2,x0	3	3	1	4	6
+sub x0,r0>r0 ; srli r0,#>r1 ; add r0,r1>r1	6	2	1	4	6
+srai r0,#>r0 ; sh r0>[r1+#] ; sub x0,r0>r0	3	2	2	4	6
+add r0,r1>r0 ; lbu [r2+#]>r1 ; lh [r0+#]>r0	1	3	2	4	6
+srai r0,#>r0 ; sub r0,r1>r0 ; mv r0>r2	3	3	1	4	6
+lhu [r0+#]>r0 ; bne r0,x0	6	1	2	4	6
+add r0,r1>r0 ; lw [r0+#]>r2 ; lbu [r2+#]>r1	1	3	2	4	6
+rem r0,r1>r0 ; sw r0>[r2+#]	1	3	1	4	6
+and r0,r1>r0 ; sw r2>[r2+#]	1	3	1	4	6
+addi x0,#>r0 ; lw [r1+#]>r1 ; mv r1>r2	1	3	2	4	6
+sw r0>[r1+#] ; lw [r0+#]>r0 ; remu r2,r0>r0	1	3	2	4	6
+mul r0,r1>r0 ; div r0,r2>r0 ; jal >x0	3	3	1	4	6
+sub r0,r1>r1 ; jalr r2,#>ra	1	3	1	4	6
+sub r0,r1>r1 ; sltiu r1,#>r1 ; and r1,r2>r1	2	3	1	4	6
+add r0,r1>r0 ; sub x0,r2>r2 ; sh r2>[r0+#]	1	3	1	4	6
+or r0,r1>r1 ; slli r2,#>r2 ; sltu x0,r1>r1	3	3	1	4	6
+addi x0,#>r0 ; div r1,r0>r0 ; mv r1>r2 ; mv r0>r1	3	3	1	4	6
+addi x0,#>r0 ; div r1,r0>r2	3	3	1	4	6
+add r0,r1>r0 ; sub x0,r2>r1	0	3	0	4	6
+addi x0,#>r0 ; srl r0,r1>r1	7	2	1	4	6
+sltiu r0,#>r1 ; add r1,r2>r2	2	3	1	4	6
+addi x0,#>r0 ; sub r1,r0>r0 ; sltu r1,r0>r2	1	3	1	4	6
+addi x0,#>r0 ; sub r1,r0>r2 ; sltu r1,r2>r1	1	3	1	4	6
+sltu x0,r0>r0 ; slli r0,#>r0 ; addi r0,#>r0 ; or r0,r1>r0	4	2	2	4	6
+andi r0,#>r0 ; addi r0,#>r0 ; add r0,r1>r1 ; sltu r1,r0>r0	3	2	2	4	6
+sra r0,r1>r0 ; or r0,r2>r0	0	3	0	4	6
+addi x0,#>r0 ; srl r0,r1>r1 ; and r1,r2>r0	1	3	1	4	6
+sltu r0,r1>r1 ; jalr ra,#>x0	1	2	1	4	6
+mv r0>r1 ; xori r2,#>r0 ; sub r0,r2>r2	2	3	1	4	6
+addi r0,#>r0 ; add r0,r1>r1 ; mv r1>r2	2	3	1	4	6
+slt r0,r1>r0 ; sub x0,r0>r0 ; jalr ra,#>x0	1	2	1	4	6
+add r0,r1>r0 ; sltu r0,r1>r2 ; mv r0>r1 ; beq r2,x0	3	3	1	4	6
+sub r0,r1>r2 ; mv r2>r1	0	3	0	4	6
+sub r0,r1>r0 ; addi r0,#>r0 ; sltu x0,r0>r0	1	2	1	4	6
+and r0,r1>r0 ; sltu x0,r0>r0 ; sltu x0,r2>r2	0	3	0	4	6
+sub r0,r1>r1 ; sltiu r1,#>r1 ; or r1,r2>r2	2	3	1	4	6
+mul r0,r1>r0 ; sub r2,r0>r2 ; andi r2,#>r0	3	3	1	4	6
+srai r0,#>r1 ; xor r0,r1>r0 ; sub r0,r1>r1	6	2	1	4	6
+addi r0,#>r0 ; srli r0,#>r0 ; add r0,r1>r1 ; sltu r1,r0>r0	3	2	2	4	6
+add r0,r1>r0 ; andi r2,#>r2 ; or r0,r2>r2	2	3	1	4	6
+xor r0,r1>r1 ; jal >x0	8	2	1	4	6
+slli r0,#>r1 ; add r0,r1>r1 ; slli r1,#>r1 ; sub r1,r0>r1	3	2	2	4	6
+mv r0>r1 ; sub r0,r2>r2 ; sltiu r2,#>r2	2	3	1	4	6
+lw [r0+#]>r1 ; sltu x0,r2>r2 ; sub x0,r2>r2	1	3	1	4	6
+sub r0,r1>r0 ; sltiu r0,#>r2 ; sub x0,r2>r2	2	3	1	4	6
+sw r0>[r1+#] ; sw r0>[r2+#] ; jalr ra,#>x0	1	3	3	4	6
+add r0,r1>r0 ; sltu r2,r0>r2 ; addi r2,#>r2 ; and r1,r2>r1	1	3	1	4	6
+addi x0,#>r0 ; mv r1>r2 ; jalr ra,#>x0	1	3	2	4	6
+sh r0>[r1+#] ; addi x0,#>r0 ; mv r0>r2 ; jalr ra,#>x0	1	3	3	4	6
+addi r0,#>r0 ; addi r1,#>r1 ; and r0,r1>r0	2	2	2	4	6
+xori r0,#>r0 ; andi r0,#>r1 ; jalr ra,#>x0	2	2	3	4	6
+slli r0,#>r0 ; xori r1,#>r1	3	2	2	4	6
+lw [r0+#]>r1 ; mv r0>r2 ; mv r1>r0	1	3	1	4	6
+lw [r0+#]>r0 ; lw [r1+#]>r2 ; lbu [r0+#]>r1	1	3	3	4	6
+addi r0,#>r1 ; remu r1,r2>r2 ; sub r1,r2>r1	2	3	1	4	6
+remu r0,r1>r2 ; sub r0,r2>r0 ; addi r0,#>r2	3	3	1	4	6
+sub r0,r1>r1 ; sltiu r1,#>r1 ; or r1,r2>r1	2	3	1	4	6
+mv r0>r1 ; sh x0>[r0+#]	8	2	1	4	6
+sltu x0,r0>r1 ; and r1,r2>r2 ; xori r2,#>r2	2	3	1	4	6
+and r0,r1>r0 ; sltu x0,r2>r1 ; sltiu r2,#>r2	2	3	1	4	6
+sub r0,r1>r1 ; sub x0,r0>r0 ; sub r0,r2>r0	0	3	0	4	6
+and r0,r1>r0 ; andi r0,#>r0 ; slli r0,#>r0	4	2	2	4	6
+sub r0,r1>r0 ; sltiu r0,#>r0 ; sub r1,r0>r0	2	2	1	4	6
+slli r0,#>r0 ; add r0,r1>r0 ; mv r2>r1	3	3	1	4	6
+addi r0,#>r1 ; add r1,r2>r2 ; sltu r1,r0>r0	3	3	1	4	6
+add r0,r1>r0 ; lw [r0+#]>r2 ; lw [r2+#]>r1	1	3	2	4	6
+addi r0,#>r0 ; sltu x0,r1>r2 ; sub x0,r2>r2	2	3	1	4	6
+sub x0,r0>r1 ; sub r1,r2>r0 ; addi x0,#>r2	2	3	1	4	6
+add r0,r1>r0 ; sltu r0,r1>r0 ; add r0,r2>r1	0	3	0	4	6
+slli r0,#>r0 ; add r0,r1>r0 ; sub r2,r0>r2	3	3	1	4	6
+srli r0,#>r0 ; add r0,r1>r0 ; mv r0>r2 ; sltu r0,r1>r1	2	3	1	4	6
+sb r0>[r1+#] ; addi r1,#>r0 ; mv r0>r1	2	2	2	4	6
+lbu [r0+#]>r1 ; sb x0>[r0+#] ; addi r0,#>r0	2	2	3	4	6
+lb [r0+#]>r1 ; beq r1,x0	4	2	2	4	6
+sub r0,r1>r1 ; srai r1,#>r1 ; mul r1,r2>r0	3	3	1	4	6
+or r0,r1>r0 ; sltu x0,r0>r0 ; mv r0>r2 ; jalr ra,#>x0	1	3	1	4	6
+or r0,r1>r0 ; xori r0,#>r0	2	2	1	4	6
+sll r0,r1>r2 ; addi r1,#>r1	2	3	1	4	6
+addi r0,#>r0 ; sltu x0,r0>r0 ; and r0,r1>r0 ; andi r1,#>r1	4	2	2	4	6
+or r0,r1>r0 ; sub x0,r0>r0 ; and r0,r2>r2	0	3	0	4	6
+addi r0,#>r0 ; sb r1>[r0+#] ; lbu [r0+#]>r1	2	2	3	4	6
+addi x0,#>r0 ; sh x0>[r1+#] ; sw x0>[r2+#]	1	3	3	4	6
+add r0,r1>r0 ; lw [r0+#]>r1 ; lw [r2+#]>r2	1	3	2	4	6
+sub r0,r1>r0 ; addi r2,#>r1 ; sltu r1,r2>r2	3	3	1	4	6
+xori r0,#>r1 ; sltu x0,r2>r0 ; and r0,r1>r1	2	3	1	4	6
+sb r0>[r1+#] ; addi x0,#>r0 ; sb x0>[r1+#]	2	2	3	4	6
+sltu r0,r1>r2 ; sltiu r1,#>r1 ; or r1,r2>r1	3	3	1	4	6
+sb x0>[r0+#] ; lhu [r1+#]>r0 ; addi r0,#>r0	2	2	3	4	6
+sub r0,r1>r0 ; sltiu r2,#>r1 ; sltu x0,r0>r0	2	3	1	4	6
+srli r0,#>r0 ; sub r1,r2>r2 ; sltu x0,r2>r2	3	3	1	4	6
+sltu x0,r0>r0 ; srli r1,#>r1 ; xori r1,#>r1	3	2	2	4	6
+slli r0,#>r0 ; add sp,r0>r1 ; add sp,r0>r2	3	3	1	4	6
+andi r0,#>r1 ; addi r1,#>r1 ; sltu x0,r1>r1	3	2	2	4	6
+slt x0,r0>r0 ; sltiu r1,#>r1 ; and r0,r1>r1	2	2	1	4	6
+slli r0,#>r0 ; mulhu r0,r1>r0	2	2	1	4	6
+sltu x0,r0>r1 ; sub x0,r1>r1 ; and r1,r2>r2	0	3	0	4	6
+mv r0>r1 ; xor r0,r2>r2 ; andi r2,#>r2	2	3	1	4	6
+addi r0,#>r0 ; mulhsu r1,r0>r2 ; mul r0,r1>r1	2	3	1	4	6
+srai r0,#>r0 ; blt x0,r0	6	1	2	4	6
+addi x0,#>r0 ; sub r0,r1>r1 ; sub x0,r2>r2	2	3	1	4	6
+mv r0>r1 ; addi r1,#>r2 ; sltu r2,r1>r1	2	3	1	4	6
+sub x0,r0>r0 ; and r0,r1>r1 ; add r1,r2>r0	0	3	0	4	6
+sltiu r0,#>r0 ; sltu x0,r1>r1 ; and r1,r2>r2	3	3	1	4	6
+slti r0,#>r1 ; sub x0,r1>r1 ; and r0,r1>r1	8	2	1	4	6
+sub x0,r0>r1 ; sltu x0,r2>r0 ; sub r1,r0>r1	0	3	0	4	6
+sltu x0,r0>r1 ; sub r2,r1>r2 ; sub x0,r0>r0	0	3	0	4	6
+sltiu r0,#>r0 ; sub r1,r2>r1 ; sltu x0,r1>r1	2	3	1	4	6
+add r0,r1>r0 ; lh [r0+#]>r0 ; lh [r2+#]>r1	1	3	2	4	6
+addi x0,#>r0 ; lh [r1+#]>r1	2	2	2	4	6
+slt r0,r1>r1 ; sltiu r1,#>r1 ; and r1,r2>r2	2	3	1	4	6
+sub r0,r1>r2 ; sltu x0,r2>r2 ; add r0,r2>r0	0	3	0	4	6
+mulh r0,r1>r1 ; slli r2,#>r2	2	3	1	4	6
+sltiu r0,#>r0 ; add r0,r1>r0 ; sltu r0,r1>r1	2	2	1	4	6
+sltu x0,r0>r1 ; sltu x0,r2>r0 ; and r0,r1>r1	0	3	0	4	6
+mv r0>r1 ; addi r2,#>r0 ; sltu x0,r0>r0	1	3	1	4	6
+add r0,r1>r0 ; addi r0,#>r2 ; sltu r2,r0>r0	2	3	1	4	6
+addi r0,#>r1 ; mv r1>r2 ; sltu r1,r0>r0	2	3	1	4	6
+addi x0,#>r0 ; sll r0,r1>r1 ; xori r1,#>r1	2	2	2	4	6
+addi r0,#>r0 ; add r0,r1>r0 ; sltu r0,r1>r1 ; add r1,r2>r2	2	3	1	4	6
+sb x0>[r0+#] ; sb x0>[r0+#] ; mv r1>r0	3	2	2	4	6
+addi r0,#>r0 ; add r0,r1>r1 ; mv r1>r0	2	2	1	4	6
+add r0,r1>r2 ; addi r2,#>r2 ; div r2,r0>r2	1	3	1	4	6
+add r0,r1>r0 ; lw [r0+#]>r2 ; mv r2>r0	1	3	1	4	6
+lw [r0+#]>r1 ; addi r1,#>r1 ; slt r2,r1>r1	1	3	2	4	6
+addi r0,#>r0 ; slt r1,r0>r0 ; or r0,r2>r0	1	3	1	4	6
+andi r0,#>r0 ; xori r1,#>r1	2	2	2	4	6
+add r0,r1>r1 ; addi r1,#>r1 ; mv r0>r2	1	3	1	4	6
+add r0,r1>r2 ; sb x0>[r2+#] ; mv r0>r2	1	3	1	4	6
+sb r0>[r1+#] ; lbu [r1+#]>r2 ; addi r1,#>r1	1	3	3	4	6
+sub r0,r1>r0 ; sltu x0,r0>r0 ; addi r0,#>r1	8	2	1	4	6
+or r0,r1>r0 ; sltu x0,r2>r1	0	3	0	4	6
+sltiu r0,#>r0 ; or r0,r1>r0 ; sltu x0,r2>r1	3	3	1	4	6
+lbu [r0+#]>r0 ; andi r0,#>r0 ; sb r0>[r1+#]	2	2	3	4	6
+sltiu r0,#>r0 ; xor r0,r1>r0	2	2	1	4	6
+or r0,r1>r0 ; addi r0,#>r2	1	3	1	4	6
+slt x0,r0>r1 ; sltu x0,r2>r2 ; and r1,r2>r2	0	3	0	4	6
+add r0,r1>r0 ; slli r0,#>r0 ; add r0,r2>r2 ; sltu r2,r0>r0	3	3	1	4	6
+add r0,r1>r0 ; sltu r0,r1>r1 ; srai r2,#>r2 ; add r1,r2>r2	3	3	1	4	6
+xor r0,r1>r0 ; xori r2,#>r2 ; and r0,r2>r1	1	3	1	4	6
+slt x0,r0>r0 ; sltiu r1,#>r1 ; and r0,r1>r0	2	2	1	4	6
+mul r0,r1>r0 ; addi x0,#>r1 ; sub r1,r2>r1	2	3	1	4	6
+lw [r0+#]>r1 ; lbu [r1+#]>r1 ; xori r1,#>r1	1	2	3	4	6
+lbu [r0+#]>r0 ; xori r0,#>r0 ; andi r0,#>r0	2	1	3	4	6
+slt r0,r1>r1 ; sltiu r1,#>r1 ; or r1,r2>r1	2	3	1	4	6
+and r0,r1>r0 ; sltiu r0,#>r0 ; sub x0,r0>r0	2	2	1	4	6
+sltu x0,r0>r1 ; sub x0,r1>r1 ; and r1,r2>r1	0	3	0	4	6
+sltiu r0,#>r0 ; xori r1,#>r1 ; and r0,r1>r1	2	2	2	4	6
+lbu [r0+#]>r0 ; sltiu r0,#>r0 ; slli r0,#>r0	2	1	3	4	6
+sltu x0,r0>r0 ; or r0,r1>r1 ; beq r1,x0	5	2	1	4	6
+or r0,r1>r1 ; sltiu r1,#>r1 ; and r1,r2>r1	2	3	1	4	6
+and r0,r1>r1 ; addi x0,#>r0 ; sltu x0,r2>r2	1	3	1	4	6
+sub r0,r1>r1 ; sltu x0,r1>r1 ; and r1,r2>r1	0	3	0	4	6
+sltu r0,r1>r1 ; sltu x0,r0>r2 ; and r1,r2>r1	0	3	0	4	6
+slt r0,r1>r0 ; add r1,r2>r1 ; sub r1,r0>r0	0	3	0	4	6
+slti r0,#>r1 ; sltu x0,r0>r2 ; and r1,r2>r1	3	3	1	4	6
+addi x0,#>r0 ; slt r0,r1>r0 ; slli r0,#>r0 ; add r0,sp>r0	4	2	2	4	6
+or r0,r1>r0 ; sltiu r0,#>r2 ; sub x0,r2>r2	2	3	1	4	6
+lw [r0+#]>r0 ; sltu x0,r0>r0 ; and r0,r1>r0	5	2	1	4	6
+mulh r0,r1>r1 ; srai r0,#>r0 ; sub r1,r0>r0	6	2	1	4	6
+mv r0>r1 ; addi x0,#>r0 ; mul r0,r1>r0	8	2	1	4	6
+add r0,r1>r0 ; srli r0,#>r1 ; slli r1,#>r0	4	2	2	4	6
+srli r0,#>r1 ; slli r1,#>r0 ; add r0,r1>r0	4	2	2	4	6
+sltu x0,r0>r0 ; or r0,r1>r0 ; addi r2,#>r1	1	3	1	4	6
+slli r0,#>r1 ; add r0,r1>r0 ; sltu r0,r1>r2	3	3	1	4	6
+add r0,r1>r2 ; slli r1,#>r1 ; sltu r2,r0>r0	3	3	1	4	6
+slt x0,r0>r0 ; sltu r1,r2>r1 ; and r0,r1>r1	0	3	0	4	6
+xori r0,#>r0 ; and r0,r1>r2 ; mv r2>r1	1	3	1	4	6
+div r0,r1>r2 ; rem r0,r1>r1 ; beq r1,x0	3	3	1	4	6
+add r0,r1>r1 ; sltu r0,r2>r2 ; sltu r1,r0>r1	0	3	0	4	6
+sltu r0,r1>r0 ; sub x0,r0>r0 ; jal >x0	7	2	1	4	6
+sltu x0,r0>r1 ; srli r0,#>r0	6	2	1	4	6
+addi r0,#>r0 ; divu r1,r0>r1 ; mul r0,r1>r1	2	2	1	4	6
+divu r0,r1>r0 ; addi r0,#>r0 ; sltu r2,r0>r1	2	3	1	4	6
+srli r0,#>r0 ; andi r0,#>r0 ; xori r0,#>r0 ; jalr ra,#>x0	3	1	4	4	6
+and r0,r1>r0 ; andi r0,#>r0 ; sltu x0,r0>r0 ; add r0,r2>r2	3	3	1	4	6
+lbu [r0+#]>r0 ; sltu x0,r0>r0 ; add r0,r1>r1	1	2	1	4	6
+addi x0,#>r0 ; sub r1,r2>r2 ; div r2,r0>r2	3	3	1	4	6
+or r0,r1>r0 ; lb [r2+#]>r1	1	3	1	4	6
+div r0,r1>r0 ; sub r2,r0>r2	0	3	0	4	6
+lbu [r0+#]>r1 ; add r1,r2>r2 ; sltu r2,r1>r1	1	3	1	4	6
+remu r0,r1>r0 ; sltu x0,r0>r0 ; add r0,r2>r0	0	3	0	4	6
+sltiu r0,#>r0 ; mv r0>r1	2	2	1	4	6
+mul r0,r1>r0 ; add r0,r2>r0 ; lbu [r0+#]>r0	1	3	1	4	6
+lbu [r0+#]>r0 ; sltu x0,r0>r0 ; addi r0,#>r0	6	1	2	4	6
+mv r0>r1 ; div r1,r2>r1 ; rem r0,r2>r0	0	3	0	4	6
+add r0,r1>r0 ; lbu [r2+#]>r2 ; sb r2>[r0+#]	1	3	2	4	6
+sltiu r0,#>r0 ; sltu x0,r1>r2 ; or r0,r2>r0	2	3	1	4	6
+div r0,r1>r0 ; add r0,r2>r0 ; sltu r0,r2>r1	0	3	0	4	6
+addi r0,#>r1 ; mv r0>r2 ; sltu r1,r0>r0	2	3	1	4	6
+slt x0,r0>r1 ; and r1,r2>r2 ; add r0,r2>r2	0	3	0	4	6
+slli r0,#>r0 ; addi r0,#>r1 ; sltu r1,r0>r0	4	2	2	4	6
+and r0,r1>r0 ; blt r0,x0	5	2	1	4	6
+addi x0,#>r0 ; xori r1,#>r1 ; xori r2,#>r2	1	3	3	4	6
+sub r0,r1>r0 ; add r0,r2>r2 ; mv r1>r0	0	3	0	4	6
+sltu r0,r1>r2 ; mv r1>r0 ; sub x0,r2>r2	0	3	0	4	6
+addi x0,#>r0 ; sltu x0,r1>r2 ; sub x0,r2>r2	1	3	1	4	6
+add r0,r1>r0 ; add r0,r2>r0 ; slli r0,#>r0	3	3	1	4	6
+add r0,r1>r0 ; lhu [r0+#]>r1 ; add r1,r2>r0	1	3	1	4	6
+addi r0,#>r0 ; mul r0,r1>r2 ; mulhsu r1,r0>r1	2	3	1	4	6
+addi r0,#>r0 ; mul r0,r1>r0 ; sltu x0,r2>r2	1	3	1	4	6
+addi r0,#>r0 ; mul r0,r1>r0 ; sub x0,r2>r2	1	3	1	4	6
+sltu x0,r0>r0 ; slli r0,#>r1 ; jalr ra,#>x0	2	2	2	4	6
+or r0,r1>r0 ; xori r0,#>r0 ; and r0,r2>r2	2	3	1	4	6
+div r0,r1>r0 ; addi r2,#>r1 ; add r0,r1>r0	2	3	1	4	6
+addi x0,#>r0 ; sll r0,r1>r0 ; and r0,r2>r1	2	3	1	4	6
+lw [r0+#]>r0 ; sub r1,r0>r1 ; addi r1,#>r1	4	2	2	4	6
+lw [r0+#]>r1 ; add r1,r2>r2 ; sltu r2,r1>r1 ; sw r2>[r0+#]	1	3	2	4	6
+addi r0,#>r0 ; sltiu r0,#>r0 ; sub r1,r0>r0	2	2	2	4	6
+sltiu r0,#>r0 ; sub r1,r0>r0 ; mv r2>r1	2	3	1	4	6
+slli r0,#>r1 ; add r1,r2>r1 ; sltu r1,r2>r2	3	3	1	4	6
+mul r0,r1>r0 ; mulhu r1,r2>r2 ; add r0,r2>r2	0	3	0	4	6
+addi x0,#>r0 ; mul r0,r1>r1 ; bge r1,x0	4	2	2	4	6
+addi x0,#>r0 ; andi r1,#>r1 ; mul r0,r1>r0	4	2	2	4	6
+sltu r0,r1>r1 ; sub r1,r2>r1 ; sltiu r0,#>r2	2	3	1	4	6
+addi r0,#>r1 ; sltu x0,r1>r1 ; add r1,r2>r1	1	3	1	4	6
+addi r0,#>r0 ; sw r0>[r1+#] ; slti r0,#>r0	2	2	3	4	6
+slti r0,#>r0 ; sub x0,r0>r0 ; and r0,r1>r1	2	2	1	4	6
+sub x0,r0>r0 ; and r0,r1>r1 ; andi r2,#>r0	2	3	1	4	6
+sltiu r0,#>r0 ; add r0,r1>r0 ; sltu r0,r1>r2	2	3	1	4	6
+add r0,r1>r2 ; addi r2,#>r2 ; div r2,r1>r2	1	3	1	4	6
+andi r0,#>r0 ; sltu x0,r1>r1 ; or r1,r2>r2	2	3	1	4	6
+add r0,r1>r0 ; addi r0,#>r2 ; add r0,r1>r0 ; add r0,r1>r1	2	3	1	4	6
+sltiu r0,#>r0 ; add r0,r1>r1 ; add r1,r2>r0	2	3	1	4	6
+lw [r0+#]>r0 ; xori r1,#>r1 ; andi r1,#>r1	2	2	3	4	6
+add r0,r1>r0 ; lw [r0+#]>r0 ; lw [r0+#]>r0 ; sub r0,r2>r0	1	3	2	4	6
+addi r0,#>r1 ; sub r1,r2>r1 ; sltu x0,r1>r1	1	3	1	4	6
+addi r0,#>r0 ; sw r0>[r1+#] ; addi r2,#>r1 ; sub r1,r0>r1	1	3	3	4	6
+add r0,r1>r0 ; lbu [r0+#]>r0 ; slt r1,r2>r2	1	3	1	4	6
+sb x0>[r0+#] ; sb x0>[r0+#] ; addi x0,#>r0	4	1	3	4	6
+add r0,r1>r2 ; lw [r2+#]>r2 ; add r1,r2>r2 ; jalr r2,#>x0	1	3	2	4	6
+and r0,r1>r2 ; addi r2,#>r2	2	3	1	4	6
+xor r0,r1>r0 ; xor r1,r2>r1 ; xori r0,#>r0 ; and r0,r1>r1	1	3	1	4	6
+or r0,r1>r0 ; addi r0,#>r2 ; mv r2>r1	1	3	1	4	6
+add r0,r1>r2 ; sltiu r0,#>r1 ; add r1,r2>r2	2	3	1	4	6
+or r0,r1>r0 ; sltiu r0,#>r0 ; or r0,r2>r2	2	3	1	4	6
+sub r0,r1>r0 ; sltu x0,r0>r0 ; jal >x0	7	2	1	4	6
+addi r0,#>r1 ; addi x0,#>r0 ; div r1,r0>r1	3	2	2	4	6
+lbu [r0+#]>r1 ; sltiu r1,#>r1 ; slli r1,#>r1	2	2	3	4	6
+div r0,r1>r0 ; addi x0,#>r1 ; div r0,r1>r0	3	2	1	4	6
+add r0,r1>r0 ; sub r2,r1>r1 ; sltu r2,r1>r2	0	3	0	4	6
+lw [r0+#]>r1 ; lbu [r1+#]>r2 ; xori r2,#>r2	1	3	3	4	6
+lbu [r0+#]>r1 ; xori r1,#>r1 ; andi r1,#>r1	2	2	3	4	6
+lbu [r0+#]>r0 ; sltiu r0,#>r0 ; add r0,r1>r0	2	2	2	4	6
+mv r0>r1 ; sltiu r2,#>r0 ; sub x0,r0>r0	2	3	1	4	6
+sub r0,r1>r1 ; addi r0,#>r0 ; sltiu r1,#>r1	3	2	2	4	6
+slt r0,r1>r2 ; slt r1,r0>r1 ; sub r2,r1>r2	0	3	0	4	6
+xor r0,r1>r0 ; mul r0,r2>r0	0	3	0	4	6
+sra r0,r1>r0 ; slli r0,#>r0	6	2	1	4	6
+slli r0,#>r0 ; mul r0,r1>r2	2	3	1	4	6
+sra r0,r1>r0 ; andi r0,#>r0 ; xori r0,#>r0	2	2	2	4	6
+sb r0>[r1+#] ; addi r1,#>r1 ; sltu x0,r0>r0	2	2	2	4	6
+sub r0,r1>r0 ; sra r2,r0>r2 ; sltiu r2,#>r2	2	3	1	4	6
+sra r0,r1>r0 ; sltiu r0,#>r0 ; jalr ra,#>x0	2	2	2	4	6
+add r0,r1>r0 ; srai r0,#>r0 ; sub x0,r2>r2	3	3	1	4	6
+lbu [r0+#]>r0 ; add r0,r1>r1 ; add r1,r2>r1 ; addi x0,#>r2	1	3	2	4	6
+lbu [r0+#]>r0 ; sub r1,r0>r1 ; sub r1,r2>r1	1	3	1	4	6
+sub r0,r1>r0 ; sll r2,r0>r0 ; sra r2,r1>r2	0	3	0	4	6
+xor r0,r1>r1 ; and r1,r2>r2 ; xor r0,r2>r0	0	3	0	4	6
+sub r0,r1>r0 ; sra r2,r0>r0 ; sll r2,r1>r2	0	3	0	4	6
+slt r0,r1>r0 ; sub x0,r0>r2 ; jalr ra,#>x0	1	3	1	4	6
+lbu [r0+#]>r1 ; add r0,r1>r0	1	2	1	4	6
+xor r0,r1>r0 ; mv r2>r1 ; sb r0>[r2+#]	1	3	1	4	6
+srli r0,#>r0 ; xor r0,r1>r0 ; sub x0,r0>r1 ; or r0,r1>r1	2	2	1	4	6
+xor r0,r1>r0 ; sub x0,r0>r1 ; or r0,r1>r1 ; srai r1,#>r1	6	2	1	4	6
+add r0,r1>r0 ; lw [r0+#]>r0 ; add r0,r2>r0 ; addi x0,#>r2	1	3	2	4	6
+lw [r0+#]>r0 ; add r0,r1>r0 ; addi x0,#>r1 ; sw r1>[r0+#]	1	2	3	4	6
+mul r0,r1>r0 ; add r0,r2>r0 ; blt x0,r0	3	3	1	4	6
+srli r0,#>r0 ; sub r0,r1>r0 ; sltiu r0,#>r0	3	2	2	4	6
+sub r0,r1>r1 ; div r1,r2>r1 ; addi r1,#>r1	2	3	1	4	6
+addi x0,#>r0 ; div r1,r0>r1 ; mul r1,r2>r1	3	3	1	4	6
+srai r0,#>r0 ; sub x0,r0>r0 ; sll r1,r0>r1	6	2	1	4	6
+slli r0,#>r0 ; sra r0,r1>r0 ; slli r1,#>r1 ; add r0,r1>r1	4	2	2	4	6
+slli r0,#>r0 ; sra r0,r1>r0 ; slli r1,#>r1 ; add r0,r1>r0	4	2	2	4	6
+slt x0,r0>r0 ; jalr ra,#>x0	1	1	1	4	6
+sub x0,r0>r0 ; sra r1,r0>r1 ; slli r1,#>r1	6	2	1	4	6
+add r0,r1>r0 ; lh [r0+#]>r0 ; mul r0,r2>r0	1	3	1	4	6
+lh [r0+#]>r0 ; mul r0,r1>r0 ; add r0,r2>r0	1	3	1	4	6
+add r0,r1>r1 ; mul r0,r2>r2 ; add r1,r2>r2 ; addi x0,#>r0	3	3	1	4	6
+add r0,r1>r0 ; slt x0,r0>r1 ; sub x0,r1>r2	0	3	0	4	6
+lh [r0+#]>r1 ; add r1,r2>r1 ; slt x0,r1>r2	1	3	1	4	6
+and r0,r1>r0 ; addi r0,#>r1	5	2	1	4	6
+sub x0,r0>r0 ; and r0,r1>r1 ; addi r1,#>r0	4	2	1	4	6
+andi r0,#>r0 ; add r0,r1>r1 ; srai r1,#>r0	3	2	2	4	6
+and r0,r1>r1 ; slli r2,#>r0 ; add r0,r2>r0	2	3	1	4	6
+sub r0,r1>r1 ; slli r1,#>r0 ; add r0,r1>r0	2	2	1	4	6
+sub r0,r1>r0 ; sub r2,r0>r0 ; mv r0>r2	0	3	0	4	6
+add r0,r1>r2 ; slli r1,#>r1 ; add r1,r2>r0	2	3	1	4	6
+add r0,r1>r0 ; sltu x0,r0>r2 ; sub x0,r2>r2	0	3	0	4	6
+mulhu r0,r1>r0 ; srli r0,#>r0 ; slli r0,#>r1	4	2	2	4	6
+mv r0>r1 ; sub r2,r1>r1 ; sltu x0,r1>r1	0	3	0	4	6
+slti r0,#>r1 ; sltu x0,r2>r2 ; or r1,r2>r1	2	3	1	4	6
+slt r0,r1>r1 ; add r0,r1>r1 ; slt x0,r0>r2	0	3	0	4	6
+add r0,r1>r1 ; mul r0,r0>r2	0	3	0	4	6
+slli r0,#>r0 ; sub r0,r1>r0 ; sub r2,r1>r2	2	3	1	4	6
+slli r0,#>r0 ; sltu x0,r1>r1 ; sltu x0,r2>r2	2	3	1	4	6
+and r0,r1>r1 ; slli r2,#>r2 ; sltu x0,r1>r1	2	3	1	4	6
+sltu x0,r0>r0 ; or r0,r1>r1 ; slli r2,#>r0	3	3	1	4	6
+sltu x0,r0>r0 ; sb r0>[r1+#] ; jalr ra,#>x0	1	2	2	4	6
+addi r0,#>r0 ; sltu x0,r0>r0 ; xor r1,r2>r2	3	3	1	4	6
+remu r0,r1>r1 ; sltiu r1,#>r1 ; jalr ra,#>x0	2	2	2	4	6
+remu r0,r1>r2 ; addi r1,#>r1	3	3	1	4	6
+mulhu r0,r1>r0 ; srli r0,#>r0 ; mul r0,r2>r2	3	3	1	4	6
+add sp,r0>r1 ; addi r0,#>r0 ; sb x0>[r1+#]	2	2	2	4	6
+sub x0,r0>r0 ; andi r0,#>r0 ; sub r1,r0>r2	3	3	1	4	6
+slli r0,#>r1 ; add r0,r1>r1 ; add r1,r2>r0	3	3	1	4	6
+add r0,r1>r0 ; slli r2,#>r1 ; add r1,r2>r1 ; add r0,r1>r1	3	3	1	4	6
+slli r0,#>r0 ; sub r1,r2>r1 ; sub r1,r0>r1	2	3	1	4	6
+slli r0,#>r0 ; sub r1,r2>r2 ; sub r2,r0>r0	2	3	1	4	6
+sub r0,r1>r1 ; lbu [r1+#]>r1 ; sub r2,r1>r2	1	3	1	4	6
+slli r0,#>r1 ; sub r0,r1>r1 ; add r1,r2>r2	3	3	1	4	6
+mul r0,r1>r0 ; add r0,r2>r2 ; bge x0,r2	3	3	1	4	6
+csrrs mstatus,r0>x0 ; lw [r1+#]>r0	1	2	1	4	6
+addi x0,#>r0 ; sll r0,r1>r2 ; csrrc mip,r2>r0	2	3	1	4	6
+sll r0,r1>r2 ; csrrc mip,r2>r0 ; jalr ra,#>x0	1	3	1	4	6
+addi x0,#>r0 ; sll r0,r1>r2 ; csrrs mie,r2>x0	2	3	1	4	6
+sll r0,r1>r2 ; csrrs mie,r2>x0 ; jalr ra,#>x0	1	3	1	4	6
+csrrwi mie,#>x0 ; csrrwi mip,#>x0 ; jalr ra,#>x0	1	0	3	4	6
+csrrs mstatus,r0>x0 ; addi x0,#>r0	1	1	1	4	6
+csrrs mstatus,r0>x0 ; sltiu r1,#>r1 ; jalr ra,#>x0	2	2	2	4	6
+sltu r0,r1>r1 ; add r1,r2>r1 ; andi r1,#>r2	3	3	1	4	6
+add r0,r1>r2 ; addi x0,#>r1 ; sltu r2,r0>r0	1	3	1	4	6
+sll r0,r1>r0 ; slli r1,#>r1 ; xori r0,#>r0	3	2	2	4	6
+mv r0>r1 ; sltiu r2,#>r2 ; sub r0,r2>r2	2	3	1	4	6
+lhu [r0+#]>r0 ; sub r1,r0>r1	8	2	1	4	6
+mv r0>r1 ; sll r2,r1>r1 ; xori r1,#>r1	1	3	1	4	6
+or r0,r1>r0 ; mul r0,r2>r1 ; sltu x0,r0>r2	0	3	0	4	6
+slli r0,#>r0 ; add r0,r1>r1 ; sltu r1,r0>r0 ; add r0,r2>r0	3	3	1	4	6
+mul r0,r1>r1 ; add r0,r2>r0 ; sltu r0,r2>r2	0	3	0	4	6
+sub r0,r1>r1 ; sltu r0,r1>r0 ; sw r1>[r2+#]	1	3	1	4	6
+slli r0,#>r1 ; add r0,r1>r1 ; srl r2,r1>r2	2	3	1	4	6
+lbu [r0+#]>r1 ; sltu x0,r1>r1 ; add r0,r1>r1	3	2	1	4	6
+sltu x0,r0>r0 ; add r0,r1>r0 ; lbu [r0+#]>r2	1	3	1	4	6
+addi r0,#>r0 ; andi r1,#>r1 ; sub r0,r1>r0	3	2	2	4	6
+rem r0,r1>r2 ; addi r2,#>r2 ; div r0,r1>r0	2	3	1	4	6
+sub r0,r1>r1 ; sub r2,r1>r2 ; addi x0,#>r1	1	3	1	4	6
+andi r0,#>r0 ; srli r0,#>r0 ; mv r0>r1	4	2	2	4	6
+addi r0,#>r0 ; divu r0,r1>r0	3	2	1	4	6
+slli r0,#>r0 ; sltu r1,r2>r1 ; sub x0,r1>r1	3	3	1	4	6
+mul r0,r1>r1 ; srli r0,#>r2 ; add r1,r2>r1	3	3	1	4	6
+sltu x0,r0>r0 ; srli r1,#>r1 ; sub x0,r0>r0	6	2	1	4	6
+rem r0,r1>r0 ; rem r2,r1>r2 ; sub r0,r2>r0	0	3	0	4	6
+div r0,r1>r0 ; div r2,r1>r2 ; sub r0,r2>r0	0	3	0	4	6
+addi x0,#>r0 ; sub r0,r1>r2 ; sltu r0,r2>r0	2	3	1	4	6
+add r0,r1>r0 ; add r1,r2>r2 ; add r0,r2>r2	0	3	0	4	6
+add r0,r1>r0 ; add r1,r2>r2 ; add r0,r2>r0	0	3	0	4	6
+addi r0,#>r1 ; sub x0,r1>r1 ; slli r1,#>r1	4	2	2	4	6
+sltu x0,r0>r0 ; and r0,r1>r0 ; sltiu r2,#>r1	2	3	1	4	6
+sltu x0,r0>r0 ; add r0,r1>r0 ; sltu x0,r2>r2	0	3	0	4	6
+addi r0,#>r0 ; lbu [r1+#]>r1 ; sll r1,r2>r1	1	3	2	4	6
+add r0,r1>r1 ; addi r2,#>r2 ; mul r0,r2>r2 ; add r1,r2>r1	1	3	1	4	6
+sltiu r0,#>r0 ; and r0,r1>r0 ; mv r0>r2	2	3	1	4	6
+lbu [r0+#]>r0 ; sll r1,r2>r1 ; xor r0,r1>r1	3	3	1	4	6
+sltu r0,r1>r1 ; sub x0,r1>r1 ; or r0,r1>r0	0	2	0	4	6
+add r0,r1>r0 ; lw [r2+#]>r1 ; sltu x0,r1>r1 ; add r0,r1>r1	1	3	1	4	6
+sltu x0,r0>r1 ; sub x0,r1>r1 ; jal >x0	8	2	1	4	6
+sltu x0,r0>r0 ; sub r1,r2>r1 ; sub x0,r0>r0	0	3	0	4	6
+sub r0,r1>r0 ; sltu x0,r0>r0 ; addi r0,#>r2	3	3	1	4	6
+sltu r0,r1>r0 ; sub x0,r0>r0 ; and r0,r2>r0	0	3	0	4	6
+add r0,r1>r0 ; lhu [r0+#]>r0 ; sub r2,r0>r0	1	3	1	4	6
+addi r0,#>r1 ; andi r1,#>r1 ; sltu x0,r1>r1	4	2	2	4	6
+andi r0,#>r0 ; sltu x0,r0>r0 ; sltu x0,r1>r2	3	3	1	4	6
+sw r0>[r1+#] ; fence	6	2	1	4	4
+addi r0,#>r0 ; addi r1,#>r1 ; sw r0>[r2+#]	1	3	3	4	4
+sub r0,r1>r1 ; addi r0,#>r0 ; addi r1,#>r1	2	2	2	4	4
+slli r0,#>r0 ; add r0,r1>r1	3	2	1	4	4
+add r0,r1>r0 ; andi r0,#>r2	3	3	1	4	4
+lw [r0+#]>r0 ; bltu r0,r1	2	2	2	4	4
+lw [r0+#]>r1 ; ebreak	7	2	1	4	4
+add r0,r1>r0 ; beq r2,r0	3	3	1	4	4
+lw [r0+#]>r0 ; bgeu r1,r0	4	2	2	4	4
+sw r0>[r1+#] ; lw [r1+#]>r0 ; addi x0,#>r1	2	2	3	4	4
+lw [r0+#]>r1 ; sb x0>[r1+#]	4	2	2	4	4
+addi x0,#>r0 ; lw [r1+#]>r2 ; addi x0,#>r1	1	3	3	4	4
+sw x0>[r0+#] ; lw [r1+#]>r1	4	2	2	4	4
+lw [r0+#]>r0 ; sltu r1,r0>r1	7	2	1	4	4
+sub r0,r1>r0 ; sw r1>[r2+#]	1	3	1	4	4
+add r0,r1>r0 ; addi r2,#>r2	1	3	1	4	4
+add r0,r1>r0 ; lbu [r0+#]>r0 ; addi r0,#>r0	1	2	2	4	4
+add r0,r1>r0 ; lw [r0+#]>r2 ; addi r2,#>r2 ; sw r2>[r0+#]	1	3	3	4	4
+sltu x0,r0>r1 ; sub r0,r1>r0 ; jal >x0	7	2	1	4	4
+addi x0,#>r0 ; csrrsi mstatus,#>x0	5	1	2	4	4
+sb r0>[r1+#] ; sw x0>[r1+#]	4	2	2	4	4
+lw [r0+#]>r0 ; sltiu r0,#>r0 ; jalr ra,#>x0	4	1	3	4	4
+addi x0,#>r0 ; lw [r1+#]>r1 ; lw [r1+#]>r2	1	3	3	4	4
+mv r0>r1 ; beq r1,x0	8	2	1	4	4
+sub r0,r1>r0 ; jalr ra,#>x0	1	2	1	4	4
+add r0,r1>r0 ; lw [r2+#]>r2 ; sub r0,r2>r0	1	3	1	4	4
+addi r0,#>r0 ; sltu r1,r0>r2	2	3	1	4	4
+sub r0,r1>r1 ; sw x0>[r0+#]	4	2	1	4	4
+addi sp,#>sp ; csrrs mhartid,x0>r0	12	1	1	4	4
+csrrs mhartid,x0>r0 ; sw r0>[sp+#]	12	1	1	4	4
+csrrs mie,r0>x0 ; jal >ra	7	1	1	4	4
+sw r0>[r1+#] ; csrrs mstatus,x0>r0	1	2	1	4	4
+csrrs mepc,x0>r0 ; addi r0,#>r0	4	1	1	4	4

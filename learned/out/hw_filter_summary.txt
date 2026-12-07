@@ -1,0 +1,99 @@
+candidates: 295;  multi_cycle=7, rejected=255, single_cycle=16, two_results=17
+
+-- single_cycle: top by dyn_trim
+                                  pattern  dyn_trim  static_trim  rank_dyn_trim  n_src  n_mem  imm_bits  depth  one_result_frac  heldout_builds                                                    sources
+              slli r0,r0,2 ; add r0,r0,r1   0.00382       0.0020              8      2      0         3      1              1.0              42 bpe_dyn_lib,canon_dyn_trim,dfg_total,ngram_dyn_trim,ngr...
+              addi r0,r0,1 ; sb r1,-1(r0)   0.00371       0.0003             11      2      1         3      2              1.0              32                              canon_dyn_trim,ngram_dyn_trim
+               add r0,r0,r1 ; lw r0,0(r0)   0.00279       0.0016             16      2      1         1      2              1.0              19                    canon_dyn_trim,dfg_total,ngram_dyn_trim
+              slli r1,r0,2 ; add r1,r1,r2   0.00188       0.0010             20      2      0         3      1              1.0              17                                 bpe_dyn_lib,ngram_dyn_trim
+slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0)   0.00169       0.0012             11      2      1         4      2              1.0              13                                 bpe_dyn_lib,ngram_dyn_trim
+              add r2,r0,r1 ; lbu r2,0(r2)   0.00071       0.0008             58      2      1         1      2              1.0               7                                                  dfg_total
+              add r0,r0,r1 ; lbu r0,0(r0)   0.00053       0.0007             76      2      1         1      2              1.0              14                                                  dfg_total
+              slli r1,r0,2 ; add r1,r0,r1   0.00035       0.0004            128      1      0         3      1              1.0               6                                                  dfg_total
+               addi r0,r0,1 ; sw r0,0(r1)   0.00029       0.0015            161      2      1         3      2              1.0               7                                             bpe_static_lib
+              slli r0,r0,1 ; add r0,r0,r1   0.00029       0.0003            164      2      0         2      1              1.0               9                                                  dfg_total
+             xori r0,r0,-1 ; and r0,r0,r1   0.00022       0.0002            214      2      0         1      2              1.0               2                                                  dfg_total
+             srli r1,r0,16 ; add r1,r1,r2   0.00011       0.0001            396      2      0         6      2              1.0               6                                                  dfg_total
+              slli r0,r0,24 ; or r0,r0,r1   0.00001       0.0000           1927      2      0         6      2              1.0               2                                                  dfg_total
+            slli r1,r0,12 ; srli r1,r1,12   0.00000       0.0000           3458      1      0        10      2              1.0               4                                                  dfg_total
+              srli r0,r0,2 ; add r0,r0,r1   0.00000       0.0000           3590      2      0         3      2              1.0               0                                            encoder_cluster
+-- single_cycle: top by static_trim
+                                  pattern  static_trim  rank_static_trim  n_src  imm_bits                                                    sources
+              slli r0,r0,2 ; add r0,r0,r1       0.0020                38      2         3 bpe_dyn_lib,canon_dyn_trim,dfg_total,ngram_dyn_trim,ngr...
+               add r0,r0,r1 ; lw r0,0(r0)       0.0016                50      2         1                    canon_dyn_trim,dfg_total,ngram_dyn_trim
+               addi r0,r0,1 ; sw r0,0(r1)       0.0015                55      2         3                                             bpe_static_lib
+slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0)       0.0012                54      2         4                                 bpe_dyn_lib,ngram_dyn_trim
+              slli r1,r0,2 ; add r1,r1,r2       0.0010                83      2         3                                 bpe_dyn_lib,ngram_dyn_trim
+              add r2,r0,r1 ; lbu r2,0(r2)       0.0008                95      2         1                                                  dfg_total
+              add r0,r0,r1 ; lbu r0,0(r0)       0.0007               117      2         1                                                  dfg_total
+              slli r1,r0,2 ; add r1,r0,r1       0.0004               215      1         3                                                  dfg_total
+
+-- multi_cycle: top by dyn_trim
+                                                 pattern  dyn_trim  static_trim  rank_dyn_trim  n_src  n_mem  imm_bits  depth  one_result_frac  heldout_builds                       sources
+add r0,r0,r1 ; lw r0,0(r0) ; add r0,r0,r1 ; jalr x0,r0,0   0.00036       0.0003             31      2      1         2      4              1.0               9 canon_dyn_trim,ngram_dyn_trim
+                              lw r1,0(r0) ; add r1,r1,r2   0.00024       0.0002            202      2      1         1      2              1.0              42                     dfg_total
+                              lw r1,8(r0) ; add r1,r1,r2   0.00009       0.0001            499      2      1         5      2              1.0              42                     dfg_total
+                              lw r1,0(r0) ; xor r1,r1,r2   0.00007       0.0000            630      2      1         1      2              1.0               4                     dfg_total
+                               sw x0,8(r0) ; sw x0,4(r0)   0.00002       0.0001           1727      1      2         9      1              1.0              42             canon_static_trim
+                            lbu r1,3(r0) ; slli r1,r1,24   0.00000       0.0000          38649      1      1         9      2              1.0               0                     dfg_total
+                            lbu r1,2(r0) ; slli r1,r1,16   0.00000       0.0000          38649      1      1         9      2              1.0               0                     dfg_total
+-- multi_cycle: top by static_trim
+                                                 pattern  static_trim  rank_static_trim  n_src  imm_bits                       sources
+add r0,r0,r1 ; lw r0,0(r0) ; add r0,r0,r1 ; jalr x0,r0,0       0.0003               121      2         2 canon_dyn_trim,ngram_dyn_trim
+                              lw r1,0(r0) ; add r1,r1,r2       0.0002               587      2         1                     dfg_total
+                              lw r1,8(r0) ; add r1,r1,r2       0.0001              1327      2         5                     dfg_total
+                               sw x0,8(r0) ; sw x0,4(r0)       0.0001              1917      1         9             canon_static_trim
+                              lw r1,0(r0) ; xor r1,r1,r2       0.0000              5656      2         1                     dfg_total
+                            lbu r1,3(r0) ; slli r1,r1,24       0.0000             41915      1         9                     dfg_total
+                            lbu r1,2(r0) ; slli r1,r1,16       0.0000             41915      1         9                     dfg_total
+
+-- two_results: top by dyn_trim
+                                    pattern  dyn_trim  static_trim  rank_dyn_trim  n_src  n_mem  imm_bits  depth  one_result_frac  heldout_builds                                                    sources
+                        mv r1,r0 ; mv r3,r2   0.00993       0.0266              3      2      0         0      1             0.00              42 bpe_dyn_lib,bpe_static_lib,canon_dyn_trim,canon_static_...
+                addi r0,r0,1 ; addi r1,r1,1   0.00511       0.0006              5      2      0         4      1             0.00              36                 bpe_dyn_lib,encoder_cluster,ngram_dyn_trim
+                lbu r1,0(r0) ; addi r0,r0,1   0.00384       0.0007              7      1      1         3      1             0.00              33                              canon_dyn_trim,ngram_dyn_trim
+ lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1   0.00347       0.0002              5      2      1         5      1             0.00              32                                 bpe_dyn_lib,ngram_dyn_trim
+                lbu r1,0(r0) ; addi r2,r2,1   0.00093       0.0004             44      2      1         3      1             0.00              25                                             ngram_dyn_trim
+                add r2,r0,r1 ; lbu r3,0(r2)   0.00082       0.0005             50      2      1         1      2             0.30              25                                                bpe_dyn_lib
+                addi r0,x0,0 ; addi r1,x0,0   0.00068       0.0042             60      0      0         2      1             0.00              42                           bpe_static_lib,ngram_static_trim
+                    mv r1,r0 ; addi r2,x0,0   0.00067       0.0032             61      1      0         1      1             0.00              42 bpe_static_lib,canon_dyn_trim,canon_static_trim,ngram_s...
+ lbu r1,0(r0) ; addi r2,r2,1 ; addi r0,r0,1   0.00065       0.0003             27      2      1         5      1             0.00              24                                             ngram_dyn_trim
+                        mv r1,r0 ; mv r0,r2   0.00050       0.0023             84      2      0         0      1             0.00              42                          encoder_cluster,ngram_static_trim
+                    addi r0,x0,0 ; mv r2,r1   0.00027       0.0020            181      1      0         1      1             0.00              42                                          ngram_static_trim
+                slli r0,r0,2 ; add r1,r0,r1   0.00026       0.0004            189      2      0         3      1             0.41              42                                                  dfg_total
+         mv r1,r0 ; mv r3,r2 ; addi r4,x0,0   0.00020       0.0011             99      2      0         1      1             0.00              42                           canon_dyn_trim,canon_static_trim
+               srli r0,r0,16 ; add r1,r0,r1   0.00003       0.0000           1211      2      0         6      2             0.10               4                                                  dfg_total
+lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,-1   0.00000       0.0000           7455      2      1         4      1             0.00               0                                            encoder_cluster
+-- two_results: top by static_trim
+                           pattern  static_trim  rank_static_trim  n_src  imm_bits                                                    sources
+               mv r1,r0 ; mv r3,r2       0.0266                 5      2         0 bpe_dyn_lib,bpe_static_lib,canon_dyn_trim,canon_static_...
+       addi r0,x0,0 ; addi r1,x0,0       0.0042                20      0         2                           bpe_static_lib,ngram_static_trim
+           mv r1,r0 ; addi r2,x0,0       0.0032                25      1         1 bpe_static_lib,canon_dyn_trim,canon_static_trim,ngram_s...
+               mv r1,r0 ; mv r0,r2       0.0023                32      2         0                          encoder_cluster,ngram_static_trim
+           addi r0,x0,0 ; mv r2,r1       0.0020                37      1         1                                          ngram_static_trim
+mv r1,r0 ; mv r3,r2 ; addi r4,x0,0       0.0011                59      2         1                           canon_dyn_trim,canon_static_trim
+       lbu r1,0(r0) ; addi r0,r0,1       0.0007               122      1         3                              canon_dyn_trim,ngram_dyn_trim
+       addi r0,r0,1 ; addi r1,r1,1       0.0006               143      2         4                 bpe_dyn_lib,encoder_cluster,ngram_dyn_trim
+
+-- rejected: why
+                        fail_reasons  len  dyn_trim
+                       results>1;imm   54    0.0191
+                     src>2;mem>1;imm   32    0.0493
+                                 imm   30    0.0265
+                 results>1;mem>1;imm   29    0.0556
+                 src>2;results>1;imm   26    0.0106
+                           mem>1;imm   21    0.0193
+                     src>2;results>1   15    0.0136
+                               src>2    9    0.0035
+                     results>1;mem>1    8    0.0051
+                           src>2;imm    7    0.0106
+           src>2;results>1;mem>1;imm    5    0.0011
+      results>1;imm;depth/mul/ld-use    3    0.0007
+                imm;depth/mul/ld-use    3    0.0031
+          mem>1;imm;depth/mul/ld-use    3    0.0022
+results>1;mem>1;imm;depth/mul/ld-use    3    0.0004
+src>2;results>1;imm;depth/mul/ld-use    2    0.0007
+              src>2;depth/mul/ld-use    2    0.0008
+    results>1;mem>1;depth/mul/ld-use    1    0.0034
+                         src>2;mem>1    1    0.0006
+    src>2;results>1;depth/mul/ld-use    1    0.0001

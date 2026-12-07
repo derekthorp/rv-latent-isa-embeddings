@@ -1,0 +1,41 @@
+== program stdout (ibex/build/run/small/hello_test/ibex_simple_system.log)
+Hello simple system
+DEADBEEF
+BAADF00D
+Tick!
+Tock!
+Tick!
+Tock!
+Tick!
+== simulator
+Program header number 0 in `ibex/build/sw/hello_test.elf' is not of type PT_LOAD; ignoring.
+Program header number 3 in `ibex/build/sw/hello_test.elf' is not of type PT_LOAD; ignoring.
+Simulation of Ibex
+==================
+
+Tracing can be toggled by sending SIGUSR1 to this process:
+$ kill -USR1 48352
+TOP.ibex_simple_system.u_top.u_ibex_tracer: Instruction trace disabled.
+
+Simulation running, end by pressing CTRL-c.
+Terminating simulation by software request.
+- src/lowrisc_ibex_sim_shared_0/rtl/sim/simulator_ctrl.sv:93: Verilog $finish
+Received $finish() from Verilog, shutting down simulation.
+
+Simulation statistics
+=====================
+Executed cycles:  13255
+Wallclock time:   0.004 s
+Simulation speed: 3.31375e+06 cycles/s (3313.75 kHz)
+
+Performance Counters
+====================
+Cycles:                     477
+Instructions Retired:       261
+LSU Busy:                   59
+Fetch Wait:                 64
+Loads:                      21
+Stores:                     38
+Jumps:                      44
+Conditional Branches:       53
+Taken Conditional Branches: 48

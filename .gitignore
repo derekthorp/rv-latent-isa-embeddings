@@ -1,0 +1,50 @@
+# build products and corpus binaries (kept out of git; rebuilt from manifests)
+corpus/build/
+corpus/elf/
+corpus/traces/
+*.elf
+*.o
+*.a
+*.bin
+*.log
+*.parquet
+
+# toolchains and third-party sources checked out locally
+third_party/
+toolchain/
+.venv/
+__pycache__/
+*.pyc
+
+# simulator and synthesis outputs
+obj_dir/
+*.vcd
+*.fst
+*.json.synth
+
+.DS_Store
+corpus/builds/*.log
+corpus/counts/**/*.stdout
+normalize/out/*.parquet
+corpus/builds/rebuild.log
+baselines/out/*.tsv
+baselines/out/*.parquet
+
+# rewriter variants (rewrite/build.sh): keep manifests, count tables and the comparison tables; not the builds
+rewrite/out/*/corpus/build/
+rewrite/out/*/corpus/counts/**/*.stdout
+rewrite/out/*/corpus/traces/
+rewrite/out/*.log
+spike/test/out/
+
+# editor settings (local paths)
+.vscode/
+
+# synthesis outputs (synth/run.sh): netlists and logs; synth/results/ is kept
+synth/out/
+# cost model scratch
+costmodel/out/_mca_*.s
+
+# keys (the mbedtls benchmark key is generated on demand by corpus/lib/mbedtls/gen_kat.py)
+*.pem
+*.key

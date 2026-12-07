@@ -1,0 +1,17 @@
+SELECT count(*) FROM sale JOIN customer USING(cid) JOIN region USING(rid);
+SELECT sum(qty*price) FROM sale JOIN product USING(pid);
+SELECT group_concat(rname || ':' || rev, ',') FROM (SELECT rname, sum(qty*price) AS rev FROM sale JOIN customer USING(cid) JOIN region USING(rid) JOIN product USING(pid) GROUP BY rname ORDER BY rev DESC);
+SELECT group_concat(cat || '=' || n || '/' || q, ' ') FROM (SELECT cat, count(*) AS n, sum(qty) AS q FROM sale JOIN product USING(pid) GROUP BY cat ORDER BY cat);
+SELECT group_concat(name, ',') FROM (SELECT name, sum(qty*price) AS s FROM sale JOIN customer USING(cid) JOIN product USING(pid) GROUP BY cid ORDER BY s DESC, cid LIMIT 5);
+SELECT count(*) FROM (SELECT cid FROM sale GROUP BY cid HAVING count(DISTINCT pid) >= 6);
+SELECT count(*) FROM customer c WHERE NOT EXISTS (SELECT 1 FROM sale s WHERE s.cid = c.cid AND s.day < 30);
+SELECT count(*) FROM product p LEFT JOIN sale s ON s.pid = p.pid AND s.qty = 9 AND s.day < 90 WHERE s.sid IS NULL;
+SELECT sum(t) FROM (SELECT r.rid, p.cat, sum(s.qty) AS t FROM region r CROSS JOIN product p JOIN customer c ON c.rid = r.rid JOIN sale s ON s.cid = c.cid AND s.pid = p.pid GROUP BY r.rid, p.cat HAVING t > 100);
+SELECT max(day) - min(day) FROM sale WHERE pid IN (SELECT pid FROM product WHERE price > 800);
+SELECT group_concat(m, ',') FROM (SELECT day/30 AS m, count(*) AS n FROM sale GROUP BY m HAVING n > 98 ORDER BY m);
+SELECT count(*) FROM (SELECT cid, pid FROM sale UNION SELECT cid, pid FROM sale WHERE qty > 4);
+SELECT count(*) FROM (SELECT cid FROM sale WHERE day < 100 INTERSECT SELECT cid FROM sale WHERE day > 300);
+SELECT count(*) FROM (SELECT cid FROM customer EXCEPT SELECT cid FROM sale WHERE qty = 1);
+SELECT sum(x) FROM (SELECT (SELECT max(qty) FROM sale s WHERE s.cid = c.cid) AS x FROM customer c);
+SELECT CAST(avg(price) FILTER (WHERE cat IN ('A','C')) * 1000 AS INTEGER) FROM product;
+SELECT group_concat(rname, '|') FROM (SELECT DISTINCT rname FROM region JOIN customer USING(rid) WHERE cid % 7 = 0 ORDER BY rname);

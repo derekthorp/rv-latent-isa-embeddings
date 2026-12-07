@@ -1,0 +1,2 @@
+baseline	shape_static	payload_static	total_static	shape_dynamic	payload_dynamic	total_dynamic	distinct_shapes_train	unseen_heldout_frac
+joint unigram (whole-instruction shape, held-out)	13.5	3.217	16.717	18.502	1.855	20.357	68851	0.0274

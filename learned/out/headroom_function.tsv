@@ -1,0 +1,8 @@
+context	subset	n	shape_static	payload_static	total_static	shape_dynamic	payload_dynamic	total_dynamic
+function	all	215354	10.002	3.217	13.219	12.168	1.855	14.022
+function	app	69380	9.875	3.271	13.146	12.191	1.85	14.04
+function	libc	122096	9.727	3.339	13.066	10.497	2.167	12.665
+function	libgcc	22924	11.899	2.397	14.296	11.441	2.258	13.699
+function	libm	954	8.921	3.392	12.313	12.518	1.255	13.773
+function	BASELINE unigram	215354	25.657	3.217	28.874	27.853	1.855	29.708
+function	BASELINE bigram	215354	15.389	3.217	18.606	17.666	1.855	19.52

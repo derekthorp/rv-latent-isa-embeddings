@@ -1,0 +1,680 @@
+
+===== k=2: 60109 distinct patterns; 18053 flagged small-library-dominated
+
+-- top 25 by dyn_trim
+                    pattern  dyn_trim  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+  lw r0,s(sp) ; lw r1,s(sp)  0.017380      10           10 freertos-kernel          0.24                False        True             1              1       0.00              42
+  sw r0,s(sp) ; sw r1,s(sp)  0.015356      10           10 freertos-kernel          0.26                False        True             4              2       1.00              42
+        mv r1,r0 ; mv r3,r2  0.009933      10           10        littlefs          0.24                False        True             3              3       0.00              42
+addi sp,sp,s ; jalr x0,ra,0  0.005283      10           10          zephyr          0.21                False        True            14              4       0.00              42
+addi r0,r0,1 ; addi r1,r1,1  0.005108      10           10        littlefs          0.38                False        True             5              5       0.00              36
+sw r1,b8(r0) ; sw r1,b8(r0)  0.004353      10           10            zlib          0.40                False        True            59              6       1.00              42
+lbu r1,0(r0) ; addi r0,r0,1  0.003836      10           10        littlefs          0.45                False        True             8              7       0.00              33
+slli r0,r0,2 ; add r0,r0,r1  0.003820      10           10        littlefs          0.29                False        True            25              8       1.00              42
+   sb r1,-1(r0) ; bne r2,r3  0.003784      10            9        littlefs          0.45                False        True            10              9       1.00              32
+ addi sp,sp,s ; sw r0,s(sp)  0.003714      10           10             lua          0.24                False        True            19             10       0.00              42
+addi r0,r0,1 ; sb r1,-1(r0)  0.003712      10           10        littlefs          0.46                False        True             9             11       0.00              32
+          mv r1,r0 ; jal ra  0.003492      10           10             lua          0.28                False        True            11             12       0.00              42
+ lw r0,s(sp) ; addi sp,sp,s  0.003288      10           10             lua          0.24                False        True            20             13       0.00              42
+  lw ra,s(sp) ; lw r0,s(sp)  0.003214      10           10             lua          0.23                False        True            18             14       0.00              42
+ auipc r0,u ; addi r0,r0,lo  0.003072      10           10             lua          0.19                False        True            12             15       1.00              42
+ add r0,r0,r1 ; lw r0,0(r0)  0.002788      10           10        littlefs          0.29                False        True            17             16       1.00              19
+  sw ra,s(sp) ; sw r0,s(sp)  0.002547      10           10 freertos-kernel          0.18                False        True            26             17       1.00              42
+  sw r0,s(sp) ; sw ra,s(sp)  0.002407      10           10             lua          0.26                False        True            36             18       1.00              42
+          mv r1,r0 ; jal x0  0.002056      10           10        littlefs          0.20                False        True            31             19       0.00              42
+slli r1,r0,2 ; add r1,r1,r2  0.001876      10           10          zephyr          0.25                False        True            27             20       1.00              17
+  lw r1,0(r0) ; lw r3,0(r2)  0.001843      10           10          zephyr          0.53                 True        True            39             21       0.00              31
+add r0,r0,r1 ; add r2,r2,r3  0.001679      10            9         mbedtls          0.42                False        True             6             22       0.00              21
+   lui r0,u ; addi r0,r0,lo  0.001650      10           10          zephyr          0.23                False        True            47             23       1.00              42
+     sw r0,s(sp) ; mv r2,r1  0.001614      10           10        littlefs          0.23                False        True            55             24       1.00              42
+ addi r0,r0,1 ; sw r0,s(sp)  0.001609      10           10          zephyr          0.60                 True       False            95             25       0.36               9
+
+-- top 25 by dyn_lib
+                     pattern  dyn_lib  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+   lw r0,s(sp) ; lw r1,s(sp) 0.022934      10           10 freertos-kernel          0.24                False        True             1              1       0.00              42
+   sw r0,s(sp) ; sw r1,s(sp) 0.020670      10           10 freertos-kernel          0.26                False        True             4              2       1.00              42
+         mv r1,r0 ; mv r3,r2 0.013037      10           10        littlefs          0.24                False        True             3              3       0.00              42
+ addi r0,r0,1 ; addi r1,r1,1 0.008293      10           10        littlefs          0.38                False        True             5              5       0.00              36
+ sw r1,b8(r0) ; sw r1,b8(r0) 0.007236      10           10            zlib          0.40                False        True            59              6       1.00              42
+ lbu r1,0(r0) ; addi r0,r0,1 0.006972      10           10        littlefs          0.45                False        True             8              7       0.00              33
+    sb r1,-1(r0) ; bne r2,r3 0.006919      10            9        littlefs          0.45                False        True            10              9       1.00              32
+ addi r0,r0,1 ; sb r1,-1(r0) 0.006847      10           10        littlefs          0.46                False        True             9             11       0.00              32
+ addi sp,sp,s ; jalr x0,ra,0 0.006724      10           10          zephyr          0.21                False        True            14              4       0.00              42
+ slli r0,r0,2 ; add r0,r0,r1 0.005345      10           10        littlefs          0.29                False        True            25              8       1.00              42
+  addi sp,sp,s ; sw r0,s(sp) 0.004876      10           10             lua          0.24                False        True            19             10       0.00              42
+           mv r1,r0 ; jal ra 0.004858      10           10             lua          0.28                False        True            11             12       0.00              42
+  lw r0,s(sp) ; addi sp,sp,s 0.004331      10           10             lua          0.24                False        True            20             13       0.00              42
+   lw ra,s(sp) ; lw r0,s(sp) 0.004181      10           10             lua          0.23                False        True            18             14       0.00              42
+  addi r0,r0,1 ; sw r0,s(sp) 0.004057      10           10          zephyr          0.60                 True       False            95             25       0.36               9
+  lw r0,s(sp) ; addi r0,r0,1 0.003978      10            8          zephyr          0.62                 True       False           109             26       1.00               8
+   lw r1,0(r0) ; lw r3,0(r2) 0.003951      10           10          zephyr          0.53                 True        True            39             21       0.00              31
+  add r0,r0,r1 ; lw r0,0(r0) 0.003917      10           10        littlefs          0.29                False        True            17             16       1.00              19
+  auipc r0,u ; addi r0,r0,lo 0.003801      10           10             lua          0.19                False        True            12             15       1.00              42
+    addi r0,r0,1 ; bne r1,x0 0.003449       9            9        picolibc          0.69                 True       False           492             37       0.00              14
+ add r0,r0,r1 ; add r2,r1,r2 0.003273       9            9            zlib          0.63                 True       False            58             34       0.00              42
+   sw r0,s(sp) ; sw ra,s(sp) 0.003265      10           10             lua          0.26                False        True            36             18       1.00              42
+addi r0,r0,-1 ; addi r1,r1,1 0.003158       9            9        picolibc          0.72                 True       False           886             45       0.00               2
+   sw ra,s(sp) ; sw r0,s(sp) 0.003092      10           10 freertos-kernel          0.18                False        True            26             17       1.00              42
+ sb r1,0(r0) ; addi r2,r2,-1 0.003056       7            6        picolibc          0.74                 True       False           167             53       1.00               0
+
+-- top 25 by dyn_prog
+                    pattern  dyn_prog  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+  lw r0,s(sp) ; lw r1,s(sp)  6.381193      10           10 freertos-kernel          0.24                False        True             1              1        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp)  5.570552      10           10 freertos-kernel          0.26                False        True             4              2        1.0              42
+        mv r1,r0 ; mv r3,r2  3.992416      10           10        littlefs          0.24                False        True             3              3        0.0              42
+sw r1,b8(r0) ; sw r1,b8(r0)  3.402849      10           10            zlib          0.40                False        True            59              6        1.0              42
+addi r0,r0,1 ; addi r1,r1,1  2.491973      10           10        littlefs          0.38                False        True             5              5        0.0              36
+addi sp,sp,s ; jalr x0,ra,0  2.013153      10           10          zephyr          0.21                False        True            14              4        0.0              42
+   sb r1,-1(r0) ; bne r2,r3  1.886503      10            9        littlefs          0.45                False        True            10              9        1.0              32
+addi r0,r0,1 ; sb r1,-1(r0)  1.858925      10           10        littlefs          0.46                False        True             9             11        0.0              32
+slli r0,r0,2 ; add r0,r0,r1  1.846442      10           10        littlefs          0.29                False        True            25              8        1.0              42
+lbu r1,0(r0) ; addi r0,r0,1  1.791019      10           10        littlefs          0.45                False        True             8              7        0.0              33
+          mv r1,r0 ; jal ra  1.719932      10           10             lua          0.28                False        True            11             12        0.0              42
+ addi sp,sp,s ; sw r0,s(sp)  1.385977      10           10             lua          0.24                False        True            19             10        0.0              42
+  lw ra,s(sp) ; lw r0,s(sp)  1.366077      10           10             lua          0.23                False        True            18             14        0.0              42
+ lw r0,s(sp) ; addi sp,sp,s  1.352042      10           10             lua          0.24                False        True            20             13        0.0              42
+ auipc r0,u ; addi r0,r0,lo  1.316882      10           10             lua          0.19                False        True            12             15        1.0              42
+add r0,r0,r1 ; add r2,r2,r3  1.294582      10            9         mbedtls          0.42                False        True             6             22        0.0              21
+ add r0,r0,r1 ; lw r0,0(r0)  1.242869      10           10        littlefs          0.29                False        True            17             16        1.0              19
+sw r1,b7(r0) ; sw r1,b7(r0)  1.202000      10           10            zlib          0.44                False        True           404             27        1.0              42
+  lw r1,0(r0) ; lw r3,0(r2)  1.081659      10           10          zephyr          0.53                 True        True            39             21        0.0              31
+  sw ra,s(sp) ; sw r0,s(sp)  1.031346      10           10 freertos-kernel          0.18                False        True            26             17        1.0              42
+          mv r1,r0 ; jal x0  0.908114      10           10        littlefs          0.20                False        True            31             19        0.0              42
+  sw r0,s(sp) ; sw ra,s(sp)  0.880784      10           10             lua          0.26                False        True            36             18        1.0              42
+addi r0,r0,1 ; xor r1,r1,r2  0.879454       7            7        littlefs          0.41                False        True           366             36        0.0               3
+add r0,r0,r1 ; add r2,r1,r2  0.855880       9            9            zlib          0.63                 True       False            58             34        0.0              42
+   addi r0,r0,1 ; bne r1,x0  0.778564       9            9        picolibc          0.69                 True       False           492             37        0.0              14
+
+-- top 25 by dyn_raw
+                    pattern  dyn_raw  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+  lw r0,s(sp) ; lw r1,s(sp) 62192839      10           10 freertos-kernel          0.24                False        True             1              1       0.00              42
+ add r0,r0,r1 ; lw r1,0(r2) 56721410       6            6     tacle-bench          0.87                False       False             2            660       0.00               7
+        mv r1,r0 ; mv r3,r2 55715067      10           10        littlefs          0.24                False        True             3              3       0.00              42
+  sw r0,s(sp) ; sw r1,s(sp) 53992737      10           10 freertos-kernel          0.26                False        True             4              2       1.00              42
+addi r0,r0,1 ; addi r1,r1,1 34879965      10           10        littlefs          0.38                False        True             5              5       0.00              36
+add r0,r0,r1 ; add r2,r2,r3 34668062      10            9         mbedtls          0.42                False        True             6             22       0.00              21
+ lw r1,0(r0) ; add r0,r0,r2 28217240       1            1     tacle-bench          1.00                False       False             7          38649       0.00               0
+lbu r1,0(r0) ; addi r0,r0,1 25267850      10           10        littlefs          0.45                False        True             8              7       0.00              33
+addi r0,r0,1 ; sb r1,-1(r0) 24292248      10           10        littlefs          0.46                False        True             9             11       0.00              32
+   sb r1,-1(r0) ; bne r2,r3 24247760      10            9        littlefs          0.45                False        True            10              9       1.00              32
+          mv r1,r0 ; jal ra 19364362      10           10             lua          0.28                False        True            11             12       0.00              42
+ auipc r0,u ; addi r0,r0,lo 19010202      10           10             lua          0.19                False        True            12             15       1.00              42
+add r2,r0,r1 ; add r3,r3,r4 18486788       9            8     tacle-bench          0.34                False        True            13            183       0.00              12
+addi sp,sp,s ; jalr x0,ra,0 18017952      10           10          zephyr          0.21                False        True            14              4       0.00              42
+ lw r1,0(r0) ; add r2,r1,r2 17330120       8            8         mbedtls          0.40                False        True            15            226       0.46              42
+add r2,r0,r1 ; add r3,r1,r2 14108643       6            3     tacle-bench          1.00                False       False            16          13988       0.00               0
+ add r0,r0,r1 ; lw r0,0(r0) 14003976      10           10        littlefs          0.29                False        True            17             16       1.00              19
+  lw ra,s(sp) ; lw r0,s(sp) 13447711      10           10             lua          0.23                False        True            18             14       0.00              42
+ addi sp,sp,s ; sw r0,s(sp) 13325070      10           10             lua          0.24                False        True            19             10       0.00              42
+ lw r0,s(sp) ; addi sp,sp,s 13149869      10           10             lua          0.24                False        True            20             13       0.00              42
+sub r0,r0,r1 ; add r0,r0,r2 13144975      10           10        littlefs          0.42                False        True            21            108       1.00              18
+add r2,r0,r1 ; lbu r2,0(r2) 12688401      10           10        littlefs          0.36                False        True            22             58       1.00               7
+ lw r1,0(r0) ; add r4,r2,r3 11450952       9            9     tacle-bench          0.68                False       False            23           1025       0.00              21
+add r0,r0,r1 ; add r1,r2,r3 11003743       9            8         mibench          0.42                False        True            24            247       0.00               6
+slli r0,r0,2 ; add r0,r0,r1 10994087      10           10        littlefs          0.29                False        True            25              8       1.00              42
+
+-- top 25 by static_trim
+                    pattern  static_trim  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+ auipc r0,u ; addi r0,r0,lo     0.060427      10           10             lua          0.19                False        True            12             15        1.0              42
+  lw r0,s(sp) ; lw r1,s(sp)     0.047906      10           10 freertos-kernel          0.24                False        True             1              1        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp)     0.037571      10           10 freertos-kernel          0.26                False        True             4              2        1.0              42
+          mv r1,r0 ; jal ra     0.028794      10           10             lua          0.28                False        True            11             12        0.0              42
+        mv r1,r0 ; mv r3,r2     0.026595      10           10        littlefs          0.24                False        True             3              3        0.0              42
+     addi r0,r0,lo ; jal ra     0.012763      10           10     tacle-bench          0.28                False        True          2894            506        0.0              42
+ addi r0,r0,lo ; auipc r1,u     0.011685       9            9     tacle-bench          0.57                False        True          1921            378        0.0              42
+   lui r0,u ; addi r0,r0,lo     0.010581      10           10          zephyr          0.23                False        True            47             23        1.0              42
+       sw r0,s(sp) ; jal ra     0.010501      10           10             lua          0.24                False        True            42             29        1.0              42
+addi sp,sp,s ; jalr x0,ra,0     0.009911      10           10          zephyr          0.21                False        True            14              4        0.0              42
+  lw ra,s(sp) ; lw r0,s(sp)     0.007263      10           10             lua          0.23                False        True            18             14        0.0              42
+ lw r0,s(sp) ; addi sp,sp,s     0.006892      10           10             lua          0.24                False        True            20             13        0.0              42
+     lw r0,s(sp) ; mv r2,r1     0.006022      10           10        picolibc          0.21                False        True            45             30        0.0              42
+ addi sp,sp,s ; sw r0,s(sp)     0.005676      10           10             lua          0.24                False        True            19             10        0.0              42
+      addi r0,sp,s ; jal ra     0.005545      10           10        littlefs          0.36                False        True           546            209        0.0              13
+          mv r1,r0 ; jal x0     0.005084      10           10        littlefs          0.20                False        True            31             19        0.0              42
+  sw r0,s(sp) ; sw ra,s(sp)     0.004783      10           10             lua          0.26                False        True            36             18        1.0              42
+  sw ra,s(sp) ; sw r0,s(sp)     0.004529      10           10 freertos-kernel          0.18                False        True            26             17        1.0              42
+     mv r1,r0 ; sw r2,s(sp)     0.004361      10           10             lua          0.31                False        True            68             54        0.0              42
+addi r0,x0,0 ; addi r1,x0,0     0.004231      10           10        picolibc          0.14                False        True           143             60        0.0              42
+     sw r0,s(sp) ; mv r2,r1     0.004213      10           10        littlefs          0.23                False        True            55             24        1.0              42
+  lw r1,0(r0) ; lw r2,4(r0)     0.003617      10           10             lua          0.32                False        True           119             41        0.0              29
+  sw x0,s(sp) ; sw x0,s(sp)     0.003518      10           10          zephyr          0.16                False        True           588            124        1.0              14
+     mv r1,r0 ; lw r0,s(sp)     0.003283      10           10          zephyr          0.36                False        True           148             40        0.0              42
+    mv r1,r0 ; addi r2,x0,0     0.003204      10           10        littlefs          0.33                False        True           113             61        0.0              42
+
+-- top 25 by static_lib
+                    pattern  static_lib  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+ auipc r0,u ; addi r0,r0,lo    0.076658      10           10             lua          0.19                False        True            12             15        1.0              42
+  lw r0,s(sp) ; lw r1,s(sp)    0.054556      10           10 freertos-kernel          0.24                False        True             1              1        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp)    0.043414      10           10 freertos-kernel          0.26                False        True             4              2        1.0              42
+          mv r1,r0 ; jal ra    0.036468      10           10             lua          0.28                False        True            11             12        0.0              42
+        mv r1,r0 ; mv r3,r2    0.034199      10           10        littlefs          0.24                False        True             3              3        0.0              42
+     addi r0,r0,lo ; jal ra    0.017452      10           10     tacle-bench          0.28                False        True          2894            506        0.0              42
+ addi r0,r0,lo ; auipc r1,u    0.016970       9            9     tacle-bench          0.57                False        True          1921            378        0.0              42
+   lui r0,u ; addi r0,r0,lo    0.013750      10           10          zephyr          0.23                False        True            47             23        1.0              42
+       sw r0,s(sp) ; jal ra    0.012473      10           10             lua          0.24                False        True            42             29        1.0              42
+addi sp,sp,s ; jalr x0,ra,0    0.011822      10           10          zephyr          0.21                False        True            14              4        0.0              42
+  lw ra,s(sp) ; lw r0,s(sp)    0.008879      10           10             lua          0.23                False        True            18             14        0.0              42
+ lw r0,s(sp) ; addi sp,sp,s    0.008387      10           10             lua          0.24                False        True            20             13        0.0              42
+      addi r0,sp,s ; jal ra    0.008045      10           10        littlefs          0.36                False        True           546            209        0.0              13
+     lw r0,s(sp) ; mv r2,r1    0.007251      10           10        picolibc          0.21                False        True            45             30        0.0              42
+ addi sp,sp,s ; sw r0,s(sp)    0.006982      10           10             lua          0.24                False        True            19             10        0.0              42
+  lw r1,0(r0) ; lw r2,4(r0)    0.006579      10           10             lua          0.32                False        True           119             41        0.0              29
+          mv r1,r0 ; jal x0    0.006148      10           10        littlefs          0.20                False        True            31             19        0.0              42
+  sw r0,s(sp) ; sw ra,s(sp)    0.005898      10           10             lua          0.26                False        True            36             18        1.0              42
+  sw ra,s(sp) ; sw r0,s(sp)    0.005524      10           10 freertos-kernel          0.18                False        True            26             17        1.0              42
+     mv r1,r0 ; sw r2,s(sp)    0.005262      10           10             lua          0.31                False        True            68             54        0.0              42
+     sw r0,s(sp) ; mv r2,r1    0.004947      10           10        littlefs          0.23                False        True            55             24        1.0              42
+addi r0,x0,0 ; addi r1,x0,0    0.004947      10           10        picolibc          0.14                False        True           143             60        0.0              42
+  sw x0,s(sp) ; sw x0,s(sp)    0.004874      10           10          zephyr          0.16                False        True           588            124        1.0              14
+addi r0,r0,lo ; lw r1,0(r0)    0.004836      10           10 freertos-kernel          0.59                 True        True          1017            224        0.0              16
+  auipc r0,u ; lw r0,lo(r0)    0.004781       9            8 freertos-kernel          0.81                 True       False          1314            564        1.0              14
+
+-- top 25 by static_raw
+                    pattern  static_raw  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+  lw r0,s(sp) ; lw r1,s(sp)     2071680      10           10 freertos-kernel          0.24                False        True             1              1        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp)     1603744      10           10 freertos-kernel          0.26                False        True             4              2        1.0              42
+ auipc r0,u ; addi r0,r0,lo     1596480      10           10             lua          0.19                False        True            12             15        1.0              42
+          mv r1,r0 ; jal ra     1557040      10           10             lua          0.28                False        True            11             12        0.0              42
+        mv r1,r0 ; mv r3,r2     1440800      10           10        littlefs          0.24                False        True             3              3        0.0              42
+       sw r0,s(sp) ; jal ra      609994      10           10             lua          0.24                False        True            42             29        1.0              42
+addi sp,sp,s ; jalr x0,ra,0      425278      10           10          zephyr          0.21                False        True            14              4        0.0              42
+     lw r0,s(sp) ; mv r2,r1      387796      10           10        picolibc          0.21                False        True            45             30        0.0              42
+   lui r0,u ; addi r0,r0,lo      321572      10           10          zephyr          0.23                False        True            47             23        1.0              42
+  lw ra,s(sp) ; lw r0,s(sp)      303526      10           10             lua          0.23                False        True            18             14        0.0              42
+          mv r1,r0 ; jal x0      300412      10           10        littlefs          0.20                False        True            31             19        0.0              42
+     mv r1,r0 ; sw r2,s(sp)      290542      10           10             lua          0.31                False        True            68             54        0.0              42
+ lw r0,s(sp) ; addi sp,sp,s      284714      10           10             lua          0.24                False        True            20             13        0.0              42
+  lw r1,0(r0) ; lw r2,4(r0)      237022      10           10             lua          0.32                False        True           119             41        0.0              29
+ addi sp,sp,s ; sw r0,s(sp)      230562      10           10             lua          0.24                False        True            19             10        0.0              42
+  sw x0,s(sp) ; sw x0,s(sp)      227592      10           10          zephyr          0.16                False        True           588            124        1.0              14
+     sw r0,s(sp) ; mv r2,r1      200848      10           10        littlefs          0.23                False        True            55             24        1.0              42
+     addi r0,r0,lo ; jal ra      192760      10           10     tacle-bench          0.28                False        True          2894            506        0.0              42
+  sw r0,s(sp) ; sw ra,s(sp)      187962      10           10             lua          0.26                False        True            36             18        1.0              42
+addi r0,x0,0 ; addi r1,x0,0      182856      10           10        picolibc          0.14                False        True           143             60        0.0              42
+ addi r0,r0,lo ; auipc r1,u      177744       9            9     tacle-bench          0.57                False        True          1921            378        0.0              42
+      addi r0,x0,0 ; jal x0      173978      10           10        littlefs          0.29                False        True           171             95        0.0              42
+  sw ra,s(sp) ; sw r0,s(sp)      172550      10           10 freertos-kernel          0.18                False        True            26             17        1.0              42
+addi r0,r0,lo ; lw r1,0(r0)      163814      10           10 freertos-kernel          0.59                 True        True          1017            224        0.0              16
+    mv r1,r0 ; addi r2,x0,0      159786      10           10        littlefs          0.33                False        True           113             61        0.0              42
+
+-- top-25 overlap: trim∩lib=20 trim∩raw=16 lib∩prog=21 lib∩raw=15 all4=15
+-- robust_dyn (executed in >=7 libraries, top library <=60%) in the top 25: trim=24 lib=19 raw=21
+-- judged on application code alone: robust_app in the top 25 by dyn_trim: 20; mostly library code (app_share < 0.15): 4
+                    pattern  dyn_trim  app_share  n_libs_exec  n_libs_exec_app  robust_dyn  robust_app
+sw r1,b8(r0) ; sw r1,b8(r0)   0.00435       0.00           10                5        True       False
+lbu r1,0(r0) ; addi r0,r0,1   0.00384       0.04           10                9        True        True
+   sb r1,-1(r0) ; bne r2,r3   0.00378       0.05            9                6        True       False
+addi r0,r0,1 ; sb r1,-1(r0)   0.00371       0.04           10                6        True       False
+-- robust (>=7 libraries, top library <=60%) in the top 25: trim=24 lib=19 raw=21
+-- small-library-dominated patterns in the top 25: lib=7 trim=2 raw=0
+
+-- small-library-dominated patterns in the top 200 by dyn_lib: 64; by library: {'top_lib': ['zephyr', 'littlefs', 'zlib', 'freertos-kernel', 'picolibc'], 'len': [29, 13, 13, 6, 3]}
+                     pattern         top_lib  top_lib_frac  rank_dyn_lib  rank_dyn_raw  n_libs
+  addi r0,r0,1 ; sw r0,s(sp)          zephyr          0.60            15            95      10
+  lw r0,s(sp) ; addi r0,r0,1          zephyr          0.62            16           109      10
+   lw r1,0(r0) ; lw r3,0(r2)          zephyr          0.53            17            39      10
+    addi r0,r0,1 ; bne r1,x0        picolibc          0.69            20           492       9
+ add r0,r0,r1 ; add r2,r1,r2            zlib          0.63            21            58       9
+addi r0,r0,-1 ; addi r1,r1,1        picolibc          0.72            23           886       9
+ sb r1,0(r0) ; addi r2,r2,-1        picolibc          0.74            25           167       7
+   sw r0,s(sp) ; lw r0,s(sp)          zephyr          0.52            28           125      10
+       addi r0,r0,4 ; jal x0 freertos-kernel          0.92            31           484      10
+  sw x0,0(r0) ; addi r0,r0,4 freertos-kernel          1.00            33          1831       7
+        sw r0,s(sp) ; jal x0          zephyr          0.56            37           233      10
+ add r2,r0,r1 ; lbu r3,0(r2)            zlib          0.50            44            52       9
+
+===== k=3: 192066 distinct patterns; 48400 flagged small-library-dominated
+
+-- top 25 by dyn_trim
+                                   pattern  dyn_trim  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+   lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)  0.011988      10           10 freertos-kernel          0.28                False        True             1              1       0.00              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)  0.009400      10           10 freertos-kernel          0.31                False        True             2              2       1.00              42
+sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0)  0.004027       9            9            zlib          0.40                False        True            29              3       1.00              42
+addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1)  0.003631      10           10        littlefs          0.46                False        True             5              4       0.00              32
+lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1  0.003471      10           10        littlefs          0.47                False        True             6              5       0.00              32
+   addi r0,r0,1 ; sb r1,-1(r0) ; bne r2,r3  0.003432       9            9        littlefs          0.48                False        True             7              6       0.00              32
+ lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0  0.003072      10           10             lua          0.25                False        True            14              7       0.00              42
+  lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s  0.002230      10           10             lua          0.24                False        True            21              8       0.00              42
+            mv r1,r0 ; mv r3,r2 ; mv r5,r4  0.002229      10           10        littlefs          0.41                False        True            10              9       0.00              42
+   lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp)  0.002144      10           10             lua          0.23                False        True            27             10       0.00              42
+ slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0)  0.001686      10            9        littlefs          0.40                False        True            26             11       1.00              13
+   sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp)  0.001586      10           10 freertos-kernel          0.22                False        True            24             12       1.00              42
+  lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp)  0.001515       9            8          zephyr          0.62                 True       False            54             13       0.48               4
+  addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp)  0.001429      10           10             lua          0.29                False        True            31             14       0.00              42
+sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0)  0.001187       9            9            zlib          0.44                False        True           361             15       1.00              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp)  0.001080      10           10             lua          0.35                False        True            32             16       1.00              42
+              mv r1,r0 ; mv r3,r2 ; jal ra  0.000986      10           10             lua          0.38                False        True            20             17       0.00              42
+   sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp)  0.000938      10           10          zephyr          0.30                False        True            71             18       1.00              42
+  addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp)  0.000848       7            7          zephyr          0.61                 True       False           145             19       1.00               1
+      lw r0,s(sp) ; lw r1,s(sp) ; mv r3,r2  0.000827      10           10        picolibc          0.22                False        True            56             20       0.00              42
+  addi sp,sp,s ; sw r0,s(sp) ; sw ra,s(sp)  0.000797      10           10          zephyr          0.36                False        True            72             21       0.00              42
+sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1  0.000785       5            4        picolibc          0.74                 True       False          1152             22       0.00               0
+  addi r0,r0,-1 ; addi r1,r1,1 ; bne r0,x0  0.000755       5            2        picolibc          0.74                 True       False          1467             23       0.00               0
+     sw r0,s(sp) ; lw r0,s(sp) ; bge r1,r0  0.000740       3            3          zephyr          0.64                 True       False           180             24       0.00               0
+      sw r0,s(sp) ; sw r1,s(sp) ; mv r3,r2  0.000739      10           10        littlefs          0.28                False        True            79             25       1.00              42
+
+-- top 25 by dyn_lib
+                                    pattern  dyn_lib  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+    lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) 0.016686      10           10 freertos-kernel          0.28                False        True             1              1       0.00              42
+    sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) 0.013684      10           10 freertos-kernel          0.31                False        True             2              2       1.00              42
+ addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1) 0.006767      10           10        littlefs          0.46                False        True             5              4       0.00              32
+ sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) 0.006715       9            9            zlib          0.40                False        True            29              3       1.00              42
+ lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1 0.006607      10           10        littlefs          0.47                False        True             6              5       0.00              32
+    addi r0,r0,1 ; sb r1,-1(r0) ; bne r2,r3 0.006568       9            9        littlefs          0.48                False        True             7              6       0.00              32
+  lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0 0.004070      10           10             lua          0.25                False        True            14              7       0.00              42
+   lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) 0.003964       9            8          zephyr          0.62                 True       False            54             13       0.48               4
+             mv r1,r0 ; mv r3,r2 ; mv r5,r4 0.003747      10           10        littlefs          0.41                False        True            10              9       0.00              42
+ sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1 0.003044       5            4        picolibc          0.74                 True       False          1152             22       0.00               0
+   lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s 0.002924      10           10             lua          0.24                False        True            21              8       0.00              42
+   addi r0,r0,-1 ; addi r1,r1,1 ; bne r0,x0 0.002896       5            2        picolibc          0.74                 True       False          1467             23       0.00               0
+  slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0) 0.002806      10            9        littlefs          0.40                False        True            26             11       1.00              13
+    lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) 0.002795      10           10             lua          0.23                False        True            27             10       0.00              42
+        sw x0,0(r0) ; addi r0,r0,4 ; jal x0 0.002329       2            2 freertos-kernel          1.00                 True       False          1649          16591       0.00               0
+   addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp) 0.002188       7            7          zephyr          0.61                 True       False           145             19       1.00               1
+ sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0) 0.002139       9            9            zlib          0.44                False        True           361             15       1.00              42
+      sw r0,s(sp) ; lw r0,s(sp) ; bge r1,r0 0.002080       3            3          zephyr          0.64                 True       False           180             24       0.00               0
+    sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp) 0.002024      10           10 freertos-kernel          0.22                False        True            24             12       1.00              42
+   addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp) 0.002003      10           10             lua          0.29                False        True            31             14       0.00              42
+        addi r0,r0,1 ; sw r0,s(sp) ; jal x0 0.001807      10            6          zephyr          0.61                 True       False           260             26       0.00               6
+    sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp) 0.001650      10           10             lua          0.35                False        True            32             16       1.00              42
+               mv r1,r0 ; mv r3,r2 ; jal ra 0.001597      10           10             lua          0.38                False        True            20             17       0.00              42
+andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r1 0.001506       2            2        littlefs          1.00                 True       False           368          10133       1.00               0
+xor r0,r0,r1 ; andi r0,r0,15 ; slli r0,r0,2 0.001506       1            1        littlefs          1.00                 True       False           373         106778       1.00               0
+
+-- top 25 by dyn_prog
+                                   pattern  dyn_prog  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+   lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)  4.359754      10           10 freertos-kernel          0.28                False        True             1              1       0.00              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)  3.423188      10           10 freertos-kernel          0.31                False        True             2              2       1.00              42
+sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0)  3.157870       9            9            zlib          0.40                False        True            29              3       1.00              42
+addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1)  1.827709      10           10        littlefs          0.46                False        True             5              4       0.00              32
+lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1  1.692939      10           10        littlefs          0.47                False        True             6              5       0.00              32
+   addi r0,r0,1 ; sb r1,-1(r0) ; bne r2,r3  1.675848       9            9        littlefs          0.48                False        True             7              6       0.00              32
+ lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0  1.298462      10           10             lua          0.25                False        True            14              7       0.00              42
+sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0)  1.000372       9            9            zlib          0.44                False        True           361             15       1.00              42
+            mv r1,r0 ; mv r3,r2 ; mv r5,r4  0.972025      10           10        littlefs          0.41                False        True            10              9       0.00              42
+ slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0)  0.896028      10            9        littlefs          0.40                False        True            26             11       1.00              13
+  lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s  0.825676      10           10             lua          0.24                False        True            21              8       0.00              42
+   lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp)  0.708890      10           10             lua          0.23                False        True            27             10       0.00              42
+sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1  0.653919       5            4        picolibc          0.74                 True       False          1152             22       0.00               0
+  lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp)  0.621178       9            8          zephyr          0.62                 True       False            54             13       0.48               4
+  addi r0,r0,-1 ; addi r1,r1,1 ; bne r0,x0  0.619640       5            2        picolibc          0.74                 True       False          1467             23       0.00               0
+   sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp)  0.606450      10           10 freertos-kernel          0.22                False        True            24             12       1.00              42
+  addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp)  0.540368      10           10             lua          0.29                False        True            31             14       0.00              42
+addi r0,r0,1 ; xor r1,r1,r2 ; sb r1,-1(r0)  0.531407       4            4     tacle-bench          0.82                False       False           813            208       0.00               1
+              mv r1,r0 ; mv r3,r2 ; jal ra  0.499865      10           10             lua          0.38                False        True            20             17       0.00              42
+   xor r0,r0,r1 ; sb r0,-1(r2) ; bne r2,r3  0.484374       2            2     tacle-bench          0.97                False       False          1332           1257       0.00               1
+   sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp)  0.458252      10           10             lua          0.35                False        True            32             16       1.00              42
+lbu r1,0(r0) ; lbu r3,0(r2) ; addi r0,r0,1  0.386187      10            8        picolibc          0.27                False        True            62             28       0.00              23
+lbu r1,0(r0) ; addi r2,r2,1 ; addi r0,r0,1  0.377506      10           10        picolibc          0.27                False        True           257             27       0.00              24
+  addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp)  0.367825       7            7          zephyr          0.61                 True       False           145             19       1.00               1
+            mv r1,r0 ; mv r3,r2 ; mv r0,r4  0.363645       9            9         mibench          0.38                False        True            66             30       0.00              42
+
+-- top 25 by dyn_raw
+                                    pattern  dyn_raw  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+    lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) 42088047      10           10 freertos-kernel          0.28                False        True             1              1       0.00              42
+    sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) 30761270      10           10 freertos-kernel          0.31                False        True             2              2       1.00              42
+  add r0,r0,r1 ; add r2,r2,r3 ; lw r3,0(r0) 25429339       2            2     tacle-bench          0.98                False       False             3           2253       0.00               1
+  lw r1,0(r0) ; add r0,r0,r2 ; add r3,r3,r4 25395516       1            1     tacle-bench          1.00                False       False             4         106778       0.00               0
+ addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1) 23959594      10           10        littlefs          0.46                False        True             5              4       0.00              32
+ lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1 23845742      10           10        littlefs          0.47                False        True             6              5       0.00              32
+    addi r0,r0,1 ; sb r1,-1(r0) ; bne r2,r3 23702472       9            9        littlefs          0.48                False        True             7              6       0.00              32
+  add r0,r0,r1 ; lw r1,0(r2) ; add r2,r2,r3 22573792       1            1     tacle-bench          1.00                False       False             8         106778       0.00               0
+  add r0,r0,r1 ; lw r1,0(r2) ; add r0,r0,r1 16930344       2            1     tacle-bench          1.00                False       False             9         106778       0.96               2
+             mv r1,r0 ; mv r3,r2 ; mv r5,r4 15118407      10           10        littlefs          0.41                False        True            10              9       0.00              42
+  add r2,r0,r1 ; add r3,r3,r4 ; lw r4,0(r5) 14108620       1            1     tacle-bench          1.00                False       False            12         106778       0.00               0
+ add r2,r0,r1 ; add r3,r1,r2 ; add r4,r4,r5 14108620       1            1     tacle-bench          1.00                False       False            12         106778       0.00               0
+   lw r1,0(r0) ; add r2,r1,r2 ; lw r1,0(r3) 14108620       1            1     tacle-bench          1.00                False       False            12         106778       0.00               0
+  lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0 12741251      10           10             lua          0.25                False        True            14              7       0.00              42
+  add r0,r0,r1 ; lw r1,0(r2) ; add r5,r3,r4 11320719       2            2     tacle-bench          0.94                False       False            15           2253       0.00               0
+  lw r1,0(r0) ; add r4,r2,r3 ; add r5,r3,r4 11286896       1            1     tacle-bench          1.00                False       False            16         106778       0.00               0
+srai r1,r0,31 ; xor r2,r0,r1 ; sub r2,r2,r1  8416881       8            7     tacle-bench          0.78                False       False            17           1042       0.61               7
+ xor r2,r0,r1 ; sub r2,r2,r0 ; add r2,r2,r3  8336667       1            1     tacle-bench          1.00                False       False            18         106778       1.00               0
+sub r0,r0,r1 ; srai r2,r0,31 ; xor r1,r0,r2  8328567       1            1     tacle-bench          1.00                False       False            19         106778       0.00               0
+               mv r1,r0 ; mv r3,r2 ; jal ra  7684137      10           10             lua          0.38                False        True            20             17       0.00              42
+   lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s  7161013      10           10             lua          0.24                False        True            21              8       0.00              42
+  lw r0,0(r0) ; add r0,r0,r1 ; jalr x0,r0,0  6762008       9            9          sqlite          0.57                False        True            22             47       0.00               9
+  add r0,r0,r1 ; lw r0,0(r0) ; add r0,r0,r1  6760557       9            9          sqlite          0.57                False        True            23             48       1.00               9
+    sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp)  6653077      10           10 freertos-kernel          0.22                False        True            24             12       1.00              42
+  slli r1,r0,2 ; add r1,r1,r2 ; lw r1,0(r1)  6238819      10            8          sqlite          0.63                False       False            25             67       1.00               8
+
+-- top 25 by static_trim
+                                   pattern  static_trim  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+   lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)     0.045393      10           10 freertos-kernel          0.28                False        True             1              1        0.0              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)     0.032837      10           10 freertos-kernel          0.31                False        True             2              2        1.0              42
+addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo     0.017490       9            9     tacle-bench          0.57                False        True          1719            170        0.0              42
+       auipc r0,u ; addi r0,r0,lo ; jal ra     0.017114       9            9     tacle-bench          0.36                False        True          2990            338        0.0              42
+              mv r1,r0 ; mv r3,r2 ; jal ra     0.012724      10           10             lua          0.38                False        True            20             17        0.0              42
+   auipc r0,u ; addi r0,r0,lo ; auipc r1,u     0.012621       9            9     tacle-bench          0.66                False       False          2276            248        0.0              42
+ lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0     0.009127      10           10             lua          0.25                False        True            14              7        0.0              42
+            mv r1,r0 ; mv r3,r2 ; mv r5,r4     0.009121      10           10        littlefs          0.41                False        True            10              9        0.0              42
+   lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp)     0.007537      10           10             lua          0.23                False        True            27             10        0.0              42
+        sw r0,s(sp) ; sw r1,s(sp) ; jal ra     0.006744      10           10             lua          0.23                False        True           125             42        1.0              42
+  lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s     0.006395      10           10             lua          0.24                False        True            21              8        0.0              42
+     mv r1,r0 ; auipc r2,u ; addi r2,r2,lo     0.005098       9            9        picolibc          0.31                False        True           913            160        0.0              42
+      lw r0,s(sp) ; lw r1,s(sp) ; mv r3,r2     0.004723      10           10        picolibc          0.22                False        True            56             20        0.0              42
+   sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp)     0.004457      10           10 freertos-kernel          0.22                False        True            24             12        1.0              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp)     0.004149      10           10             lua          0.35                False        True            32             16        1.0              42
+  auipc r0,u ; addi r0,r0,lo ; lw r1,0(r0)     0.003500       9            9 freertos-kernel          0.68                 True       False           858            133        0.0              16
+  addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp)     0.003498      10           10             lua          0.29                False        True            31             14        0.0              42
+   sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp)     0.003455      10           10        picolibc          0.19                False        True           880             98        1.0              13
+   sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp)     0.003264      10           10          zephyr          0.30                False        True            71             18        1.0              42
+            mv r1,r0 ; mv r3,r2 ; mv r0,r4     0.003119       9            9         mibench          0.38                False        True            66             30        0.0              42
+ addi r0,x0,0 ; auipc r1,u ; addi r1,r1,lo     0.002955       9            9        littlefs          0.51                 True        True          1640            263        0.0              20
+     auipc r0,u ; addi r0,r0,lo ; mv r2,r1     0.002919       9            9          sqlite          0.24                False        True           766            246        0.0              20
+      mv r1,r0 ; sw r2,s(sp) ; sw r3,s(sp)     0.002794      10           10             lua          0.30                False        True           335             95        0.0              42
+      sw r0,s(sp) ; sw r1,s(sp) ; mv r3,r2     0.002532      10           10        littlefs          0.28                False        True            79             25        1.0              42
+           mv r1,r0 ; sw r2,s(sp) ; jal ra     0.002399      10           10             lua          0.35                False        True           305             61        0.0              42
+
+-- top 25 by static_lib
+                                   pattern  static_lib  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+   lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)    0.052739      10           10 freertos-kernel          0.28                False        True             1              1        0.0              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)    0.038869      10           10 freertos-kernel          0.31                False        True             2              2        1.0              42
+addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo    0.025412       9            9     tacle-bench          0.57                False        True          1719            170        0.0              42
+       auipc r0,u ; addi r0,r0,lo ; jal ra    0.024250       9            9     tacle-bench          0.36                False        True          2990            338        0.0              42
+   auipc r0,u ; addi r0,r0,lo ; auipc r1,u    0.019815       9            9     tacle-bench          0.66                False       False          2276            248        0.0              42
+              mv r1,r0 ; mv r3,r2 ; jal ra    0.017633      10           10             lua          0.38                False        True            20             17        0.0              42
+ lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0    0.011097      10           10             lua          0.25                False        True            14              7        0.0              42
+            mv r1,r0 ; mv r3,r2 ; mv r5,r4    0.011001      10           10        littlefs          0.41                False        True            10              9        0.0              42
+   lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp)    0.009275      10           10             lua          0.23                False        True            27             10        0.0              42
+        sw r0,s(sp) ; sw r1,s(sp) ; jal ra    0.007917      10           10             lua          0.23                False        True           125             42        1.0              42
+  auipc r0,u ; addi r0,r0,lo ; lw r1,0(r0)    0.007871       9            9 freertos-kernel          0.68                 True       False           858            133        0.0              16
+  lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s    0.007809      10           10             lua          0.24                False        True            21              8        0.0              42
+     mv r1,r0 ; auipc r2,u ; addi r2,r2,lo    0.006869       9            9        picolibc          0.31                False        True           913            160        0.0              42
+      lw r0,s(sp) ; lw r1,s(sp) ; mv r3,r2    0.005498      10           10        picolibc          0.22                False        True            56             20        0.0              42
+   sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp)    0.005374      10           10 freertos-kernel          0.22                False        True            24             12        1.0              42
+            mv r1,r0 ; mv r3,r2 ; mv r0,r4    0.005202       9            9         mibench          0.38                False        True            66             30        0.0              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp)    0.005144      10           10             lua          0.35                False        True            32             16        1.0              42
+   sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp)    0.004928      10           10        picolibc          0.19                False        True           880             98        1.0              13
+ addi r0,x0,0 ; auipc r1,u ; addi r1,r1,lo    0.004771       9            9        littlefs          0.51                 True        True          1640            263        0.0              20
+ addi r0,r0,lo ; lw r1,0(r0) ; lw r2,4(r0)    0.004650       9            7        picolibc          0.46                False        True          1804            322        0.0               7
+  addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp)    0.004461      10           10             lua          0.29                False        True            31             14        0.0              42
+     auipc r0,u ; addi r0,r0,lo ; mv r2,r1    0.004162       9            9          sqlite          0.24                False        True           766            246        0.0              20
+   sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp)    0.004146      10           10          zephyr          0.30                False        True            71             18        1.0              42
+ auipc r0,u ; addi r0,r0,lo ; addi r1,sp,s    0.003797       9            9        picolibc          0.40                False        True          6404           1145        0.0               6
+      mv r1,r0 ; sw r2,s(sp) ; sw r3,s(sp)    0.003359      10           10             lua          0.30                False        True           335             95        0.0              42
+
+-- top 25 by static_raw
+                                   pattern  static_raw  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+   lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)     1814714      10           10 freertos-kernel          0.28                False        True             1              1        0.0              42
+   sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)     1314988      10           10 freertos-kernel          0.31                False        True             2              2        1.0              42
+              mv r1,r0 ; mv r3,r2 ; jal ra      795878      10           10             lua          0.38                False        True            20             17        0.0              42
+            mv r1,r0 ; mv r3,r2 ; mv r5,r4      411948      10           10        littlefs          0.41                False        True            10              9        0.0              42
+        sw r0,s(sp) ; sw r1,s(sp) ; jal ra      378866      10           10             lua          0.23                False        True           125             42        1.0              42
+ lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0      369216      10           10             lua          0.25                False        True            14              7        0.0              42
+   lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp)      298726      10           10             lua          0.23                False        True            27             10        0.0              42
+      lw r0,s(sp) ; lw r1,s(sp) ; mv r3,r2      291068      10           10        picolibc          0.22                False        True            56             20        0.0              42
+       auipc r0,u ; addi r0,r0,lo ; jal ra      276810       9            9     tacle-bench          0.36                False        True          2990            338        0.0              42
+  auipc r0,u ; addi r0,r0,lo ; lw r1,0(r0)      269276       9            9 freertos-kernel          0.68                 True       False           858            133        0.0              16
+addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo      263174       9            9     tacle-bench          0.57                False        True          1719            170        0.0              42
+            mv r1,r0 ; mv r3,r2 ; mv r0,r4      234972       9            9         mibench          0.38                False        True            66             30        0.0              42
+  lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s      234340      10           10             lua          0.24                False        True            21              8        0.0              42
+   auipc r0,u ; addi r0,r0,lo ; auipc r1,u      216576       9            9     tacle-bench          0.66                False       False          2276            248        0.0              42
+     mv r1,r0 ; auipc r2,u ; addi r2,r2,lo      212230       9            9        picolibc          0.31                False        True           913            160        0.0              42
+     auipc r0,u ; addi r0,r0,lo ; mv r2,r1      202340       9            9          sqlite          0.24                False        True           766            246        0.0              20
+   sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp)      193750      10           10        picolibc          0.19                False        True           880             98        1.0              13
+      mv r1,r0 ; sw r2,s(sp) ; sw r3,s(sp)      188252      10           10             lua          0.30                False        True           335             95        0.0              42
+           mv r1,r0 ; sw r2,s(sp) ; jal ra      184250      10           10             lua          0.35                False        True           305             61        0.0              42
+ addi r0,r0,lo ; lw r1,0(r0) ; lw r2,4(r0)      180928       9            7        picolibc          0.46                False        True          1804            322        0.0               7
+   sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp)      158894      10           10             lua          0.35                False        True            32             16        1.0              42
+   sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp)      153074      10           10 freertos-kernel          0.22                False        True            24             12        1.0              42
+         mv r1,r0 ; mv r3,r2 ; sw r4,s(sp)      130498      10           10             lua          0.28                False        True           467            121        0.0              42
+  addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp)      121698      10           10             lua          0.29                False        True            31             14        0.0              42
+         addi r0,r0,lo ; mv r2,r1 ; jal ra      120926      10            9        littlefs          0.23                False        True          1688            621        0.0               7
+
+-- top-25 overlap: trim∩lib=21 trim∩raw=10 lib∩prog=20 lib∩raw=10 all4=10
+-- robust_dyn (executed in >=7 libraries, top library <=60%) in the top 25: trim=20 lib=16 raw=12
+-- judged on application code alone: robust_app in the top 25 by dyn_trim: 15; mostly library code (app_share < 0.15): 7
+                                   pattern  dyn_trim  app_share  n_libs_exec  n_libs_exec_app  robust_dyn  robust_app
+sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0)   0.00403       0.00            9                2        True       False
+addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1)   0.00363       0.03           10                3        True       False
+lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1   0.00347       0.01           10                5        True       False
+   addi r0,r0,1 ; sb r1,-1(r0) ; bne r2,r3   0.00343       0.01            9                4        True       False
+sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0)   0.00119       0.00            9                4        True       False
+sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1   0.00078       0.00            4                1       False       False
+  addi r0,r0,-1 ; addi r1,r1,1 ; bne r0,x0   0.00076       0.00            2                0       False       False
+-- robust (>=7 libraries, top library <=60%) in the top 25: trim=20 lib=16 raw=12
+-- small-library-dominated patterns in the top 25: lib=9 trim=5 raw=0
+
+-- small-library-dominated patterns in the top 200 by dyn_lib: 87; by library: {'top_lib': ['zephyr', 'littlefs', 'zlib', 'freertos-kernel', 'lua', 'picolibc'], 'len': [32, 30, 14, 6, 3, 2]}
+                                    pattern         top_lib  top_lib_frac  rank_dyn_lib  rank_dyn_raw  n_libs
+   lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp)          zephyr          0.62             8            54       9
+ sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1        picolibc          0.74            10          1152       5
+   addi r0,r0,-1 ; addi r1,r1,1 ; bne r0,x0        picolibc          0.74            12          1467       5
+        sw x0,0(r0) ; addi r0,r0,4 ; jal x0 freertos-kernel          1.00            15          1649       2
+   addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp)          zephyr          0.61            16           145       7
+      sw r0,s(sp) ; lw r0,s(sp) ; bge r1,r0          zephyr          0.64            18           180       3
+        addi r0,r0,1 ; sw r0,s(sp) ; jal x0          zephyr          0.61            21           260      10
+andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r1        littlefs          1.00            24           368       2
+xor r0,r0,r1 ; andi r0,r0,15 ; slli r0,r0,2        littlefs          1.00            25           373       1
+    lw r1,0(r0) ; lw r3,0(r2) ; lw r4,0(r0)          zephyr          1.00            29           810       2
+  lw ra,s(sp) ; addi sp,sp,s ; jalr x0,ra,0          zephyr          0.53            31           412      10
+   addi r0,x0,3 ; add r3,r1,r2 ; bgeu r0,r2        littlefs          0.53            33           100       9
+
+===== k=4: 236457 distinct patterns; 55587 flagged small-library-dominated
+
+-- top 25 by dyn_trim
+                                                  pattern  dyn_trim  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+    lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; lw r3,s(sp)  0.008671      10           10 freertos-kernel          0.32                False        True             1              1        0.0              42
+    sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw r3,s(sp)  0.006211      10           10 freertos-kernel          0.37                False        True             7              2        1.0              42
+sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0)  0.003712       9            9            zlib          0.40                False        True            20              3        1.0              42
+lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1 ; sb r1,-1(r2)  0.003434      10           10        littlefs          0.48                False        True             3              4        0.0              32
+   addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1) ; bne r3,r0  0.003082       9            9        littlefs          0.49                False        True             6              5        0.0              18
+  lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s ; jalr x0,ra,0  0.002063      10           10             lua          0.25                False        True            16              6        0.0              42
+   lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; addi sp,sp,s  0.001694      10           10 freertos-kernel          0.25                False        True            38              7        0.0              42
+    lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)  0.001448      10           10 freertos-kernel          0.27                False        True            19              8        0.0              42
+sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0)  0.000947       9            9            zlib          0.45                False        True           339              9        1.0              42
+   addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)  0.000874      10           10             lua          0.29                False        True            47             10        0.0              42
+   lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp)  0.000784       5            5          zephyr          0.63                 True       False           126             11        1.0               0
+   sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1 ; bne r2,x0  0.000755       2            2        picolibc          0.74                 True       False          1199             12        0.0               0
+     addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp) ; bge r1,r0  0.000740       2            2          zephyr          0.64                 True       False           138             13        0.0               0
+        lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; jal x0  0.000696       6            5          zephyr          0.61                 True       False           216             14        0.0               1
+    sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw ra,s(sp)  0.000680      10           10             lua          0.34                False        True            43             15        1.0              42
+    sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)  0.000666      10           10 freertos-kernel          0.36                False        True            72             16        1.0              24
+    sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)  0.000623      10           10          zephyr          0.34                False        True           100             17        1.0              42
+    sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp) ; sw r2,s(sp)  0.000587      10           10 freertos-kernel          0.26                False        True            87             18        1.0              42
+       lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; mv r4,r3  0.000576      10           10        picolibc          0.22                False        True            42             19        0.0              42
+                mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6  0.000527      10           10        littlefs          0.65                 True       False            21             20        0.0              16
+     mv r1,r0 ; lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0  0.000435      10           10        picolibc          0.20                False        True           249             21        0.0              42
+lbu r1,1(r0) ; lbu r2,0(r0) ; lbu r3,2(r0) ; lbu r4,3(r0)  0.000435       9            8          sqlite          0.44                False        True            25             22        0.0              18
+lbu r1,3(r0) ; slli r2,r2,8 ; or r2,r2,r3 ; slli r4,r4,16  0.000434       9            8          sqlite          0.44                False        True            24             23        0.0              18
+ lbu r1,2(r0) ; lbu r2,3(r0) ; slli r3,r3,8 ; or r3,r3,r4  0.000433       9            8          sqlite          0.44                False        True            26             24        0.0              18
+lbu r1,0(r0) ; lbu r2,2(r0) ; lbu r3,3(r0) ; slli r4,r4,8  0.000433       9            8          sqlite          0.44                False        True            26             24        0.0              18
+
+-- top 25 by dyn_lib
+                                                   pattern  dyn_lib  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+     lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; lw r3,s(sp) 0.012689      10           10 freertos-kernel          0.32                False        True             1              1        0.0              42
+     sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw r3,s(sp) 0.009854      10           10 freertos-kernel          0.37                False        True             7              2        1.0              42
+ lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1 ; sb r1,-1(r2) 0.006570      10           10        littlefs          0.48                False        True             3              4        0.0              32
+ sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) 0.006207       9            9            zlib          0.40                False        True            20              3        1.0              42
+    addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1) ; bne r3,r0 0.006077       9            9        littlefs          0.49                False        True             6              5        0.0              18
+    sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1 ; bne r2,x0 0.002896       2            2        picolibc          0.74                 True       False          1199             12        0.0               0
+   lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s ; jalr x0,ra,0 0.002742      10           10             lua          0.25                False        True            16              6        0.0              42
+    lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; addi sp,sp,s 0.002267      10           10 freertos-kernel          0.25                False        True            38              7        0.0              42
+    lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp) 0.002124       5            5          zephyr          0.63                 True       False           126             11        1.0               0
+      addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp) ; bge r1,r0 0.002080       2            2          zephyr          0.64                 True       False           138             13        0.0               0
+     lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) 0.001995      10           10 freertos-kernel          0.27                False        True            19              8        0.0              42
+         lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; jal x0 0.001804       6            5          zephyr          0.61                 True       False           216             14        0.0               1
+ sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0) 0.001707       9            9            zlib          0.45                False        True           339              9        1.0              42
+                 mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6 0.001520      10           10        littlefs          0.65                 True       False            21             20        0.0              16
+xor r0,r0,r1 ; andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r2 0.001506       1            1        littlefs          1.00                 True       False           288         126926        1.0               0
+    addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) 0.001230      10           10             lua          0.29                False        True            47             10        0.0              42
+ andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0) 0.001118       1            1        littlefs          1.00                 True       False           375         126926        1.0               0
+     sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) 0.001046      10           10 freertos-kernel          0.36                False        True            72             16        1.0              24
+     sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw ra,s(sp) 0.001029      10           10             lua          0.34                False        True            43             15        1.0              42
+     sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) 0.000949      10           10          zephyr          0.34                False        True           100             17        1.0              42
+  add r0,r0,r1 ; lw r0,0(r0) ; add r0,r0,r1 ; jalr x0,r0,0 0.000833       9            9          sqlite          0.57                False        True            17             31        0.0               9
+  sw x0,0(r0) ; lw r2,b6(r1) ; addi r3,r3,1 ; addi r0,r0,4 0.000826       1            1          zephyr          1.00                 True       False         17581         126926        0.0               0
+   lw r1,b6(r0) ; addi r2,r2,1 ; addi r3,r3,4 ; bltu r2,r1 0.000826       1            1          zephyr          1.00                 True       False         17581         126926        0.0               0
+     sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp) ; sw r2,s(sp) 0.000795      10           10 freertos-kernel          0.26                False        True            87             18        1.0              42
+ lbu r1,1(r0) ; lbu r2,0(r0) ; lbu r3,2(r0) ; lbu r4,3(r0) 0.000771       9            8          sqlite          0.44                False        True            25             22        0.0              18
+
+-- top 25 by dyn_prog
+                                                   pattern  dyn_prog  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+     lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; lw r3,s(sp)  3.186464      10           10 freertos-kernel          0.32                False        True             1              1        0.0              42
+ sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0)  2.916970       9            9            zlib          0.40                False        True            20              3        1.0              42
+     sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw r3,s(sp)  2.299608      10           10 freertos-kernel          0.37                False        True             7              2        1.0              42
+ lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1 ; sb r1,-1(r2)  1.676152      10           10        littlefs          0.48                False        True             3              4        0.0              32
+    addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1) ; bne r3,r0  1.540038       9            9        littlefs          0.49                False        True             6              5        0.0              18
+ sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0)  0.799201       9            9            zlib          0.45                False        True           339              9        1.0              42
+   lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s ; jalr x0,ra,0  0.788705      10           10             lua          0.25                False        True            16              6        0.0              42
+    sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1 ; bne r2,x0  0.619640       2            2        picolibc          0.74                 True       False          1199             12        0.0               0
+    lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; addi sp,sp,s  0.507442      10           10 freertos-kernel          0.25                False        True            38              7        0.0              42
+     lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)  0.481720      10           10 freertos-kernel          0.27                False        True            19              8        0.0              42
+    addi r0,r0,1 ; xor r1,r1,r2 ; sb r1,-1(r0) ; bne r0,r3  0.480413       1            1     tacle-bench          1.00                False       False          1179         126926        0.0               1
+                 mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6  0.374657      10           10        littlefs          0.65                 True       False            21             20        0.0              16
+xor r0,r0,r1 ; andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r2  0.361491       1            1        littlefs          1.00                 True       False           288         126926        1.0               0
+    addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)  0.324970      10           10             lua          0.29                False        True            47             10        0.0              42
+    lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp)  0.312614       5            5          zephyr          0.63                 True       False           126             11        1.0               0
+         lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; jal x0  0.293101       6            5          zephyr          0.61                 True       False           216             14        0.0               1
+     sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw ra,s(sp)  0.292975      10           10             lua          0.34                False        True            43             15        1.0              42
+      addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp) ; bge r1,r0  0.291200       2            2          zephyr          0.64                 True       False           138             13        0.0               0
+  lbu r1,0(r0) ; lb r2,s(sp) ; addi r0,r0,1 ; xor r1,r1,r2  0.272741       1            1     tacle-bench          1.00                False       False          6211         126926        0.0               0
+  lb r0,s(sp) ; addi r1,r1,1 ; xor r2,r0,r2 ; sb r2,-1(r1)  0.272741       1            1     tacle-bench          1.00                False       False          6211         126926        0.0               0
+ andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0)  0.268410       1            1        littlefs          1.00                 True       False           375         126926        1.0               0
+     slli r0,r0,3 ; lui r1,u ; or r0,r0,r1 ; addi r2,r2,b8  0.260029       3            3     tacle-bench          0.87                False       False            39            437        0.0               0
+ lbu r1,0(r0) ; lbu r3,0(r2) ; addi r0,r0,1 ; addi r2,r2,1  0.247233      10            8        picolibc          0.36                False        True           248             30        0.0              23
+  sw r1,b8(r0) ; sw r1,b8(r0) ; addi r0,r0,b9 ; bltu r0,r2  0.241315       9            9            zlib          0.38                False        True           846             42        0.0              36
+sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) ; addi r0,r0,b9  0.240712       9            9            zlib          0.38                False        True           850             43        1.0              36
+
+-- top 25 by dyn_raw
+                                                   pattern  dyn_raw  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+     lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; lw r3,s(sp) 30060124      10           10 freertos-kernel          0.32                False        True             1              1       0.00              42
+   lw r1,0(r0) ; add r0,r0,r2 ; add r3,r3,r4 ; lw r4,0(r0) 25395516       1            1     tacle-bench          1.00                False       False             2         126926       0.00               0
+ lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1 ; sb r1,-1(r2) 23700700      10           10        littlefs          0.48                False        True             3              4       0.00              32
+  add r0,r0,r1 ; add r2,r2,r3 ; lw r3,0(r0) ; add r0,r0,r1 22573792       1            1     tacle-bench          1.00                False       False             4         126926       0.00               0
+  add r0,r0,r1 ; lw r1,0(r2) ; add r2,r2,r3 ; add r0,r0,r4 22573792       1            1     tacle-bench          1.00                False       False             4         126926       0.00               0
+    addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1) ; bne r3,r0 20918161       9            9        littlefs          0.49                False        True             6              5       0.00              18
+     sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw r3,s(sp) 18844652      10           10 freertos-kernel          0.37                False        True             7              2       1.00              42
+   lw r1,0(r0) ; add r2,r1,r2 ; lw r1,0(r3) ; add r2,r1,r2 14108620       1            1     tacle-bench          1.00                False       False             8         126926       1.00               0
+   add r0,r0,r1 ; lw r1,0(r2) ; add r0,r0,r1 ; lw r1,0(r3) 14108620       1            1     tacle-bench          1.00                False       False             8         126926       0.00               0
+  add r0,r0,r1 ; lw r1,0(r2) ; add r5,r3,r4 ; add r6,r4,r5 11286896       1            1     tacle-bench          1.00                False       False            11         126926       0.00               0
+  lw r1,0(r0) ; add r4,r2,r3 ; add r5,r3,r4 ; add r6,r1,r6 11286896       1            1     tacle-bench          1.00                False       False            11         126926       0.00               0
+  add r2,r0,r1 ; add r3,r3,r4 ; lw r4,0(r5) ; add r6,r1,r2 11286896       1            1     tacle-bench          1.00                False       False            11         126926       0.00               0
+  add r2,r0,r1 ; add r3,r1,r2 ; add r4,r4,r5 ; lw r5,0(r6) 11286896       1            1     tacle-bench          1.00                False       False            11         126926       0.00               0
+srai r1,r0,31 ; xor r2,r0,r1 ; sub r2,r2,r1 ; add r2,r2,r3  8336667       1            1     tacle-bench          1.00                False       False            14         126926       0.93               0
+sub r0,r0,r1 ; srai r2,r0,31 ; xor r1,r0,r2 ; sub r1,r1,r2  8328567       1            1     tacle-bench          1.00                False       False            15         126926       0.92               0
+   lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s ; jalr x0,ra,0  7042977      10           10             lua          0.25                False        True            16              6       0.00              42
+  add r0,r0,r1 ; lw r0,0(r0) ; add r0,r0,r1 ; jalr x0,r0,0  6760557       9            9          sqlite          0.57                False        True            17             31       0.00               9
+  slli r1,r0,2 ; add r1,r1,r2 ; lw r1,0(r1) ; add r1,r1,r2  5558970       6            5          sqlite          0.98                False       False            18           1275       1.00               2
+     lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)  4683043      10           10 freertos-kernel          0.27                False        True            19              8       0.00              42
+ sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0)  4667262       9            9            zlib          0.40                False        True            20              3       1.00              42
+                 mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6  4506916      10           10        littlefs          0.65                 True       False            21             20       0.00              16
+ addi r0,r0,1 ; mul r1,r1,r2 ; mul r3,r1,r3 ; add r4,r1,r4  4418640       2            2         mibench          0.67                False       False            22            114       0.00               0
+ mul r0,r0,r1 ; mul r2,r0,r2 ; add r3,r0,r3 ; add r4,r2,r4  4418640       2            2         mibench          0.67                False       False            22            114       0.00               0
+ lbu r1,3(r0) ; slli r2,r2,8 ; or r2,r2,r3 ; slli r4,r4,16  4339597       9            8          sqlite          0.44                False        True            24             23       0.00              18
+ lbu r1,1(r0) ; lbu r2,0(r0) ; lbu r3,2(r0) ; lbu r4,3(r0)  4339588       9            8          sqlite          0.44                False        True            25             22       0.00              18
+
+-- top 25 by static_trim
+                                                pattern  static_trim  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+  lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; lw r3,s(sp)     0.041671      10           10 freertos-kernel          0.32                False        True             1              1        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw r3,s(sp)     0.027874      10           10 freertos-kernel          0.37                False        True             7              2        1.0              42
+auipc r0,u ; addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo     0.016780       9            9     tacle-bench          0.66                False       False          1925            159        0.0              42
+    addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo ; jal ra     0.008363       9            9     tacle-bench          0.50                False        True         10648            763        0.0              11
+  lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)     0.007835      10           10 freertos-kernel          0.27                False        True            19              8        0.0              42
+lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s ; jalr x0,ra,0     0.007638      10           10             lua          0.25                False        True            16              6        0.0              42
+ lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; addi sp,sp,s     0.006685      10           10 freertos-kernel          0.25                False        True            38              7        0.0              42
+       sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; jal ra     0.004691      10           10             lua          0.19                False        True           331             65        1.0              42
+              mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6     0.004203      10           10        littlefs          0.65                 True       False            21             20        0.0              16
+  sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)     0.004089      10           10 freertos-kernel          0.36                False        True            72             16        1.0              24
+     lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; mv r4,r3     0.003359      10           10        picolibc          0.22                False        True            42             19        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw ra,s(sp)     0.003240      10           10             lua          0.34                False        True            43             15        1.0              42
+  sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp)     0.003023      10           10        picolibc          0.24                False        True          1015            112        1.0              11
+addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo ; auipc r2,u     0.003018       9            9     tacle-bench          0.92                False       False          3756           1496        0.0              42
+                mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; jal ra     0.002919      10           10             lua          0.45                False        True           315             63        0.0              14
+  sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp) ; sw r2,s(sp)     0.002893      10           10 freertos-kernel          0.26                False        True            87             18        1.0              42
+  sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)     0.002827      10           10          zephyr          0.34                False        True           100             17        1.0              42
+ auipc r0,u ; addi r0,r0,lo ; lw r1,0(r0) ; lw r2,4(r0)     0.002626       8            6        picolibc          0.49                False       False          1476            229        0.0               7
+ addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)     0.002512      10           10             lua          0.29                False        True            47             10        0.0              42
+   mv r1,r0 ; lw r0,s(sp) ; addi sp,sp,s ; jalr x0,ra,0     0.002230      10           10        picolibc          0.20                False        True           249             21        0.0              42
+    lw r0,s(sp) ; mv r2,r1 ; lw r1,s(sp) ; addi sp,sp,s     0.002054      10           10             lua          0.25                False        True           250             32        0.0              42
+         mv r1,r0 ; auipc r2,u ; addi r2,r2,lo ; jal ra     0.001966       8            8        picolibc          0.51                 True        True          4483            814        0.0              42
+         auipc r0,u ; addi r0,r0,lo ; mv r2,r1 ; jal ra     0.001881       9            8        littlefs          0.29                False        True          1433            520        0.0               7
+     sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; mv r4,r3     0.001878      10           10        littlefs          0.38                False        True           272             26        1.0              42
+     lw r0,s(sp) ; lw r1,s(sp) ; mv r3,r2 ; lw r2,s(sp)     0.001836      10           10             lua          0.24                False        True           273             41        0.0              42
+
+-- top 25 by static_lib
+                                                    pattern  static_lib  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+      lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; lw r3,s(sp)    0.049218      10           10 freertos-kernel          0.32                False        True             1              1        0.0              42
+      sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw r3,s(sp)    0.033773      10           10 freertos-kernel          0.37                False        True             7              2        1.0              42
+    auipc r0,u ; addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo    0.026363       9            9     tacle-bench          0.66                False       False          1925            159        0.0              42
+        addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo ; jal ra    0.012516       9            9     tacle-bench          0.50                False        True         10648            763        0.0              11
+      lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)    0.009457      10           10 freertos-kernel          0.27                False        True            19              8        0.0              42
+    lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s ; jalr x0,ra,0    0.009380      10           10             lua          0.25                False        True            16              6        0.0              42
+     lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; addi sp,sp,s    0.008008      10           10 freertos-kernel          0.25                False        True            38              7        0.0              42
+     auipc r0,u ; addi r0,r0,lo ; lw r1,0(r0) ; lw r2,4(r0)    0.006838       8            6        picolibc          0.49                False       False          1476            229        0.0               7
+    addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo ; auipc r2,u    0.006711       9            9     tacle-bench          0.92                False       False          3756           1496        0.0              42
+           sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; jal ra    0.005483      10           10             lua          0.19                False        True           331             65        1.0              42
+                  mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6    0.005208      10           10        littlefs          0.65                 True       False            21             20        0.0              16
+      sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)    0.004930      10           10 freertos-kernel          0.36                False        True            72             16        1.0              24
+      sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp)    0.004435      10           10        picolibc          0.24                False        True          1015            112        1.0              11
+      lui r0,u ; addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo    0.004397       9            7        littlefs          0.27                False        True         59957           8583        0.0              12
+      sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw ra,s(sp)    0.004055      10           10             lua          0.34                False        True            43             15        1.0              42
+         lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; mv r4,r3    0.003913      10           10        picolibc          0.22                False        True            42             19        0.0              42
+                    mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; jal ra    0.003744      10           10             lua          0.45                False        True           315             63        0.0              14
+         auipc r0,u ; addi r0,r0,lo ; addi r1,sp,s ; jal ra    0.003696       8            8        picolibc          0.56                 True        True         12383           2107        0.0               1
+      sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp) ; sw r2,s(sp)    0.003588      10           10 freertos-kernel          0.26                False        True            87             18        1.0              42
+      sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)    0.003545      10           10          zephyr          0.34                False        True           100             17        1.0              42
+                    mv r1,r0 ; mv r3,r2 ; mv r0,r4 ; jal ra    0.003284       9            8             lua          0.29                False        True           764            156        0.0               6
+     addi sp,sp,s ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)    0.003188      10           10             lua          0.29                False        True            47             10        0.0              42
+         addi r0,r0,lo ; lw r1,0(r0) ; lw r2,4(r0) ; jal ra    0.003078       8            5        picolibc          0.45                False       False          3402            615        0.0               4
+             auipc r0,u ; addi r0,r0,lo ; mv r2,r1 ; jal ra    0.003046       9            8        littlefs          0.29                False        True          1433            520        0.0               7
+addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo ; addi r2,x0,b10    0.002955       6            3        picolibc          0.98                 True       False         56900          12327        0.0               1
+
+-- top 25 by static_raw
+                                                pattern  static_raw  n_libs  n_libs_exec         top_lib  top_lib_frac  small_lib_dominated  robust_dyn  rank_dyn_raw  rank_dyn_trim  dead_frac  heldout_builds
+  lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; lw r3,s(sp)     1560854      10           10 freertos-kernel          0.32                False        True             1              1        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw r3,s(sp)     1055370      10           10 freertos-kernel          0.37                False        True             7              2        1.0              42
+  lw ra,s(sp) ; lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)      288582      10           10 freertos-kernel          0.27                False        True            19              8        0.0              42
+auipc r0,u ; addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo      284016       9            9     tacle-bench          0.66                False       False          1925            159        0.0              42
+lw r0,s(sp) ; lw r1,s(sp) ; addi sp,sp,s ; jalr x0,ra,0      278352      10           10             lua          0.25                False        True            16              6        0.0              42
+ auipc r0,u ; addi r0,r0,lo ; lw r1,0(r0) ; lw r2,4(r0)      267124       8            6        picolibc          0.49                False       False          1476            229        0.0               7
+       sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; jal ra      262706      10           10             lua          0.19                False        True           331             65        1.0              42
+ lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; addi sp,sp,s      222222      10           10 freertos-kernel          0.25                False        True            38              7        0.0              42
+     lw r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp) ; mv r4,r3      198838      10           10        picolibc          0.22                False        True            42             19        0.0              42
+              mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6      172736      10           10        littlefs          0.65                 True       False            21             20        0.0              16
+         auipc r0,u ; addi r0,r0,lo ; mv r2,r1 ; jal ra      164490       9            8        littlefs          0.29                False        True          1433            520        0.0               7
+                mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; jal ra      148724      10           10             lua          0.45                False        True           315             63        0.0              14
+                mv r1,r0 ; mv r3,r2 ; mv r0,r4 ; jal ra      134626       9            8             lua          0.29                False        True           764            156        0.0               6
+  sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp) ; sw x0,s(sp)      130732      10           10        picolibc          0.24                False        True          1015            112        1.0              11
+              mv r1,r0 ; mv r3,r2 ; mv r0,r4 ; mv r2,r5      129328       9            9         mibench          0.37                False        True           281             66        0.0              42
+     mv r1,r0 ; sw r2,s(sp) ; sw r3,s(sp) ; sw r4,s(sp)      125006      10           10             lua          0.32                False        True           867            200        0.0              42
+  sw ra,s(sp) ; sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)      123474      10           10 freertos-kernel          0.36                False        True            72             16        1.0              24
+  sw r0,s(sp) ; sw r1,s(sp) ; sw r2,s(sp) ; sw ra,s(sp)      123216      10           10             lua          0.34                False        True            43             15        1.0              42
+     addi r0,r0,lo ; lw r1,0(r0) ; lw r2,4(r0) ; jal ra      116566       8            5        picolibc          0.45                False       False          3402            615        0.0               4
+addi r0,r0,lo ; auipc r1,u ; addi r1,r1,lo ; auipc r2,u      112192       9            9     tacle-bench          0.92                False       False          3756           1496        0.0              42
+  sw r0,s(sp) ; sw r1,s(sp) ; sw ra,s(sp) ; sw r2,s(sp)      102774      10           10 freertos-kernel          0.26                False        True            87             18        1.0              42
+          mv r1,r0 ; sw r2,s(sp) ; sw r3,s(sp) ; jal ra       96286      10           10             lua          0.44                False        True          1166            225        0.0               7
+  sw r0,s(sp) ; sw ra,s(sp) ; sw r1,s(sp) ; sw r2,s(sp)       95866      10           10          zephyr          0.34                False        True           100             17        1.0              42
+    lw r0,s(sp) ; mv r2,r1 ; lw r1,s(sp) ; addi sp,sp,s       89980      10           10             lua          0.25                False        True           250             32        0.0              42
+        mv r1,r0 ; mv r3,r2 ; sw r4,s(sp) ; sw r5,s(sp)       89258      10           10             lua          0.25                False        True          1310            344        0.0              42
+
+-- top-25 overlap: trim∩lib=20 trim∩raw=10 lib∩prog=18 lib∩raw=10 all4=8
+-- robust_dyn (executed in >=7 libraries, top library <=60%) in the top 25: trim=20 lib=16 raw=10
+-- judged on application code alone: robust_app in the top 25 by dyn_trim: 12; mostly library code (app_share < 0.15): 9
+                                                  pattern  dyn_trim  app_share  n_libs_exec  n_libs_exec_app  robust_dyn  robust_app
+sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0) ; sw r1,b8(r0)   0.00371       0.00            9                1        True       False
+lbu r1,0(r0) ; addi r0,r0,1 ; addi r2,r2,1 ; sb r1,-1(r2)   0.00343       0.01           10                3        True       False
+   addi r0,r0,1 ; addi r1,r1,1 ; sb r2,-1(r1) ; bne r3,r0   0.00308       0.01            9                2        True       False
+sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0) ; sw r1,b7(r0)   0.00095       0.00            9                2        True       False
+   sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1 ; bne r2,x0   0.00076       0.00            2                0       False       False
+lbu r1,1(r0) ; lbu r2,0(r0) ; lbu r3,2(r0) ; lbu r4,3(r0)   0.00043       0.12            8                2        True       False
+lbu r1,3(r0) ; slli r2,r2,8 ; or r2,r2,r3 ; slli r4,r4,16   0.00043       0.12            8                2        True       False
+ lbu r1,2(r0) ; lbu r2,3(r0) ; slli r3,r3,8 ; or r3,r3,r4   0.00043       0.12            8                2        True       False
+lbu r1,0(r0) ; lbu r2,2(r0) ; lbu r3,3(r0) ; slli r4,r4,8   0.00043       0.12            8                2        True       False
+-- robust (>=7 libraries, top library <=60%) in the top 25: trim=20 lib=16 raw=10
+-- small-library-dominated patterns in the top 25: lib=9 trim=5 raw=1
+
+-- small-library-dominated patterns in the top 200 by dyn_lib: 82; by library: {'top_lib': ['zephyr', 'littlefs', 'zlib', 'lua', 'freertos-kernel', 'picolibc'], 'len': [28, 27, 17, 6, 3, 1]}
+                                                   pattern  top_lib  top_lib_frac  rank_dyn_lib  rank_dyn_raw  n_libs
+    sb r1,0(r0) ; addi r2,r2,-1 ; addi r0,r0,1 ; bne r2,x0 picolibc          0.74             6          1199       2
+    lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp)   zephyr          0.63             9           126       5
+      addi r0,r0,1 ; sw r0,s(sp) ; lw r0,s(sp) ; bge r1,r0   zephyr          0.64            10           138       2
+         lw r0,s(sp) ; addi r0,r0,1 ; sw r0,s(sp) ; jal x0   zephyr          0.61            12           216       6
+                 mv r1,r0 ; mv r3,r2 ; mv r5,r4 ; mv r7,r6 littlefs          0.65            14            21      10
+xor r0,r0,r1 ; andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r2 littlefs          1.00            15           288       1
+ andi r0,r0,15 ; slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0) littlefs          1.00            17           375       1
+  sw x0,0(r0) ; lw r2,b6(r1) ; addi r3,r3,1 ; addi r0,r0,4   zephyr          1.00            22         17581       1
+   lw r1,b6(r0) ; addi r2,r2,1 ; addi r3,r3,4 ; bltu r2,r1   zephyr          1.00            22         17581       1
+  slli r0,r0,2 ; add r0,r0,r1 ; lw r0,0(r0) ; srli r2,r2,4 littlefs          1.00            32           654       1
+srli r0,r0,4 ; xor r1,r1,r2 ; xor r0,r0,r1 ; andi r0,r0,15 littlefs          1.00            32           654       1
+xor r0,r0,r1 ; xor r2,r0,r2 ; andi r2,r2,15 ; slli r2,r2,2 littlefs          1.00            32           654       1

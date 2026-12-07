@@ -1,0 +1,98 @@
+hardware	encoding	K	extra_cycles	mean_pct_cycles	median_pct	max_pct
+today's filter	any	4	0	1.962	1.828	8.513
+as built	none	2	0	5.393	5.667	12.675
+as built	none	2	1	5.393	5.667	12.675
+as built	none	2	2	5.393	5.667	12.675
+as built	none	2	99	5.393	5.667	12.675
+as built	none	3	0	5.867	5.943	13.241
+as built	none	3	1	6.883	6.446	17.877
+as built	none	3	2	7.064	6.713	17.958
+as built	none	3	99	7.064	6.713	17.958
+as built	none	4	0	5.867	5.943	13.241
+as built	none	4	1	7.530	6.650	20.264
+as built	none	4	2	8.911	9.025	21.116
+as built	none	4	99	8.967	9.025	21.116
++ second write port	none	2	0	7.647	7.622	17.385
++ second write port	none	2	1	7.647	7.622	17.385
++ second write port	none	2	2	7.647	7.622	17.385
++ second write port	none	2	99	7.647	7.622	17.385
++ second write port	none	3	0	10.402	10.967	27.052
++ second write port	none	3	1	10.570	10.967	28.712
++ second write port	none	3	2	10.570	10.967	28.712
++ second write port	none	3	99	10.570	10.967	28.712
++ second write port	none	4	0	10.493	10.967	28.634
++ second write port	none	4	1	10.864	11.041	29.856
++ second write port	none	4	2	11.291	11.493	30.505
++ second write port	none	4	99	11.291	11.493	30.505
++ separate address adder	none	2	0	6.405	6.457	15.263
++ separate address adder	none	2	1	6.405	6.457	15.263
++ separate address adder	none	2	2	6.405	6.457	15.263
++ separate address adder	none	2	99	6.405	6.457	15.263
++ separate address adder	none	3	0	7.042	7.099	15.828
++ separate address adder	none	3	1	7.951	7.935	20.363
++ separate address adder	none	3	2	7.967	8.031	20.444
++ separate address adder	none	3	99	7.967	8.031	20.444
++ separate address adder	none	4	0	7.043	7.099	15.828
++ separate address adder	none	4	1	8.901	8.227	22.349
++ separate address adder	none	4	2	10.032	10.337	23.825
++ separate address adder	none	4	99	10.062	10.337	23.825
++ both	none	2	0	7.647	7.622	17.385
++ both	none	2	1	7.647	7.622	17.385
++ both	none	2	2	7.647	7.622	17.385
++ both	none	2	99	7.647	7.622	17.385
++ both	none	3	0	11.172	11.815	28.720
++ both	none	3	1	11.338	11.842	30.380
++ both	none	3	2	11.338	11.842	30.380
++ both	none	3	99	11.338	11.842	30.380
++ both	none	4	0	11.307	12.129	30.303
++ both	none	4	1	11.791	12.444	31.616
++ both	none	4	2	12.011	12.493	31.677
++ both	none	4	99	12.011	12.493	31.677
+as built	32-bit	2	0	4.136	4.436	10.548
+as built	32-bit	2	1	4.136	4.436	10.548
+as built	32-bit	2	2	4.136	4.436	10.548
+as built	32-bit	2	99	4.136	4.436	10.548
+as built	32-bit	3	0	4.519	4.561	11.111
+as built	32-bit	3	1	4.566	4.561	11.219
+as built	32-bit	3	2	4.566	4.561	11.219
+as built	32-bit	3	99	4.566	4.561	11.219
+as built	32-bit	4	0	4.519	4.561	11.111
+as built	32-bit	4	1	4.757	4.598	12.487
+as built	32-bit	4	2	4.812	4.598	12.487
+as built	32-bit	4	99	4.812	4.598	12.487
++ second write port	32-bit	2	0	4.879	5.001	11.675
++ second write port	32-bit	2	1	4.879	5.001	11.675
++ second write port	32-bit	2	2	4.879	5.001	11.675
++ second write port	32-bit	2	99	4.879	5.001	11.675
++ second write port	32-bit	3	0	5.769	5.275	13.536
++ second write port	32-bit	3	1	5.793	5.308	13.536
++ second write port	32-bit	3	2	5.793	5.308	13.536
++ second write port	32-bit	3	99	5.793	5.308	13.536
++ second write port	32-bit	4	0	5.783	5.275	13.639
++ second write port	32-bit	4	1	5.822	5.420	13.639
++ second write port	32-bit	4	2	5.822	5.420	13.639
++ second write port	32-bit	4	99	5.822	5.420	13.639
++ separate address adder	32-bit	2	0	4.471	4.667	10.550
++ separate address adder	32-bit	2	1	4.471	4.667	10.550
++ separate address adder	32-bit	2	2	4.471	4.667	10.550
++ separate address adder	32-bit	2	99	4.471	4.667	10.550
++ separate address adder	32-bit	3	0	4.889	4.929	12.666
++ separate address adder	32-bit	3	1	4.935	5.001	12.774
++ separate address adder	32-bit	3	2	4.935	5.001	12.774
++ separate address adder	32-bit	3	99	4.935	5.001	12.774
++ separate address adder	32-bit	4	0	4.889	4.929	12.666
++ separate address adder	32-bit	4	1	5.127	5.134	12.774
++ separate address adder	32-bit	4	2	5.190	5.224	12.783
++ separate address adder	32-bit	4	99	5.190	5.224	12.783
++ both	32-bit	2	0	4.879	5.001	11.675
++ both	32-bit	2	1	4.879	5.001	11.675
++ both	32-bit	2	2	4.879	5.001	11.675
++ both	32-bit	2	99	4.879	5.001	11.675
++ both	32-bit	3	0	5.790	5.295	13.536
++ both	32-bit	3	1	5.814	5.311	13.536
++ both	32-bit	3	2	5.814	5.311	13.536
++ both	32-bit	3	99	5.814	5.311	13.536
++ both	32-bit	4	0	5.804	5.295	13.659
++ both	32-bit	4	1	5.842	5.420	13.659
++ both	32-bit	4	2	5.842	5.420	13.659
++ both	32-bit	4	99	5.842	5.420	13.659

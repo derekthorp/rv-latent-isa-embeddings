@@ -1,0 +1,68 @@
+== program stdout (ibex/build/run/small/coremark/ibex_simple_system.log)
+Ibex CoreMark platform init...
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 11360280
+Total time (secs): 22.720560
+Iterations/Sec   : 0.880260
+Iterations       : 20
+Compiler version : GCC
+Compiler flags   : -march=rv32imc_zicsr -mabi=ilp32 -Os
+Memory location  : STACK
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x4983
+Correct operation validated. See README.md for run and reporting rules.
+CoreMark 1.0 : 0.880260 / GCC -march=rv32imc_zicsr -mabi=ilp32 -Os / STACK
+Performance Counters
+--------------------
+Instructions Retired: 7165390
+LSU Busy: 1633563
+IFetch wait: 958937
+Loads: 1288123
+Stores: 345440
+Jumps: 483064
+Branches: 1285335
+Taken Branches: 742373
+Compressed Instructions: 4227840
+Multiply Wait: 376960
+Divide Wait: 0
+
+Ibex mcycle (timed region): 11360280
+Ibex minstret (timed region): 7165390
+Iterations: 20
+CoreMark / MHz: 1.760520
+== simulator
+Program header number 0 in `ibex/build/sw/coremark.elf' is not of type PT_LOAD; ignoring.
+Program header number 3 in `ibex/build/sw/coremark.elf' is not of type PT_LOAD; ignoring.
+Simulation of Ibex
+==================
+
+Tracing can be toggled by sending SIGUSR1 to this process:
+$ kill -USR1 48457
+TOP.ibex_simple_system.u_top.u_ibex_tracer: Instruction trace disabled.
+
+Simulation running, end by pressing CTRL-c.
+Terminating simulation by software request.
+- src/lowrisc_ibex_sim_shared_0/rtl/sim/simulator_ctrl.sv:93: Verilog $finish
+Received $finish() from Verilog, shutting down simulation.
+
+Simulation statistics
+=====================
+Executed cycles:  11468501
+Wallclock time:   9.166 s
+Simulation speed: 1.2512e+06 cycles/s (1251.2 kHz)
+
+Performance Counters
+====================
+Cycles:                     11360288
+Instructions Retired:       7165390
+LSU Busy:                   1633563
+Fetch Wait:                 958937
+Loads:                      1288123
+Stores:                     345440
+Jumps:                      483064
+Conditional Branches:       1285335
+Taken Conditional Branches: 742373

@@ -1,0 +1,13 @@
+# name	role	url	commit	fetched_utc
+picolibc	train	https://github.com/picolibc/picolibc.git	b6aeaf8babd279c8209395405ae5918a1e61bcc3	2026-10-21T20:44:13Z
+mbedtls	train	https://github.com/Mbed-TLS/mbedtls.git	cac9589a97fb9d07a115b42fa10523bc226b5180	2026-10-21T20:44:14Z
+zlib	train	https://github.com/madler/zlib.git	767c4c947852e143f582c85f14cf573411df1b35	2026-10-21T20:44:16Z
+littlefs	train	https://github.com/littlefs-project/littlefs.git	6cb4e86540eca0d9ba62500a298385c9d863c8be	2026-10-21T20:44:17Z
+lua	train	https://github.com/lua/lua.git	8cb93bada561977eb370819e39d7d644e5fd0a3f	2026-10-21T20:44:17Z
+freertos-kernel	train	https://github.com/FreeRTOS/FreeRTOS-Kernel.git	640d0c43705e64cd53f46b31d882de6cd8433933	2026-10-21T20:44:19Z
+zephyr	train	https://github.com/zephyrproject-rtos/zephyr.git	1179a68cd2d142b2dd93b76101eb24ae335a8e24	2026-10-21T20:45:37Z
+mibench	train	https://github.com/embecosm/mibench.git	0f3cbcf6b3d589a2b0753cfb9289ddf40b6b9ed8	2026-10-21T20:46:12Z
+tacle-bench	train	https://github.com/tacle/tacle-bench.git	c6a0d73e47bbd2bc86e34637156fb26dd4d5cf08	2026-10-21T20:46:14Z
+sqlite	train	https://github.com/sqlite/sqlite.git	0168a3f32b41cbe0e08f145c0b52882aa7666c6c	2026-10-21T20:46:23Z
+embench-iot	heldout	https://github.com/embench/embench-iot.git	09c2ed8c3b7008c95d08b038de4a3f6dc103ed70	2026-10-21T20:46:24Z
+coremark	heldout	https://github.com/eembc/coremark.git	1f483d5b8316753a742cbf5590caf5bd0a4e4777	2026-10-21T20:46:25Z

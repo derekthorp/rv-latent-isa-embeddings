@@ -1,0 +1,47 @@
+clusters: 5999; novel (>=2 keys, dominant key < 80%, one family >= 80%): 732; mixed-family: 4542; single-key: 175; mean within-cluster cosine 0.906
+
+-- top 20 clusters by per-library dynamic weight
+                                                  medoid  dyn_lib  n_members  n_keys  top_key_frac  fam_frac  best_key_rank  rank_dyn  novel  mixed  opcodes_vary  imm_vary  dest_vary
+                               lh r0,s(sp) ; lh r1,s(sp)  0.02314         17      12          0.97      0.98              1         1  False  False          True     False       True
+                              srli r0,r0,1 ; sw r1,s(sp)  0.02146         52      19          0.96      0.98              2         2  False  False          True      True       True
+                lhu r0,s(sp) ; lw r1,s(sp) ; lw r2,s(sp)  0.01669         17      10          0.99      1.00              1         3  False  False          True     False      False
+                              sw r1,b6(r0) ; sw r1,8(r0)  0.01430         21       1          1.00      1.00              5         4  False  False         False     False      False
+                          mv r1,r0 ; mv r2,r1 ; mv r0,r3  0.01407         24      22          0.87      0.87              4         5  False  False          True     False       True
+                 sh r0,s(sp) ; sh r1,s(sp) ; sh r2,s(sp)  0.01390         23      23          0.97      0.98              2         6  False  False          True     False       True
+              sb r1,b6(r0) ; sb r1,16(r0) ; sb r1,15(r0)  0.01384         43       4          0.88      1.00              3         7  False  False          True     False      False
+sw r1,b8(r0) ; sw r1,b9(r0) ; sw r1,b9(r0) ; sw r1,b9...  0.01272         48       6          0.86      1.00              2         8  False  False          True     False       True
+lh r0,s(sp) ; lhu r1,s(sp) ; lhu r2,s(sp) ; lhu r3,s(sp)  0.01270         16      10          0.99      1.00              1         9  False  False          True     False      False
+              lb r1,b6(r0) ; addi sp,sp,s ; jalr x0,ra,0  0.01176         27      20          0.51      0.51              7        10  False   True          True     False       True
+  sw r0,s(sp) ; slli r2,r1,9 ; sw ra,s(sp) ; sw r3,s(sp)  0.01072         37      24          0.96      0.97              3        11  False  False          True      True       True
+                             slli r0,r0,2 ; add r0,r0,r1  0.01009         52       8          0.76      1.00              8        12   True  False          True     False      False
+                              sw ra,s(sp) ; andi r1,r0,1  0.00981         51      21          0.39      0.40             26        13  False   True          True      True       True
+                            addi r0,r0,1 ; addi r1,r1,b7  0.00956         36       2          1.00      1.00              3        14  False  False          True      True      False
+                             lw r1,12(r0) ; addi r0,r0,8  0.00924         52       5          0.73      1.00             10        15   True  False          True      True      False
+                              or r0,r0,r1 ; xor r2,r2,r3  0.00830         23      14          0.31      1.00             42        16   True  False          True     False      False
+                                sw r1,b6(r0) ; bne r2,r3  0.00800         38       8          0.84      1.00             11        17  False  False          True     False      False
+                            add r0,r0,r1 ; lbu r0,b7(r0)  0.00750         37       7          0.62      1.00             17        18   True  False          True     False      False
+                             addi r0,r0,8 ; sw r1,-4(r0)  0.00748         24       4          0.92      1.00             12        19  False  False          True     False      False
+              lw r1,0(r0) ; addi r0,r0,b7 ; addi r2,r2,4  0.00723         46      12          0.82      0.86              4        20  False  False          True      True       True
+
+-- novel clusters in the top 80 (same computation family, opcodes/widths vary: proposals for an instruction with a field)
+                                    medoid  rank_dyn  best_key_rank  n_keys  top_key_frac  opcodes_vary  imm_vary  dest_vary                                  fam_key
+               slli r0,r0,2 ; add r0,r0,r1        12              8       8          0.76          True     False      False                sh r0,#>r0 ; alu r0,r1>r0
+               lw r1,12(r0) ; addi r0,r0,8        15             10       5          0.73          True      True      False               ld [r0+#]>r1 ; alu r0,#>r0
+                or r0,r0,r1 ; xor r2,r2,r3        16             42      14          0.31          True     False      False              alu r0,r1>r0 ; alu r2,r3>r2
+              add r0,r0,r1 ; lbu r0,b7(r0)        18             17       7          0.62          True     False      False              alu r0,r1>r0 ; ld [r0+#]>r0
+               lbu r1,0(r0) ; lw r3,b8(r2)        27              9       7          0.66          True     False      False              ld [r0+#]>r1 ; ld [r2+#]>r3
+               sub r0,r0,r1 ; add r0,r0,r2        28             62      26          0.27          True     False      False              alu r0,r1>r0 ; alu r0,r2>r0
+               lw r1,b6(r0) ; lw r2,b8(r0)        36              6       8          0.80          True     False      False              ld [r0+#]>r1 ; ld [r0+#]>r2
+                  lbu r1,0(r0) ; bne r1,x0        40             55      14          0.42          True     False      False                  ld [r0+#]>r1 ; br r1,x0
+                 addi r0,r0,b7 ; bne r1,x0        51             69       6          0.76          True     False      False                   alu r0,#>r0 ; br r1,x0
+               addi r0,r0,b12 ; bltu r1,r2        53             50       8          0.38          True     False      False                   alu r0,#>r0 ; br r1,r2
+               lbu r1,b6(r0) ; lw r2,0(r0)        61              6       8          0.70          True     False      False              ld [r0+#]>r1 ; ld [r0+#]>r2
+                 addi r0,x0,b7 ; bne r1,r0        62             45       5          0.58          True     False      False                   alu x0,#>r0 ; br r1,r0
+sw r1,4(r0) ; addi r2,r2,-8 ; addi r0,r0,8        63             27       5          0.79          True      True       True alu r0,#>r0 ; st r1>[r2+#] ; alu r2,#>r2
+              addi r0,r0,-1 ; xor r1,r1,r2        64             41       8          0.64          True     False      False               alu r0,#>r0 ; alu r1,r2>r1
+                lw r1,0(r0) ; addi r2,r2,8        65             24       6          0.53          True      True      False               alu r0,#>r0 ; ld [r1+#]>r2
+                slli r0,r0,5 ; or r1,r0,r1        70             92      12          0.44          True     False      False                sh r0,#>r0 ; alu r0,r1>r1
+               add r0,r0,r1 ; lbu r2,8(r0)        71             49       6          0.62          True     False      False              alu r0,r1>r0 ; ld [r0+#]>r2
+                or r0,r0,r1 ; sw r0,b7(r2)        72            103      10          0.34          True     False      False              alu r0,r1>r0 ; st r0>[r2+#]
+                or r0,r0,r1 ; slli r0,r0,8        74            109      12          0.39          True      True      False                alu r0,r1>r0 ; sh r0,#>r0
+                 andi r0,r0,b7 ; beq r0,x0        75             53       6          0.73          True     False      False                   alu r0,#>r0 ; br r0,x0

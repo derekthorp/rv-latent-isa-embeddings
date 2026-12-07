@@ -1,0 +1,12 @@
+--- a/network/dijkstra/dijkstra_small.c
++++ b/network/dijkstra/dijkstra_small.c
+@@ -164,7 +164,8 @@
+   }
+ 
+   /* finds 10 shortest paths between nodes */
+-  for (i=0,j=NUM_NODES/2;i<20;i++,j++) {
++  /* MiBench port: 4 queries instead of 20 to fit the trace budget */
++  for (i=0,j=NUM_NODES/2;i<4;i++,j++) {
+ 			j=j%NUM_NODES;
+       dijkstra(i,j);
+   }

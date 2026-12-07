@@ -1,0 +1,6 @@
+set	n_keys	static_pct	static_app_pct	dyn_bytes_pct	dyn_count_pct
+found (all candidates)	277	16.01	13.98	11.69	21.84
+implementable (single_cycle)	14	0.41	0.83	1.56	3.13
+implementable+multi_cycle	19	1.11	0.92	1.57	3.15
+two_results (needs 2 write ports)	14	0.8	1.39	1.84	4.65
+found + encoder clusters	584	17.38	15.67	15.15	26.77

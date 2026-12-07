@@ -1,0 +1,18 @@
+pattern	mean_dyn_pct	suite_dyn_pct	builds_executed	static_sites	route
+A1 shift-add k1-3 (built)	1.135	1.098	42	1280	Zba, built
+A2 add;lw/lbu 0 (built)	1.069	1.277	22	199	custom-0, built
+scaled indexed load slli;add;lw/lbu 0	0.909	0.895	16	65	custom-0 lw.sidx: one result, AGU shift
+indexed load, other widths add;lh/lhu/lb 0	0.052	0.061	7	29	custom-0, free funct3 codes
+indexed load with offset add;l* off!=0	0.186	0.232	16	81	custom-0 with imm in funct7 (7 bits)
+wide shift-add k4-31	0.042	0.043	13	75	custom-0 shNadd with shamt field
+zext.h slli16;srli16	0.148	0.143	8	267	Zbb zext.h
+sext.h slli16;srai16	0.054	0.052	10	118	Zbb sext.h
+sext.b slli24;srai24	0.137	0.225	3	11	Zbb sext.b
+andn/orn xori-1;and/or	0.031	0.021	2	46	Zbb andn/orn/xnor
+lui;addi (32-bit constant)	0.802	0.552	23	844	fusion only (needs 32-bit imm)
+auipc;addi (pc-relative address)	0.083	0.200	42	2632	fusion only
+lui;load/store (absolute address)	0.000	0.000	0	0	fusion only
+load-op lw;add/xor/or/and/sub	0.102	0.128	16	331	multi-cycle on Ibex (2 cycles)
+post-increment load l*;addi base	0.779	0.599	42	480	two results (2nd write port or 2 cycles)
+store with post-increment s*;addi base	0.215	0.191	21	305	custom: one result, one adder; not built
+mv;mv	0.642	0.879	42	2893	two results
