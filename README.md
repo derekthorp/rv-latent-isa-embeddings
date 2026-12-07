@@ -3,6 +3,8 @@
 Latent structure in RISC-V instruction streams: mining rv32imc programs for new instructions and
 macro-op fusion candidates, then building the best ones on the Ibex core and measuring them.
 
+The trained window encoder is on Hugging Face: https://huggingface.co/derekthorp/rv-latent-isa-embeddings
+
 Two questions:
 
 1. Does a learned representation of instruction windows (a contrastive encoder) find useful
